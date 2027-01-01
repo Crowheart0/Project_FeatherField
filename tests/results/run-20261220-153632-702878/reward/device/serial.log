@@ -1,0 +1,171 @@
+BOOT FeatherOS ARM926 versatilepb
+TEST CPU-01 PASS
+TEST CPU-02 PASS
+TEST CPU-03 PASS
+TEST CPU-04 PASS
+TEST BUS-01 PASS
+TEST BUS-02 PASS
+TEST BUS-03 PASS
+TEST DMA-01 PASS
+TEST CPU-06 PASS
+TEST CPU-07 PASS
+TEST CPU-08 PASS
+TEST DMA-02 PASS
+TEST DMA-03 PASS
+TEST CPU-05 PASS
+TEST SCHED-01 PASS
+TEST SCHED-02 PASS
+TEST QUEUE-01 PASS
+TEST SNAP-01 PASS
+TEST SNAP-02 PASS
+TEST CPU-09 PASS
+TEST CPU-11 PASS
+TEST CPU-10 PASS
+TEST BUS-04 PASS
+TEST BUS-05 PASS
+TEST KEY-01 PASS
+TEST DMA-04 PASS
+TEST DMA-05 PASS
+TEST DMA-06 PASS
+TEST SCHED-03 PASS
+TEST SCHED-04 PASS
+TEST QUEUE-02 PASS
+TEST SNAP-04 PASS
+TEST CPU-12 PASS
+TEST CPU-13 PASS
+TEST CPU-14 PASS
+TEST BUS-06 PASS
+TEST BUS-07 PASS
+TEST BUS-08 PASS
+TEST KEY-02 PASS
+TEST DMA-07 PASS
+TEST DMA-08 PASS
+TEST DMA-09 PASS
+TEST SCHED-05 PASS
+TEST SCHED-06 PASS
+TEST QUEUE-03 PASS
+TEST SNAP-06 PASS
+TEST SAVE-05 PASS
+TEST SAVE-06 PASS
+TEST SAVE-07 PASS
+TEST SAVE-08 PASS
+TEST SAVE-09 PASS
+TEST SAVE-10 PASS
+TEST SAVE-11 PASS
+TEST SAVE-12 PASS
+TEST GAME-01 PASS
+TEST LAND-01 PASS
+TEST LAND-02 PASS
+TEST LAND-03 PASS
+TEST LAND-04 PASS
+TEST LAND-05 PASS
+TEST LAND-06 PASS
+TEST LAND-07 PASS
+TEST LAND-08 PASS
+TEST LAND-09 PASS
+TEST LAND-10 PASS
+TEST LAND-11 PASS
+TEST LAND-12 PASS
+TEST LAND-13 PASS
+TEST LAND-14 PASS
+TEST BOSS-01 PASS
+TEST BOSS-02 PASS
+TEST BOSS-03 PASS
+TEST BOSS-04 PASS
+TEST BUFF-01 PASS
+TEST BUFF-02 PASS
+TEST BUFF-03 PASS
+TEST BUFF-04 PASS
+TEST ATLAS-01 PASS
+TEST ATLAS-02 PASS
+TEST ATLAS-03 PASS
+TEST MEDAL-01 PASS
+TEST MEDAL-02 PASS
+TEST MEDAL-03 PASS
+TEST MEDAL-04 PASS
+TEST MEDAL-05 PASS
+TEST MEDAL-06 PASS
+TEST MEDAL-07 PASS
+TEST CODE-01 PASS
+TEST CODE-02 PASS
+TEST CODE-03 PASS
+TEST TALK-01 PASS
+TEST TALK-02 PASS
+TEST WEAR-01 PASS
+TEST WEAR-02 PASS
+TEST GIFT-01 PASS
+TEST GIFT-02 PASS
+TEST GIFT-03 PASS
+TEST GIFT-04 PASS
+TEST GIFT-05 PASS
+TEST GIFT-06 PASS
+TEST GIFT-07 PASS
+TEST GIFT-08 PASS
+TEST GIFT-09 PASS
+TEST GIFT-10 PASS
+TEST GIFT-11 PASS
+TEST GIFT-12 PASS
+TEST GIFT-13 PASS
+TEST SEA-01 PASS
+TEST SEA-02 PASS
+TEST SEA-03 PASS
+TEST SEA-04 PASS
+TEST SEA-05 PASS
+TEST SEA-06 PASS
+TEST SEA-07 PASS
+TEST SEA-08 PASS
+TEST SEA-09 PASS
+TEST SEA-10 PASS
+TEST SEA-11 PASS
+TEST END-01 PASS
+TEST END-02 PASS
+TEST ECO-01 PASS
+TEST ECO-02 PASS
+TEST ECO-03 PASS
+TEST ECO-04 PASS
+TEST FIELD-01 PASS
+TEST FIELD-02 PASS
+TEST STATE-01 PASS
+TEST STATE-02 PASS
+TEST STATE-03 PASS
+TEST STATE-04 PASS
+TEST STATE-05 PASS
+TEST STATE-06 PASS
+TEST STATE-07 PASS
+TEST STATE-08 PASS
+TEST AUDIO-06 PASS
+TEST AUDIO-07 PASS
+SELFTEST failures=0
+READY ROM=524288
+STAT us=1170911 ins=5943217 audio=22909 loops=3034 frames=32 playing=1 track=0 trackpos=22909 effects=0 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=2171207 ins=11751022 audio=45034 loops=6041 frames=41 playing=1 track=1 trackpos=21228 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=256 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=3171517 ins=17624782 audio=67151 loops=9047 frames=45 playing=1 track=1 trackpos=43345 effects=7 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=128 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=4171561 ins=23521097 audio=89236 loops=12033 frames=51 playing=1 track=1 trackpos=65430 effects=10 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=256 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=5171763 ins=29493340 audio=111279 loops=15089 frames=61 playing=1 track=1 trackpos=87473 effects=14 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=6172037 ins=35410683 audio=133194 loops=18109 frames=84 playing=1 track=1 trackpos=109388 effects=18 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=64 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=7172038 ins=41414997 audio=155313 loops=21160 frames=101 playing=1 track=1 trackpos=131507 effects=20 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=5 habitat=0 energy=8 day=1 score=6 seen=1
+STAT us=8172103 ins=47507861 audio=177432 loops=24262 frames=110 playing=1 track=1 trackpos=153626 effects=22 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=9172352 ins=53557431 audio=199348 loops=27381 frames=130 playing=1 track=1 trackpos=175542 effects=27 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=10172572 ins=59666710 audio=221474 loops=30491 frames=152 playing=1 track=1 trackpos=197668 effects=30 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=11172622 ins=65721414 audio=243588 loops=33612 frames=168 playing=1 track=1 trackpos=219782 effects=34 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=4 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=12172910 ins=71875577 audio=265487 loops=36731 frames=183 playing=1 track=1 trackpos=241681 effects=35 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=4 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=13173005 ins=78066779 audio=287656 loops=39844 frames=198 playing=1 track=1 trackpos=263850 effects=36 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=5 habitat=1 energy=5 day=1 score=14 seen=17
+STAT us=14173302 ins=84199364 audio=309783 loops=42985 frames=207 playing=1 track=1 trackpos=285977 effects=38 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=2 energy=5 day=1 score=14 seen=17
+STAT us=15173516 ins=90282677 audio=331794 loops=46084 frames=228 playing=1 track=1 trackpos=307988 effects=42 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=2 energy=5 day=1 score=14 seen=17
+STAT us=16173531 ins=96469594 audio=353841 loops=49217 frames=251 playing=1 track=1 trackpos=330035 effects=46 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=16 phase=16 habitat=2 energy=5 day=1 score=14 seen=17
+STAT us=17173695 ins=102685853 audio=375740 loops=52368 frames=274 playing=1 track=1 trackpos=351934 effects=49 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=2 energy=5 day=1 score=14 seen=17
+STAT us=18173882 ins=108861852 audio=397872 loops=55541 frames=291 playing=1 track=1 trackpos=374066 effects=54 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=4 habitat=2 energy=5 day=1 score=14 seen=17
+STAT us=19173957 ins=115136537 audio=419990 loops=58733 frames=306 playing=1 track=1 trackpos=15160 effects=55 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=4 habitat=2 energy=5 day=1 score=14 seen=17
+STAT us=20174150 ins=121450181 audio=442110 loops=61911 frames=321 playing=1 track=1 trackpos=37280 effects=55 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=4 habitat=2 energy=5 day=1 score=14 seen=17
+STAT us=21174219 ins=127771317 audio=464005 loops=65069 frames=334 playing=1 track=1 trackpos=59175 effects=56 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=5 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=22174503 ins=134001745 audio=486094 loops=68240 frames=342 playing=1 track=1 trackpos=81264 effects=59 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=8 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=23174738 ins=140350191 audio=508242 loops=71394 frames=346 playing=1 track=1 trackpos=103412 effects=63 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=8 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=24175072 ins=146736724 audio=530342 loops=74553 frames=349 playing=1 track=1 trackpos=125512 effects=66 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=8 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=25175420 ins=153029604 audio=552396 loops=77698 frames=364 playing=1 track=1 trackpos=147566 effects=69 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=26175706 ins=159231718 audio=574445 loops=80876 frames=374 playing=1 track=1 trackpos=169615 effects=71 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=128 phase=13 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=27175801 ins=165522198 audio=596325 loops=84058 frames=377 playing=1 track=1 trackpos=191495 effects=74 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=1 phase=19 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=28176060 ins=171941602 audio=618422 loops=87227 frames=378 playing=1 track=1 trackpos=213592 effects=75 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=29176309 ins=178272983 audio=640541 loops=90435 frames=386 playing=1 track=1 trackpos=235711 effects=80 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=2 phase=3 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=30176359 ins=184673947 audio=662656 loops=93661 frames=392 playing=1 track=1 trackpos=257826 effects=83 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=11 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=31176646 ins=191134345 audio=684727 loops=96826 frames=396 playing=1 track=1 trackpos=279897 effects=87 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=11 habitat=2 energy=1 day=1 score=25 seen=273
+STAT us=32176796 ins=197558459 audio=706582 loops=99988 frames=399 playing=1 track=1 trackpos=301752 effects=90 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=16 phase=11 habitat=2 energy=1 day=1 score=25 seen=273

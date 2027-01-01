@@ -1,0 +1,179 @@
+[
+  {
+    "t": 1.258,
+    "key": "f9",
+    "hold_ms": 80
+  },
+  {
+    "t": 1.334,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.475,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.627,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.768,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.919,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.06,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.212,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.353,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.505,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.646,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.454,
+    "key": "f10",
+    "hold_ms": 80
+  },
+  {
+    "t": 4.459,
+    "key": "f10",
+    "hold_ms": 80
+  },
+  {
+    "t": 5.481,
+    "keys": [
+      "a",
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.286,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  },
+  {
+    "t": 7.243,
+    "keys": [
+      "a",
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 8.25,
+    "keys": [
+      "b",
+      "x"
+    ],
+    "down": true
+  },
+  {
+    "t": 9.256,
+    "keys": [
+      "b"
+    ],
+    "down": false
+  },
+  {
+    "t": 10.264,
+    "keys": [
+      "b",
+      "x"
+    ],
+    "down": false
+  },
+  {
+    "t": 11.27,
+    "keys": [
+      "shift_r",
+      "tab"
+    ],
+    "down": true
+  },
+  {
+    "t": 12.277,
+    "keys": [
+      "tab"
+    ],
+    "down": false
+  },
+  {
+    "t": 13.285,
+    "keys": [
+      "shift_r",
+      "tab"
+    ],
+    "down": false
+  },
+  {
+    "t": 14.241,
+    "keys": [
+      "kp_enter",
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 15.247,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 16.254,
+    "keys": [
+      "kp_enter",
+      "ret"
+    ],
+    "down": false
+  }
+]
