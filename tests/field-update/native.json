@@ -1,0 +1,75 @@
+{
+  "sha256_rom": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+  "checks": [
+    {
+      "name": "rules",
+      "status": "PASS",
+      "output": "PASS: navigation, tracking, timeout, misses, cancel, focus boundaries, all nine birds, three stamps, score 76"
+    },
+    {
+      "name": "activities",
+      "status": "PASS",
+      "output": "PASS: encounter activity, circular search, directions, familiar revisits, pure state"
+    },
+    {
+      "name": "ecology",
+      "status": "PASS",
+      "output": "PASS province distributions, unique lists, map/encounter identity, atlas IDs and galliform membership"
+    },
+    {
+      "name": "exit-prompt",
+      "status": "PASS",
+      "output": "PASS: Liaoning boat prompts before travel; celebration stays on shore"
+    },
+    {
+      "name": "map-flush",
+      "status": "PASS",
+      "output": "MAP-RENDER runs=288 frames=67356 damaged_headers=0 stale_frames=0"
+    },
+    {
+      "name": "trail-balance",
+      "status": "PASS",
+      "output": "4096 paired voyages: fixed marks=87761 stamps=0; moving marks=63303 stamps=63303 rewarded runs=4096\n131072 muted duck searches at initial positions: no instant locks, max steps=3"
+    },
+    {
+      "name": "deck-art",
+      "status": "PASS",
+      "output": "Deck art: 216 silhouettes compared, 16848 rim samples (65 single pixels), 0 failures."
+    },
+    {
+      "name": "upgrade-ui",
+      "status": "PASS",
+      "output": "Upgrade renderer: 0 failures"
+    },
+    {
+      "name": "ui-pages",
+      "status": "PASS",
+      "output": "UI pages regression: 1636 frame comparisons, 0 failures."
+    },
+    {
+      "name": "sea-rules",
+      "status": "PASS",
+      "output": "Sea rules: day 174, night 55; Bonin 22, Bulwers 26, streaked 7; 0 failures."
+    },
+    {
+      "name": "sea-render",
+      "status": "PASS",
+      "output": "Sea regression: 169 frame comparisons, 0 failures."
+    },
+    {
+      "name": "field-flow",
+      "status": "PASS",
+      "output": "PASS: burst cost/timing/timeout, normal focus, lens gate, flight continuity and quick continue"
+    },
+    {
+      "name": "watch-compositor",
+      "status": "PASS",
+      "output": "Watch compositor passed 1500 masked full/incremental frame checks."
+    },
+    {
+      "name": "screen-preview",
+      "status": "PASS",
+      "output": ""
+    }
+  ]
+}

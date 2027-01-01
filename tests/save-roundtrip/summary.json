@@ -1,0 +1,6 @@
+{
+  "id": "G14",
+  "status": "PASS",
+  "method": "two QEMU sessions over one shared memory-backend RAM file",
+  "sha256_rom": "f916112aa06a7449ce9e836e0ee2cb16787834ea7d50f859b37c952900cfa1a6"
+}

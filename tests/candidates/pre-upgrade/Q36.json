@@ -1,0 +1,63 @@
+{
+  "id": "Q36",
+  "purpose": "音效队列拥塞时同时触发礼物、徽章、存档和全屏切换。采集输入到画面提交的中位数、95 分位及最大值",
+  "expected": "不吞掉释放，关键反馈优先，无长时间音频断流。按基线对比延迟",
+  "command": "python3 scripts/test.py --case Q36",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "device.py": "29ec4875557eff90c94e1cea6ef0fb32b4bdcc488ab401b3865d8a32ec3037f0",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PARTIAL",
+  "actual": {
+    "summary": "记录按键至画面提交延迟，未保证奖章与礼物在同一队列满载时触发",
+    "median": 94.05,
+    "p95": 145.8,
+    "maximum": 146.3,
+    "minimum_rms": 1233.64,
+    "ms": [
+      146.3,
+      94.6,
+      93.8,
+      94.0,
+      43.2,
+      94.0,
+      93.9,
+      94.1,
+      94.0,
+      145.8,
+      94.6,
+      94.2,
+      94.5,
+      94.2,
+      94.4,
+      94.1,
+      94.1,
+      93.9,
+      93.9,
+      93.9,
+      94.5,
+      93.8,
+      93.9,
+      94.0,
+      93.9,
+      93.9,
+      93.8,
+      94.0,
+      94.2,
+      94.5,
+      94.6,
+      94.4
+    ]
+  },
+  "seconds": 13.76
+}

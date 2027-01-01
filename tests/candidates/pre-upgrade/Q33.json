@@ -1,0 +1,79 @@
+{
+  "id": "Q33",
+  "purpose": "在长 DMA、队员编辑、奖励卡、确认框、徽章提示、对焦倒计时中 F5/F9，重复两次",
+  "expected": "画面与状态一致，旧音效不重放，奖励与队员提交不重复",
+  "command": "python3 scripts/test.py --case Q33",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "device.py": "29ec4875557eff90c94e1cea6ef0fb32b4bdcc488ab401b3865d8a32ec3037f0",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PARTIAL",
+  "actual": {
+    "summary": "五种界面分别恢复两次。同步 DMA 无法在指令中途接收 F5，未声称覆盖中途抢占。",
+    "checks": [
+      [
+        22,
+        1,
+        0
+      ],
+      [
+        22,
+        1,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        18,
+        1,
+        0
+      ],
+      [
+        18,
+        1,
+        0
+      ],
+      [
+        24,
+        30,
+        30,
+        0
+      ],
+      [
+        24,
+        30,
+        30,
+        0
+      ]
+    ]
+  },
+  "seconds": 26.26
+}

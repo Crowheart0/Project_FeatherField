@@ -1,0 +1,93 @@
+{
+  "id": "Q28",
+  "purpose": "标题、读档、取消、关于页、码头、组队、换装、暂停、礼物往返，记录曲号、曲位和切换次数",
+  "expected": "临时菜单继承背景音乐，真正换地区才按约定切换",
+  "command": "python3 scripts/test.py --case Q28",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "device.py": "29ec4875557eff90c94e1cea6ef0fb32b4bdcc488ab401b3865d8a32ec3037f0",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "标题、读档、关于、暂停、换装、礼物、码头及组队的曲号与曲位均正确",
+    "samples": [
+      [
+        "title",
+        0,
+        0,
+        44998
+      ],
+      [
+        "load",
+        0,
+        0,
+        67200
+      ],
+      [
+        "back",
+        0,
+        0,
+        89156
+      ],
+      [
+        "about",
+        0,
+        0,
+        111109
+      ],
+      [
+        "land",
+        1,
+        1,
+        19737
+      ],
+      [
+        "pause",
+        1,
+        1,
+        41915
+      ],
+      [
+        "outfit",
+        1,
+        1,
+        86053
+      ],
+      [
+        "gifts",
+        1,
+        1,
+        107998
+      ],
+      [
+        "port",
+        5,
+        2,
+        8946
+      ],
+      [
+        "team",
+        5,
+        2,
+        30869
+      ],
+      [
+        "port2",
+        5,
+        2,
+        52983
+      ]
+    ]
+  },
+  "seconds": 16.95
+}

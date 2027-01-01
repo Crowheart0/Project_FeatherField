@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "method": "fresh temporary directory; prebuilt build/ removed before build",
+  "commands": [
+    [
+      "python3",
+      "scripts/build.py"
+    ],
+    [
+      "python3",
+      "scripts/test.py",
+      "--jobs",
+      "3"
+    ],
+    [
+      "python3",
+      "src/game/check_mgba.py"
+    ],
+    [
+      "python3",
+      "scripts/verify_results.py"
+    ]
+  ],
+  "docs_count": 245,
+  "archive_sha256": "74d1e9a7745d9ef70595668be4386c680d896731fea8b44fb543c5f06c02e02a",
+  "archive_freshness": "manifest and extracted contents checked against all current inputs",
+  "checked_at": "2026-12-31T14:18:01Z",
+  "reproducible_sha256": {
+    "build/kernel.elf": {
+      "original": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "clean": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f"
+    },
+    "build/feather.gba": {
+      "original": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "clean": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9"
+    },
+    "build/music.pcm": {
+      "original": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "clean": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a"
+    },
+    "build/effects.pcm": {
+      "original": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869",
+      "clean": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    }
+  }
+}

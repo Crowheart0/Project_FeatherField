@@ -1,0 +1,72 @@
+{
+  "id": "Q40",
+  "purpose": "最终 ZIP 解压到新目录，核对清单与演示版本，重新从源码构建并执行测试，复查每个报告编号",
+  "expected": "不含个人存档和临时盘，卡带、内核、成绩、报告和视频来源可对应，缺项有明确错误",
+  "command": "python3 scripts/test.py --case Q40",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "release.py": "c595610024272018771f1e785f224e2e239e5b9419617563dcb6a43610808f7d",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+  },
+  "environment": "Linux / release",
+  "status": "PARTIAL",
+  "actual": {
+    "summary": "开发包清单、重建和全量测试通过，缺视频时严格提交被拒绝。未录制或核验新版演示。",
+    "rebuild": {
+      "status": "PASS",
+      "method": "fresh temporary directory; prebuilt build/ removed before build",
+      "commands": [
+        [
+          "python3",
+          "scripts/build.py"
+        ],
+        [
+          "python3",
+          "scripts/test.py",
+          "--jobs",
+          "3"
+        ],
+        [
+          "python3",
+          "src/game/check_mgba.py"
+        ],
+        [
+          "python3",
+          "scripts/verify_results.py"
+        ]
+      ],
+      "docs_count": 245,
+      "archive_sha256": "bd817569830d22ec95976324c6491e0034925d0b1e8b3720f4a9267bd6ac89f3",
+      "archive_freshness": "manifest and extracted contents checked against all current inputs",
+      "checked_at": "2027-01-01T12:46:34Z",
+      "reproducible_sha256": {
+        "build/kernel.elf": {
+          "original": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+          "clean": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696"
+        },
+        "build/feather.gba": {
+          "original": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+          "clean": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e"
+        },
+        "build/music.pcm": {
+          "original": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+          "clean": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a"
+        },
+        "build/effects.pcm": {
+          "original": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869",
+          "clean": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+        }
+      }
+    }
+  },
+  "seconds": 453.19
+}

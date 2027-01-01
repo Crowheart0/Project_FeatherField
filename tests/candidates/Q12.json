@@ -1,0 +1,35 @@
+{
+  "id": "Q12",
+  "purpose": "对结果副本逐项清空音频、事件、图片，删除一条串口断言，再试替换同尺寸文件",
+  "expected": "每个依赖该证据的用例能定位缺失或损坏。缺少无关截图不能使纯规则用例失败",
+  "command": "python3 scripts/test.py --case Q12",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "release.py": "c595610024272018771f1e785f224e2e239e5b9419617563dcb6a43610808f7d",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+  },
+  "environment": "Linux / release",
+  "status": "PASS",
+  "actual": {
+    "summary": "七种证据破坏均被拒绝，纯启动组无截图仍通过",
+    "checks": [
+      "empty WAV rejected: changed or missing evidence: play/audio.wav",
+      "empty event log rejected: changed or missing evidence: play/events.json",
+      "missing frame rejected: changed or missing evidence: play/screen.png",
+      "same-size pixel edit rejected: changed or missing evidence: play/screen.ppm",
+      "missing assertion rejected: changed or missing evidence: play/serial.log",
+      "incorrect report rejected: Markdown observations disagree: CPU-01",
+      "modified cartridge rejected: build changed since regression: feather.gba"
+    ]
+  },
+  "seconds": 49.65
+}

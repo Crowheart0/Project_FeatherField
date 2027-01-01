@@ -1,0 +1,26 @@
+[
+  {
+    "version": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1)",
+    "case": "INPUT-04",
+    "code": 0,
+    "log": "test_input_edges 1/1 (1/1)\n1/1 PASS, 0 FAIL \n"
+  },
+  {
+    "version": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1)",
+    "case": "VOYAGE-04",
+    "code": 0,
+    "log": "test_marks 1/1 (1/1)\n1/1 PASS, 0 FAIL \n"
+  },
+  {
+    "version": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+    "case": "COLLECT-01",
+    "code": 0,
+    "log": "Observed bird 0: day=1, seen=1, energy=8\nObserved bird 4: day=1, seen=17, energy=5\nObserved bird 8: day=1, seen=273, energy=1\nObserved bird 6: day=2, seen=337, energy=8\nObserved bird 1: day=2, seen=339, energy=5\nObserved bird 3: day=2, seen=347, energy=3\nObserved bird 7: day=2, seen=475, energy=0\nObserved bird 2: day=3, seen=479, energy=5\nObserved bird 5: day=3, seen=511, energy=1\nPASS G10: nine birds, 76 points, three daily stamps, energy 1/0/1\ntest_collection 1/1 (1/1)\n1/1 PASS, 0 FAIL \n"
+  },
+  {
+    "version": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+    "case": "INPUT-04",
+    "code": 0,
+    "log": "test_input_edges 1/1 (1/1)\n1/1 PASS, 0 FAIL \n"
+  }
+]

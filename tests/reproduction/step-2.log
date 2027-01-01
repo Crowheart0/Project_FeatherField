@@ -1,0 +1,43 @@
+boot 132/132 (132/180)
+test_strategy 1/1 (133/180)
+test_play 8/8 (141/180)
+test_map 1/1 (142/180)
+test_onboarding 1/1 (143/180)
+test_save_menu 2/2 (145/180)
+test_flight 1/1 (146/180)
+test_focus 5/5 (151/180)
+[STEP] badges open 9
+[STEP] cheat enabled 1
+[STEP] back on map
+[STEP] track 1 switches 1
+[STEP] travel 1
+[STEP] travel 3
+[STEP] travel 6
+[STEP] travel 9
+[STEP] muting
+test_field_assignment 2/2 (153/180)
+[STEP] muted; restoring snapshot
+[STEP] restored playing 0 track 2
+test_input_edges 2/2 (155/180)
+test_exploration 2/2 (157/180)
+test_pause_edges 1/1 (158/180)
+test_audio_edges 1/1 (159/180)
+test_save_edges 1/1 (160/180)
+test_track_edges 1/1 (161/180)
+test_guide_edges 1/1 (162/180)
+test_reset_edges 1/1 (163/180)
+test_audio_toggle 1/1 (164/180)
+test_resource_storm 1/1 (165/180)
+test_save_repeat 1/1 (166/180)
+test_switches 2/2 (168/180)
+test_utilities 3/3 (171/180)
+test_persistence 1/1 (172/180)
+test_pages 1/1 (173/180)
+test_soak 1/1 (174/180)
+test_routes 1/1 (175/180)
+test_loop 1/1 (176/180)
+test_pick 1/1 (177/180)
+test_sea 2/2 (179/180)
+PASS G12: JIU's parting talk grants the tide pin; the outfitter grows a PIN row and empty and collected cases open from pause and atlas; reward returns to a fully drawn map without movement.
+test_reward 1/1 (180/180)
+180/180 PASS, 0 FAIL 

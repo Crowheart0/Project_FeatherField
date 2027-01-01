@@ -1,0 +1,37 @@
+{
+  "id": "Q29",
+  "purpose": "P/M/F5/F9/F10 发多次按下再松开，对比三次完整按松，另测长按方向",
+  "expected": "系统开关和快照只触发期望次数，方向移动仍连续",
+  "command": "python3 scripts/test.py --case Q29",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "device.py": "29ec4875557eff90c94e1cea6ef0fb32b4bdcc488ab401b3865d8a32ec3037f0",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "FAIL",
+  "actual": {
+    "summary": "五个热键均为长按一次、分按三次，地图长按右键移动 1 格",
+    "counts": {
+      "pTrue": 1,
+      "pFalse": 3,
+      "mTrue": 1,
+      "mFalse": 3,
+      "f5True": 1,
+      "f5False": 3,
+      "f9True": 1,
+      "f9False": 3,
+      "f10True": 1,
+      "f10False": 3
+    }
+  },
+  "seconds": 10.75
+}

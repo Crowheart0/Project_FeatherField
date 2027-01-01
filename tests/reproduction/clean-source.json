@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+    "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "case": "GBA-01",
+  "status": "PASS",
+  "actual": "{'us': 8320137, 'ins': 27461708, 'audio': 177329, 'loops': 14059, 'frames': 65, 'playing': 1, 'track': 1, 'trackpos': 153516, 'effects': 15, 'switches': 1, 'snapshot': 0, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 0, 'phase': 5, 'habitat': 0, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}"
+}

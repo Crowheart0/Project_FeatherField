@@ -1,0 +1,34 @@
+{
+  "id": "Q05",
+  "purpose": "两实例同时申请一块临时盘，测试短文件、只读目录、限额不足、空间不足、路径含空格和逗号、进程异常结束",
+  "expected": "拦截并发写入，具体报错可理解，异常后可重新打开。原文件不被截短",
+  "command": "python3 scripts/test.py --case Q05",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "disk.py": "8a38730f92089a4cadcee78550bf8bf3efe1af04a87e2606143c19b1635cfbbb",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "FAIL",
+  "actual": {
+    "summary": "异常项 ['with,comma']",
+    "checks": {
+      "RES-02": "rejected=6, short file intact=True, owner audio=23081->45093, reopened=True",
+      "with space": true,
+      "with,comma": "comma.ram=on instead\nqemu-system-arm: -object memory-backend-file,id=featherram,size=128M,mem-path=/tmp/tmpircjz1iv/with,comma.ram,share=on: Invalid parameter 'comma.ram'",
+      "read_only": true,
+      "mock_space": true,
+      "quota": true,
+      "reopen": true
+    }
+  },
+  "seconds": 7.94
+}

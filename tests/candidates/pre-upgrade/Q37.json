@@ -1,0 +1,53 @@
+{
+  "id": "Q37",
+  "purpose": "连续采集路线切换、对话、成就、海平移、手记翻页与展览的已提交帧，再在实际 GTK 窗口复核",
+  "expected": "不黑屏、不撕裂、不复用上一个对象，文字与图层不互相覆盖",
+  "command": "python3 scripts/test.py --case Q37",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "device.py": "29ec4875557eff90c94e1cea6ef0fb32b4bdcc488ab401b3865d8a32ec3037f0",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "window.py": "ab1738c9afd61d1cd7251dc34457753a692cd8dbf5dc0a2c2bcf04b852d1d61c"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PARTIAL",
+  "actual": {
+    "summary": "GTK 后端连续采样路线、徽章、对话、手记和海面，未逐帧验证展览与显示器扫描撕裂",
+    "samples": {
+      "route": [
+        2,
+        32,
+        32
+      ],
+      "badges": [
+        2,
+        36,
+        41
+      ],
+      "guide": [
+        4,
+        41,
+        47
+      ],
+      "book": [
+        5,
+        111,
+        114
+      ],
+      "sea": [
+        6,
+        56,
+        65
+      ]
+    }
+  },
+  "seconds": 21.82
+}

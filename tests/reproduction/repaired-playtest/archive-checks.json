@@ -1,0 +1,23 @@
+{
+  "archive": "74d1e9a7745d9ef70595668be4386c680d896731fea8b44fb543c5f06c02e02a",
+  "rejected": [
+    [
+      "same size ROM edit",
+      "Archive contents do not match SHA256SUMS.json."
+    ],
+    [
+      "report changed",
+      "Archive contents do not match SHA256SUMS.json."
+    ],
+    [
+      "stale manifest",
+      "Archive manifest differs from current package inputs. Rebuild the archive."
+    ],
+    [
+      "unexpected RAM file",
+      "Archive contents do not match SHA256SUMS.json."
+    ]
+  ],
+  "files": 846,
+  "status": "PASS"
+}

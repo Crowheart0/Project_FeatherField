@@ -1,0 +1,198 @@
+[
+  {
+    "id": "CAM-01",
+    "purpose": "枚举合法时段、站点、停栖和飞行姿态，并逐一验证提示",
+    "expected": "39 种共 74 格，12 种只有 1 格，欧亚鸲 4 格，海鸟仅飞行",
+    "command": "python3 scripts/test.py --case CAM-01",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "result": "EXTRA CAM-01 PASS checks=3919 observed=74 failed_line=0"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-02",
+    "purpose": "分别改变对焦、构图、时机、行为、追踪，覆盖星级分界",
+    "expected": "五项均可独立失分，每项至多 20，最高 100，临界星级正确",
+    "command": "python3 scripts/test.py --case CAM-02",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "result": "EXTRA CAM-02 PASS checks=388 observed=5 failed_line=0"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-03",
+    "purpose": "四种行为分别记录，同分、低分和高分重拍，再将整机写盘读回",
+    "expected": "不重复授章，同分保留先拍，最佳更新，首次与置顶保持原图",
+    "command": "python3 scripts/test.py --case CAM-03",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "result": "EXTRA CAM-03 PASS checks=19 observed=13 failed_line=0"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-04",
+    "purpose": "甲板固定等待、反向、末刻平移、顺向追踪、换鸟、离框",
+    "expected": "分数能区分追踪质量，换鸟清零，空按不记录",
+    "command": "python3 scripts/test.py --case CAM-04",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "result": "EXTRA CAM-04 PASS checks=5 observed=96 failed_line=0"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-05",
+    "purpose": "失焦、取消、空相册逐种左右切换行为和尝试置顶",
+    "expected": "未拍不评分，跳过不可达姿态，能正常返回",
+    "command": "python3 scripts/test.py --case CAM-05",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "result": "EXTRA CAM-05 PASS checks=193 observed=39 failed_line=0"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-06",
+    "purpose": "真实键盘拍摄欧亚鸲，查看详情、首张和置顶，保存后重启",
+    "expected": "评分分项合法，首张、置顶与相册一致，重启后分数及像素一致",
+    "command": "python3 scripts/test.py --case CAM-06",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "components": [
+        8,
+        17,
+        20,
+        20,
+        17
+      ],
+      "total": 82,
+      "frame": "2583c43de6f1761e7c34da9ba0b45c9ad53af3c377659f39c83ce9cd89471b0b"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-07",
+    "purpose": "真实飞行抓拍，查看行为页，切换全部物种与缺失线索",
+    "expected": "拍到飞行，实际朝向入册，未拍的动作只有提示，能退出",
+    "command": "python3 scripts/test.py --case CAM-07",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "components": [
+        8,
+        17,
+        20,
+        20,
+        12
+      ],
+      "scene": 33568137,
+      "frame": "4cd378cad6c1f110b8da9ad26011af9f0b23456d7223336b7f956fa5fd0551ba"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-08",
+    "purpose": "甲板实拍后结束航程，从图鉴进入评分，固定照片后再查看",
+    "expected": "海鸟仅有展翼，评分合法，固定后画面一致",
+    "command": "python3 scripts/test.py --case CAM-08",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "components": [
+        20,
+        16,
+        11,
+        20,
+        2
+      ],
+      "scene": 120,
+      "frame": "f9644c99ea2bfc2cc5136558622151dc3f7bb1d2967accbca367a39f3210dc39"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-09",
+    "purpose": "用升级前卡带标识构造旧相册并通过主菜单导入",
+    "expected": "保留原照片和行为，不虚构原始像素或分数",
+    "command": "python3 scripts/test.py --case CAM-09",
+    "environment": "QEMU ARM / FeatherOS",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "photo": 15,
+      "behavior": 8,
+      "score": null
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CAM-10",
+    "purpose": "逐像素对照实际取景与回放，覆盖滤镜、镜像、天气、海面、展览",
+    "expected": "可见区除瞄准器外的画面一致，重复与切换物种无残留",
+    "command": "python3 scripts/test.py --case CAM-10",
+    "environment": "native pixel comparator",
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "actual": {
+      "result": "330 frames, 3960702 pixel matches, 324 exhibits"
+    },
+    "status": "PASS"
+  }
+]

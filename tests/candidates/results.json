@@ -1,0 +1,2215 @@
+[
+  {
+    "id": "Q01",
+    "purpose": "导入 v2 和各个支持的 v3 版本，礼物和对话各设空、部分、全部，查看向导页",
+    "expected": "对话与礼物逐站一致，未约拍不授予 MEET UP",
+    "command": "python3 scripts/test.py --case Q01",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "两种 v2 布局和六种 v3 卡带，空、部分、全量共 288 站核对",
+      "versions": [
+        2,
+        20,
+        1725333272,
+        2523202231,
+        1665750985,
+        1406666237,
+        3050832104,
+        2026636809
+      ]
+    },
+    "seconds": 104.55
+  },
+  {
+    "id": "Q02",
+    "purpose": "将已迁移但关系未恢复的状态另存、重启、再导入，完成一次约拍",
+    "expected": "可达满好感，首次效果仅触发一次，礼物和成就不重发",
+    "command": "python3 scripts/test.py --case Q02",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "导入后另存、重启、重载与再次导入，关系 3→7，重复开关手记未重复发奖",
+      "badges": 4097
+    },
+    "seconds": 19.61
+  },
+  {
+    "id": "Q03",
+    "purpose": "无存档拍两种，Esc → ↑ → A，另测只换装、只置顶与刚保存",
+    "expected": "未保存时应能取消，取消前后相册、分数、预约和槽内容一致",
+    "command": "python3 scripts/test.py --case Q03",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "四种取消退出均保持记录与槽位不变",
+      "cases": {
+        "outfit": [
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "two": [
+          10,
+          5,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        "saved": [
+          10,
+          5,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        "pin": [
+          10,
+          5,
+          0,
+          0,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    "seconds": 26.7
+  },
+  {
+    "id": "Q04",
+    "purpose": "在临时盘用四份不同存档覆盖其中一槽，分别在标记失效、复制中、提交后中断测试进程，重启读取",
+    "expected": "不接受残缺镜像，其他三槽不变。若实现双副本，再要求回退至最后一次完整保存",
+    "command": "python3 scripts/test.py --case Q04",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "标记失效、复制中、写完三次重启，其他三槽字节完全一致",
+      "slots": [
+        3,
+        3,
+        2147549184
+      ]
+    },
+    "seconds": 35.03
+  },
+  {
+    "id": "Q05",
+    "purpose": "两实例同时申请一块临时盘，测试短文件、只读目录、限额不足、空间不足、路径含空格和逗号、进程异常结束",
+    "expected": "拦截并发写入，具体报错可理解，异常后可重新打开。原文件不被截短",
+    "command": "python3 scripts/test.py --case Q05",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "全部资源异常按预期处理",
+      "checks": {
+        "RES-02": "rejected=6, short file intact=True, owner audio=22985->45139, reopened=True",
+        "with space": true,
+        "with,comma": true,
+        "read_only": true,
+        "mock_space": true,
+        "quota": true,
+        "reopen": true
+      }
+    },
+    "seconds": 10.56
+  },
+  {
+    "id": "Q06",
+    "purpose": "南汇先拍欧亚鸲，再听默认向导建议，按 Tab 比较对话、手记和到时选鸟",
+    "expected": "提示的名字和时间均对应同一实际目标。没候选时不能无提示清除另一站预约",
+    "command": "python3 scripts/test.py --case Q06",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "南汇补位白头鹎，预约槽 2，正午自动选中。空名单保护由同次启动 GUIDE-04 检查"
+    },
+    "seconds": 17.59
+  },
+  {
+    "id": "Q07",
+    "purpose": "预约正午白头鹎，在黎明提前拍、按时拍、错过、跨站、取消、读档后分别核对",
+    "expected": "时间规则文案与授予一致，预约不能无限残留，已拍目标有补救入口",
+    "command": "python3 scripts/test.py --case Q07",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "预约、准时、提前、取消、跨站、读档及过期检查 {'early': [0, 1, 0, 0], 'noon': [0, 5, 1, 0], 'late': [0, 1, 2, 0], 'cancel': [0, 1, 0, 0], 'travel': [2, 1, 0, 1]}",
+      "observations": {
+        "early": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "noon": [
+          0,
+          5,
+          1,
+          0
+        ],
+        "late": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "cancel": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "travel": [
+          2,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "seconds": 57.9
+  },
+  {
+    "id": "Q08",
+    "purpose": "仅余 2 体力、1 通行证，接跨生境计划，连续拍湿地和开阔地最低费用鸟",
+    "expected": "仅推荐当前能完成的方案，或明确注明需回地图补领通行证",
+    "command": "python3 scripts/test.py --case Q08",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q08 PASS checks=5 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q08/serial.log"
+    },
+    "seconds": 13.52
+  },
+  {
+    "id": "Q09",
+    "purpose": "实测普通、金区、连拍、跨生境、警觉、连续偏好时段和不同地区返还，逐对比较预测与实际",
+    "expected": "保证可行与有条件可行分别显示，预测过程不改变真实体力与随机状态",
+    "command": "python3 scripts/test.py --case Q09",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q09 PASS checks=4468 observed=30960 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q09/serial.log"
+    },
+    "seconds": 0.21
+  },
+  {
+    "id": "Q10",
+    "purpose": "选外航后回读第 4–7 页、再次前进、Enter 快速出航，对有无定向目标各做一次",
+    "expected": "回读不改变选择，真正改航线时才重置不兼容目标",
+    "command": "python3 scripts/test.py --case Q10",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q10 PASS checks=24 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q10/serial.log"
+    },
+    "seconds": 0.24
+  },
+  {
+    "id": "Q11",
+    "purpose": "两鸟等距、重合、局部遮挡、先后离场，LAN 在队和不在队各测一次",
+    "expected": "A TRACK SHOT 出现后，目标不变的同一帧按 A 必得对应的章，只登记一只",
+    "command": "python3 scripts/test.py --case Q11",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q11 PASS checks=40 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q11/serial.log"
+    },
+    "seconds": 0.29
+  },
+  {
+    "id": "Q12",
+    "purpose": "对结果副本逐项清空音频、事件、图片，删除一条串口断言，再试替换同尺寸文件",
+    "expected": "每个依赖该证据的用例能定位缺失或损坏。缺少无关截图不能使纯规则用例失败",
+    "command": "python3 scripts/test.py --case Q12",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "release.py": "c595610024272018771f1e785f224e2e239e5b9419617563dcb6a43610808f7d",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "Linux / release",
+    "status": "PASS",
+    "actual": {
+      "summary": "七种证据破坏均被拒绝，纯启动组无截图仍通过",
+      "checks": [
+        "empty WAV rejected: changed or missing evidence: play/audio.wav",
+        "empty event log rejected: changed or missing evidence: play/events.json",
+        "missing frame rejected: changed or missing evidence: play/screen.png",
+        "same-size pixel edit rejected: changed or missing evidence: play/screen.ppm",
+        "missing assertion rejected: changed or missing evidence: play/serial.log",
+        "incorrect report rejected: Markdown observations disagree: CPU-01",
+        "modified cartridge rejected: build changed since regression: feather.gba"
+      ]
+    },
+    "seconds": 49.65
+  },
+  {
+    "id": "Q13",
+    "purpose": "枚举 39 种鸟的站点、合法时段和动作，分开计停栖、展翅、飞行",
+    "expected": "不可记录的行为不暗示待收集，显示分母等于可收集上限",
+    "command": "python3 scripts/test.py --case Q13",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574",
+        "layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+        "layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q13 PASS checks=544 observed=74 failed_line=0 / UI PASS",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q13/serial.log"
+    },
+    "seconds": 6.84
+  },
+  {
+    "id": "Q14",
+    "purpose": "重拍同种较差、同分、更优照片，跨站点、昼夜、海陆、置顶和读档",
+    "expected": "首拍地不丢，最佳照按约定更新，行为按位合并。编号 31、32、38 边界正确",
+    "command": "python3 scripts/test.py --case Q14",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q14 PASS checks=8 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q14/serial.log"
+    },
+    "seconds": 0.28
+  },
+  {
+    "id": "Q15",
+    "purpose": "循声静音，在 0、6、48、300 步分别找鸟，再比较单声和双声及好感加速",
+    "expected": "声音和文字方向不矛盾。等待自己入镜与手动寻鸟奖励符合设计",
+    "command": "python3 scripts/test.py --case Q15",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "循声在四个等待区间举镜，长等待有声与静音 RMS [537.95, 0.0, 0.0]",
+      "trials": [
+        [
+          0,
+          -108,
+          10,
+          4.829501133786848,
+          4.829501133786848,
+          0
+        ],
+        [
+          6,
+          4294967188,
+          8,
+          5.433219954648526,
+          5.433219954648526,
+          0
+        ],
+        [
+          48,
+          -108,
+          51,
+          6.036938775510204,
+          7.221156462585034,
+          0
+        ],
+        [
+          300,
+          108,
+          302,
+          7.801655328798186,
+          16.230498866213154,
+          12
+        ],
+        [
+          300,
+          -108,
+          302,
+          17.01997732426304,
+          25.47204081632653,
+          0
+        ],
+        [
+          300,
+          108,
+          303,
+          26.029319727891156,
+          34.08664399092971,
+          0
+        ]
+      ],
+      "rms": [
+        537.95,
+        0.0,
+        0.0
+      ]
+    },
+    "seconds": 35.62
+  },
+  {
+    "id": "Q16",
+    "purpose": "各地合法鸟位举镜，等 48 步，按方向提示寻找。边走边找再测一次",
+    "expected": "无镜外死角，辽宁预告后的起飞概率为 100%，其他地区没有被强制起飞",
+    "command": "python3 scripts/test.py --case Q16",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q16 PASS checks=134401 observed=64512 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q16/serial.log"
+    },
+    "seconds": 0.22
+  },
+  {
+    "id": "Q17",
+    "purpose": "十二站地方章各做一组刚好成立和仅差一项的对照，含等待 47/48、零失误、金区端点和地点切换",
+    "expected": "只在满足时授予，一程一次，跨程保留，和日章、首领判定互不替代",
+    "command": "python3 scripts/test.py --case Q17",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q17 PASS checks=72 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q17/serial.log"
+    },
+    "seconds": 0.21
+  },
+  {
+    "id": "Q18",
+    "purpose": "日计划先拍后接、接后错拍、换计划、取消、同日多次尝试、跨天和重开",
+    "expected": "只记接取后的进度，成功加 4 分一次，切换或换日正确重置",
+    "command": "python3 scripts/test.py --case Q18",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q18 PASS checks=12 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q18/serial.log"
+    },
+    "seconds": 0.21
+  },
+  {
+    "id": "Q19",
+    "purpose": "同站连续重开和正常结束，分别完成四季飞行及十二地方章中的一项",
+    "expected": "明确重开是否推进季节，两项目标独立显示完成情况",
+    "command": "python3 scripts/test.py --case Q19",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574",
+        "layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+        "layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q19 PASS checks=24 observed=0 failed_line=0 / UI PASS",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q19/serial.log"
+    },
+    "seconds": 0.21
+  },
+  {
+    "id": "Q20",
+    "purpose": "比较队员人数 0/3/4/5/9/10/12，正反顺序调队、未满确认、B 取消、保存再读",
+    "expected": "只接受合法四人，不能选未签约者，取消不影响实队",
+    "command": "python3 scripts/test.py --case Q20",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q20 PASS checks=1015 observed=990 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q20/serial.log"
+    },
+    "seconds": 0.19
+  },
+  {
+    "id": "Q21",
+    "purpose": "12 名队员逐人替换，固定鸟种、大小、时段和路线，测试各技能命中及未命中",
+    "expected": "逐项加分准确，提示技能可见，同组不同顺序收益一致，辅助模式不凭空得分",
+    "command": "python3 scripts/test.py --case Q21",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q21 PASS checks=25 observed=16 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q21/serial.log"
+    },
+    "seconds": 0.21
+  },
+  {
+    "id": "Q22",
+    "purpose": "外航完成 0/1/2 次后查看目标页。全缺、只缺一只、已全收、换航线和重开",
+    "expected": "仅达标才解锁，首鸟只出现于约定航段，不直接填图鉴，也不污染夜航表",
+    "command": "python3 scripts/test.py --case Q22",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q22 PASS checks=12 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q22/serial.log"
+    },
+    "seconds": 0.21
+  },
+  {
+    "id": "Q23",
+    "purpose": "同种子比较固定按、最后一步平移、反向摇镜、持续跟随，含 17/18、23/24 步",
+    "expected": "操作门槛与教程一致，明确末步移动是否应得章。单个目标不得重复得章",
+    "command": "python3 scripts/test.py --case Q23",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q23 PASS checks=40 observed=20 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q23/serial.log"
+    },
+    "seconds": 0.2
+  },
+  {
+    "id": "Q24",
+    "purpose": "穷举相邻走法，叠加错时、体力不足、全拍、通行证及重返地图状态",
+    "expected": "提示对象、价格和 A 的结果吻合，每处设施都有路线可到达",
+    "command": "python3 scripts/test.py --case Q24",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q24 PASS checks=2798 observed=2616 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q24/serial.log"
+    },
+    "seconds": 0.19
+  },
+  {
+    "id": "Q25",
+    "purpose": "四个首领分别在首日、中途、最后一天达标，辽宁首领另比较起飞与停栖、准时等待和主动取消",
+    "expected": "普通通关条件没有被可选地方章改变，提前和迟到的失误不误授",
+    "command": "python3 scripts/test.py --case Q25",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q25 PASS checks=32 observed=16 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q25/serial.log"
+    },
+    "seconds": 0.2
+  },
+  {
+    "id": "Q26",
+    "purpose": "无辅助从空档连续走完十二站、四首领、礼物和签约，中途存盘重启再出海",
+    "expected": "无需直接写状态，前沿连续，普通键位可完成，收集与音轨跨站保留",
+    "command": "python3 scripts/test.py --case Q26",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "journey.py": "87867a48bbb1aabfd53196b53d1b12d933aa1d383e818a5212adaf4f5fcb1df9",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "无辅助经键盘走完十二站，四首领、十二份赠礼和签约，重启后出海三段均有记录",
+      "stations": [
+        {
+          "map_book": 0,
+          "crew": 1,
+          "reward_flags": 1,
+          "boss_mask": 0,
+          "unlocked": 1,
+          "cleared_mask": 1,
+          "assist": 0,
+          "record_count": 3,
+          "track": 1
+        },
+        {
+          "map_book": 1,
+          "crew": 3,
+          "reward_flags": 3,
+          "boss_mask": 0,
+          "unlocked": 2,
+          "cleared_mask": 3,
+          "assist": 0,
+          "record_count": 7,
+          "track": 1
+        },
+        {
+          "map_book": 2,
+          "crew": 7,
+          "reward_flags": 7,
+          "boss_mask": 4,
+          "unlocked": 3,
+          "cleared_mask": 7,
+          "assist": 0,
+          "record_count": 12,
+          "track": 1
+        },
+        {
+          "map_book": 3,
+          "crew": 15,
+          "reward_flags": 15,
+          "boss_mask": 4,
+          "unlocked": 4,
+          "cleared_mask": 15,
+          "assist": 0,
+          "record_count": 15,
+          "track": 2
+        },
+        {
+          "map_book": 4,
+          "crew": 31,
+          "reward_flags": 31,
+          "boss_mask": 4,
+          "unlocked": 5,
+          "cleared_mask": 31,
+          "assist": 0,
+          "record_count": 19,
+          "track": 2
+        },
+        {
+          "map_book": 5,
+          "crew": 63,
+          "reward_flags": 63,
+          "boss_mask": 36,
+          "unlocked": 6,
+          "cleared_mask": 63,
+          "assist": 0,
+          "record_count": 24,
+          "track": 2
+        },
+        {
+          "map_book": 6,
+          "crew": 127,
+          "reward_flags": 127,
+          "boss_mask": 36,
+          "unlocked": 7,
+          "cleared_mask": 127,
+          "assist": 0,
+          "record_count": 28,
+          "track": 4
+        },
+        {
+          "map_book": 7,
+          "crew": 255,
+          "reward_flags": 255,
+          "boss_mask": 36,
+          "unlocked": 8,
+          "cleared_mask": 255,
+          "assist": 0,
+          "record_count": 33,
+          "track": 3
+        },
+        {
+          "map_book": 8,
+          "crew": 511,
+          "reward_flags": 511,
+          "boss_mask": 292,
+          "unlocked": 9,
+          "cleared_mask": 511,
+          "assist": 0,
+          "record_count": 39,
+          "track": 3
+        },
+        {
+          "map_book": 9,
+          "crew": 1023,
+          "reward_flags": 1023,
+          "boss_mask": 292,
+          "unlocked": 10,
+          "cleared_mask": 1023,
+          "assist": 0,
+          "record_count": 43,
+          "track": 4
+        },
+        {
+          "map_book": 10,
+          "crew": 2047,
+          "reward_flags": 2047,
+          "boss_mask": 292,
+          "unlocked": 11,
+          "cleared_mask": 2047,
+          "assist": 0,
+          "record_count": 48,
+          "track": 4
+        },
+        {
+          "map_book": 11,
+          "crew": 4095,
+          "reward_flags": 4095,
+          "boss_mask": 2340,
+          "unlocked": 11,
+          "cleared_mask": 4095,
+          "assist": 0,
+          "record_count": 54,
+          "track": 6
+        }
+      ],
+      "checkpoint": {
+        "map_book": 6,
+        "reward_flags": 63,
+        "crew": 63,
+        "record_count": 24,
+        "atlas_seen": 14996043,
+        "boss_mask": 36,
+        "unlocked": 6
+      }
+    },
+    "seconds": 628.17
+  },
+  {
+    "id": "Q27",
+    "purpose": "庆祝时分别自然播完、A/B 跳过、Enter 询问后取消或出发。覆盖无照片、置顶、旧档、只通辽宁",
+    "expected": "展示真实数据，空相册可退出，展览不重复奖励，单站辅助通关不误报全旅程完成",
+    "command": "python3 scripts/test.py --case Q27",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574",
+        "layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+        "layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q27 PASS checks=36 observed=15 failed_line=0 / UI PASS",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q27/serial.log"
+    },
+    "seconds": 0.16
+  },
+  {
+    "id": "Q28",
+    "purpose": "标题、读档、取消、关于页、码头、组队、换装、暂停、礼物往返，记录曲号、曲位和切换次数",
+    "expected": "临时菜单继承背景音乐，真正换地区才按约定切换",
+    "command": "python3 scripts/test.py --case Q28",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "标题、读档、关于、暂停、换装、礼物、码头及组队的曲号与曲位均正确",
+      "samples": [
+        [
+          "title",
+          0,
+          0,
+          45021
+        ],
+        [
+          "load",
+          0,
+          0,
+          67151
+        ],
+        [
+          "back",
+          0,
+          0,
+          89033
+        ],
+        [
+          "about",
+          0,
+          0,
+          111133
+        ],
+        [
+          "land",
+          1,
+          1,
+          19661
+        ],
+        [
+          "pause",
+          1,
+          1,
+          41784
+        ],
+        [
+          "outfit",
+          1,
+          1,
+          85792
+        ],
+        [
+          "gifts",
+          1,
+          1,
+          107903
+        ],
+        [
+          "port",
+          5,
+          2,
+          8027
+        ],
+        [
+          "team",
+          5,
+          2,
+          30118
+        ],
+        [
+          "port2",
+          5,
+          2,
+          52217
+        ]
+      ]
+    },
+    "seconds": 17.1
+  },
+  {
+    "id": "Q29",
+    "purpose": "P/M/F5/F9/F10 发多次按下再松开，对比三次完整按松，另测长按方向",
+    "expected": "系统开关和快照只触发期望次数，方向移动仍连续",
+    "command": "python3 scripts/test.py --case Q29",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "五个热键均为长按一次、分按三次，地图长按右键移动 3 格",
+      "counts": {
+        "pTrue": 1,
+        "pFalse": 3,
+        "mTrue": 1,
+        "mFalse": 3,
+        "f5True": 1,
+        "f5False": 3,
+        "f9True": 1,
+        "f9False": 3,
+        "f10True": 1,
+        "f10False": 3
+      }
+    },
+    "seconds": 10.88
+  },
+  {
+    "id": "Q30",
+    "purpose": "A/Z/空格及 B/X 交叠按松，窗口失焦、重新获焦、暂停和 F9 时松键，试相反方向同时按",
+    "expected": "不吞关键释放，按键掩码回零，一次快门不重复结算",
+    "command": "python3 scripts/test.py --case Q30",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+        "window.py": "6eb97ed34def3e98387d56994023e6c1949908c1fd4429dc8ffd8c9fe78697ee"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "GTK 焦点移出、移入，别名交叉、相反方向、暂停及快照释放均归零",
+      "masks": [
+        1,
+        1,
+        0,
+        2,
+        0,
+        16,
+        0
+      ],
+      "focus": [
+        32,
+        0
+      ]
+    },
+    "seconds": 17.76
+  },
+  {
+    "id": "Q31",
+    "purpose": "秘籍两种左右顺序，29/30/31 步边界，错误后缀、换场、开启后进入锁区并关闭",
+    "expected": "时间边界与声明一致，失败不误开，关闭后位置合法且不跳过普通前沿",
+    "command": "python3 scripts/test.py --case Q31",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+        "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "EXTRA Q31 PASS checks=26 observed=0 failed_line=0",
+      "source": "scripts/qa/guest.c",
+      "log": "build/qa/Q31/serial.log"
+    },
+    "seconds": 0.17
+  },
+  {
+    "id": "Q32",
+    "purpose": "海上 419/420、599/600、855/899 步附近 F5，等待 0.2/2/20 秒再 F9，跨事件和结算",
+    "expected": "只计恢复后时间，事件、船铃、有效航段各一次，首帧不跨段",
+    "command": "python3 scripts/test.py --case Q32",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "三种等待时间跨三个航段，快照、事件、有效段及船铃次数核对",
+      "samples": [
+        [
+          419,
+          0.2,
+          419,
+          418,
+          1
+        ],
+        [
+          599,
+          0.2,
+          606,
+          605,
+          2
+        ],
+        [
+          855,
+          0.2,
+          855,
+          854,
+          3
+        ],
+        [
+          420,
+          2,
+          420,
+          419,
+          1
+        ],
+        [
+          600,
+          2,
+          606,
+          605,
+          2
+        ],
+        [
+          899,
+          2,
+          899,
+          898,
+          3
+        ],
+        [
+          419,
+          20,
+          419,
+          418,
+          1
+        ],
+        [
+          600,
+          20,
+          599,
+          599,
+          2
+        ],
+        [
+          855,
+          20,
+          855,
+          854,
+          3
+        ]
+      ]
+    },
+    "seconds": 181.74
+  },
+  {
+    "id": "Q33",
+    "purpose": "在长 DMA、队员编辑、奖励卡、确认框、徽章提示、对焦倒计时中 F5/F9，重复两次",
+    "expected": "画面与状态一致，旧音效不重放，奖励与队员提交不重复",
+    "command": "python3 scripts/test.py --case Q33",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "五种界面各恢复两次，另在长 DMA 剩余 63488 单元时保存，恢复两轮并比较图鉴像素",
+      "checks": [
+        [
+          22,
+          1,
+          0
+        ],
+        [
+          22,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          18,
+          1,
+          0
+        ],
+        [
+          18,
+          1,
+          0
+        ],
+        [
+          24,
+          30,
+          30,
+          0
+        ],
+        [
+          24,
+          30,
+          30,
+          0
+        ]
+      ],
+      "dma": {
+        "remaining": 63488,
+        "cycles": 2,
+        "completions": 4
+      }
+    },
+    "seconds": 40.61
+  },
+  {
+    "id": "Q34",
+    "purpose": "自制内核内构造接近微秒计时器回绕的起点，再进行跨 72 分钟会话",
+    "expected": "计时差按无符号回绕处理，串口、音乐、帧与输入持续推进",
+    "command": "python3 scripts/test.py --case Q34",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "longchecks.py": "4b905af168806862704f5ea99a5f01f1c45c31111154d52af78619b74644e03c",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "virtual_s": 4340.94,
+      "accelerated": true,
+      "wall_s": 73.79,
+      "reports": 4085,
+      "before": {
+        "us": 4294173076,
+        "ins": 60095170,
+        "audio": 29199917,
+        "loops": 31970,
+        "frames": 381,
+        "playing": 1,
+        "track": 0,
+        "trackpos": 367778,
+        "effects": 75,
+        "switches": 0,
+        "snapshot": 0,
+        "fault": 0,
+        "kq": 0,
+        "iq": 0,
+        "krd": 1,
+        "kmask": 0,
+        "phase": 0,
+        "habitat": 0,
+        "energy": 9,
+        "day": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "after": {
+        "us": 257448,
+        "ins": 60109506,
+        "audio": 29207085,
+        "loops": 31977,
+        "frames": 381,
+        "playing": 1,
+        "track": 0,
+        "trackpos": 374946,
+        "effects": 75,
+        "switches": 0,
+        "snapshot": 0,
+        "fault": 0,
+        "kq": 0,
+        "iq": 0,
+        "krd": 1,
+        "kmask": 0,
+        "phase": 0,
+        "habitat": 0,
+        "energy": 9,
+        "day": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "last": {
+        "us": 183415004,
+        "ins": 62722058,
+        "audio": 30487589,
+        "loops": 33379,
+        "frames": 398,
+        "playing": 1,
+        "track": 0,
+        "trackpos": 137969,
+        "effects": 79,
+        "switches": 0,
+        "snapshot": 0,
+        "fault": 0,
+        "kq": 0,
+        "iq": 0,
+        "krd": 1,
+        "kmask": 0,
+        "phase": 0,
+        "habitat": 0,
+        "energy": 9,
+        "day": 1,
+        "score": 0,
+        "seen": 0
+      }
+    },
+    "seconds": 74.04
+  },
+  {
+    "id": "Q35",
+    "purpose": "七曲各跨两次回绕，分别采集音乐独奏、音效独奏、两者叠加、全静音及恢复",
+    "expected": "正常播放无异常长静音，静音独立，回绕不出现明显峰值或卡顿，缺失样本不能算通过",
+    "command": "python3 scripts/test.py --case Q35",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "music.py": "e89bd501d510fdb833f56d770cf698496e9580b6a5f6d8389462ccb2419b5ff4",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "七曲各回绕两次，逐段核对独奏、混合、全静音和恢复录音",
+      "tracks": {
+        "0": {
+          "solo": [
+            1.9966666666666666,
+            46.48609977324263
+          ],
+          "wraps": [
+            22.898208616780042,
+            45.858435374149664
+          ],
+          "mix": [
+            46.9040589569161,
+            48.08827664399093
+          ],
+          "effects": [
+            48.48301587301587,
+            49.69045351473923
+          ],
+          "mute": [
+            50.085192743764175,
+            51.29263038548753
+          ],
+          "resume": [
+            51.68736961451247,
+            52.871587301587304
+          ],
+          "windows": 222,
+          "minimum": 1298.91,
+          "peak": [
+            8960,
+            8960
+          ],
+          "rms": {
+            "mix": 2781.6,
+            "effects": 700.86,
+            "mute": 0.0,
+            "resume": 2654.78
+          }
+        },
+        "4": {
+          "solo": [
+            55.03104308390023,
+            121.55621315192744
+          ],
+          "wraps": [
+            86.96637188208616,
+            120.12560090702948
+          ],
+          "mix": [
+            121.95095238095239,
+            123.13517006802721
+          ],
+          "effects": [
+            123.55312925170068,
+            124.73734693877552
+          ],
+          "mute": [
+            125.15530612244898,
+            126.33952380952381
+          ],
+          "resume": [
+            126.75748299319729,
+            127.9417006802721
+          ],
+          "windows": 332,
+          "minimum": 205.69,
+          "peak": [
+            3839,
+            4351
+          ],
+          "rms": {
+            "mix": 2523.35,
+            "effects": 707.7,
+            "mute": 0.0,
+            "resume": 2108.88
+          }
+        },
+        "6": {
+          "solo": [
+            132.09807256235828,
+            167.5549433106576
+          ],
+          "wraps": [
+            148.40578231292517,
+            166.12995464852608
+          ],
+          "mix": [
+            167.94968253968253,
+            169.13390022675736
+          ],
+          "effects": [
+            169.55185941043084,
+            170.73607709750567
+          ],
+          "mute": [
+            171.1308163265306,
+            172.33825396825398
+          ],
+          "resume": [
+            172.8026530612245,
+            173.9868707482993
+          ],
+          "windows": 177,
+          "minimum": 827.75,
+          "peak": [
+            5631,
+            5631
+          ],
+          "rms": {
+            "mix": 2155.99,
+            "effects": 707.7,
+            "mute": 0.0,
+            "resume": 1985.41
+          }
+        },
+        "1": {
+          "solo": [
+            176.0998866213152,
+            210.5582993197279
+          ],
+          "wraps": [
+            192.07031746031745,
+            209.36319727891157
+          ],
+          "mix": [
+            210.97625850340137,
+            212.1604761904762
+          ],
+          "effects": [
+            212.55521541950114,
+            213.76265306122448
+          ],
+          "mute": [
+            214.15739229024942,
+            215.34160997732425
+          ],
+          "resume": [
+            215.75956916099773,
+            216.94378684807256
+          ],
+          "windows": 172,
+          "minimum": 208.65,
+          "peak": [
+            4096,
+            4608
+          ],
+          "rms": {
+            "mix": 1905.44,
+            "effects": 700.87,
+            "mute": 0.0,
+            "resume": 2294.89
+          }
+        },
+        "2": {
+          "solo": [
+            219.14968253968254,
+            278.6159863945578
+          ],
+          "wraps": [
+            247.9168934240363,
+            277.86696145124716
+          ],
+          "mix": [
+            279.0339455782313,
+            280.21816326530615
+          ],
+          "effects": [
+            280.6129024943311,
+            281.7971201814059
+          ],
+          "mute": [
+            282.21507936507936,
+            283.39929705215417
+          ],
+          "resume": [
+            283.79403628117916,
+            285.0014739229025
+          ],
+          "windows": 297,
+          "minimum": 170.27,
+          "peak": [
+            4095,
+            4095
+          ],
+          "rms": {
+            "mix": 2833.26,
+            "effects": 707.7,
+            "mute": 0.0,
+            "resume": 2192.16
+          }
+        },
+        "3": {
+          "solo": [
+            287.1377097505669,
+            330.65190476190475
+          ],
+          "wraps": [
+            307.68555555555554,
+            329.3108616780046
+          ],
+          "mix": [
+            331.0466439909297,
+            332.23086167800454
+          ],
+          "effects": [
+            332.648820861678,
+            333.8330385487528
+          ],
+          "mute": [
+            334.22777777777776,
+            335.4119954648526
+          ],
+          "resume": [
+            335.8299546485261,
+            337.0141723356009
+          ],
+          "windows": 217,
+          "minimum": 688.09,
+          "peak": [
+            8192,
+            8192
+          ],
+          "rms": {
+            "mix": 2640.0,
+            "effects": 707.7,
+            "mute": 0.0,
+            "resume": 1014.43
+          }
+        },
+        "5": {
+          "solo": [
+            343.19068027210886,
+            397.6414739229025
+          ],
+          "wraps": [
+            368.8719047619048,
+            396.3661451247166
+          ],
+          "mix": [
+            398.0362131519274,
+            399.2204308390023
+          ],
+          "effects": [
+            399.63839002267576,
+            400.82260770975057
+          ],
+          "mute": [
+            401.2173469387755,
+            402.4015646258503
+          ],
+          "resume": [
+            402.7963038548753,
+            404.00374149659865
+          ],
+          "windows": 272,
+          "minimum": 363.29,
+          "peak": [
+            1280,
+            1280
+          ],
+          "rms": {
+            "mix": 2719.63,
+            "effects": 707.7,
+            "mute": 0.0,
+            "resume": 1548.81
+          }
+        }
+      }
+    },
+    "seconds": 405.89
+  },
+  {
+    "id": "Q36",
+    "purpose": "音效队列拥塞时同时触发礼物、徽章、存档和全屏切换。采集输入到画面提交的中位数、95 分位及最大值",
+    "expected": "不吞掉释放，关键反馈优先，无长时间音频断流。按基线对比延迟",
+    "command": "python3 scripts/test.py --case Q36",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "满队列时注入礼物和徽章，联动 F5 与图鉴翻转，16 次共 32 个高优先级音效进入声部，另记录普通按键延迟",
+      "stress": {
+        "no_load": {
+          "median": 95.185,
+          "p95": 96.07,
+          "maximum": 96.07,
+          "ms": [
+            94.73,
+            95.76,
+            95.36,
+            95.56,
+            95.59,
+            43.01,
+            94.64,
+            43.17,
+            95.62,
+            43.25,
+            95.01,
+            95.73,
+            96.06,
+            43.32,
+            94.87,
+            96.07
+          ]
+        },
+        "under_load": {
+          "median": 96.61500000000001,
+          "p95": 98.17,
+          "maximum": 98.17,
+          "ms": [
+            98.17,
+            97.35,
+            96.93,
+            96.86,
+            96.65,
+            97.57,
+            97.55,
+            96.22,
+            96.07,
+            96.58,
+            96.65,
+            44.31,
+            96.25,
+            44.77,
+            95.87,
+            96.04
+          ]
+        },
+        "full": 16,
+        "voices": 32,
+        "minimum_rms": 584.98
+      },
+      "median": 96.8,
+      "p95": 149.9,
+      "maximum": 150.8,
+      "minimum_rms": 419.76,
+      "ms": [
+        97.8,
+        96.5,
+        149.4,
+        97.1,
+        96.6,
+        96.3,
+        96.2,
+        96.2,
+        96.1,
+        96.4,
+        148.6,
+        96.0,
+        96.5,
+        97.2,
+        96.3,
+        97.3,
+        97.8,
+        97.3,
+        97.1,
+        150.8,
+        97.2,
+        96.6,
+        97.0,
+        97.0,
+        97.1,
+        97.3,
+        96.5,
+        96.5,
+        96.3,
+        149.9,
+        96.5,
+        96.0
+      ]
+    },
+    "seconds": 38.17
+  },
+  {
+    "id": "Q37",
+    "purpose": "连续采集路线切换、对话、成就、海平移、手记翻页与展览的已提交帧，再在实际 GTK 窗口复核",
+    "expected": "不黑屏、不撕裂、不复用上一个对象，文字与图层不互相覆盖",
+    "command": "python3 scripts/test.py --case Q37",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+        "window.py": "6eb97ed34def3e98387d56994023e6c1949908c1fd4429dc8ffd8c9fe78697ee"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "QEMU ARM / FeatherOS",
+    "status": "PASS",
+    "actual": {
+      "summary": "六场景逐帧核对 PL110 提交前的 600×400 像素与 GBA 快照，另取 GTK 客户区实图。范围限于虚拟显示设备。",
+      "samples": {
+        "route": {
+          "distinct": 2,
+          "before": 17,
+          "after": 17,
+          "gtk_colours": 20,
+          "publications": 20
+        },
+        "badges": {
+          "distinct": 2,
+          "before": 20,
+          "after": 26,
+          "gtk_colours": 8,
+          "publications": 26
+        },
+        "guide": {
+          "distinct": 4,
+          "before": 26,
+          "after": 30,
+          "gtk_colours": 66,
+          "publications": 33
+        },
+        "book": {
+          "distinct": 5,
+          "before": 81,
+          "after": 89,
+          "gtk_colours": 50,
+          "publications": 89
+        },
+        "sea": {
+          "distinct": 6,
+          "before": 40,
+          "after": 48,
+          "gtk_colours": 21,
+          "publications": 48
+        },
+        "exhibit": {
+          "distinct": 11,
+          "before": 64,
+          "after": 72,
+          "gtk_colours": 9,
+          "publications": 78
+        }
+      },
+      "total": 334
+    },
+    "seconds": 58.76
+  },
+  {
+    "id": "Q38",
+    "purpose": "对 39 个名称、学名、笔记，12 位向导、全部礼物、最大分数、空相册和短时闪动提示检查布局",
+    "expected": "不裁字、不叠字，灰度或静音条件仍能判断状态，键位提示对应当前页",
+    "command": "python3 scripts/test.py --case Q38",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+        "layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "Linux / layout",
+    "status": "PASS",
+    "actual": {
+      "summary": "扫描 833 页，布局与灰度检查异常 0 处，2047 大字正确显示 13/13，图册与返回提示 114/148，静音徽章提示 36 次",
+      "errors": [],
+      "checks": [
+        1,
+        1,
+        1,
+        114,
+        148,
+        36
+      ]
+    },
+    "seconds": 0.21
+  },
+  {
+    "id": "Q39",
+    "purpose": "在目标 Linux 环境与最低支持的 QEMU 8.2 中各跑构建、单项和全量回归。比较单进程与三进程，断开可用音频后端再恢复",
+    "expected": "命令可复现，失败明确，分组与单项结果一致，不能误用旧二进制",
+    "command": "python3 scripts/test.py --case Q39",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "release.py": "c595610024272018771f1e785f224e2e239e5b9419617563dcb6a43610808f7d",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "Linux / release",
+    "status": "PASS",
+    "actual": {
+      "summary": "4/4 版本与并发组合通过",
+      "runs": [
+        {
+          "version": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1)",
+          "jobs": 1,
+          "passed": 245,
+          "seconds": 846.52,
+          "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+        },
+        {
+          "version": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+          "jobs": 1,
+          "passed": 245,
+          "seconds": 866.61,
+          "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+        },
+        {
+          "version": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1)",
+          "jobs": 3,
+          "passed": 245,
+          "seconds": 295.43,
+          "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+        },
+        {
+          "version": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+          "jobs": 3,
+          "passed": 245,
+          "seconds": 286.31,
+          "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+        }
+      ],
+      "failures": []
+    },
+    "seconds": 1511.22
+  },
+  {
+    "id": "Q40",
+    "purpose": "最终 ZIP 解压到新目录，核对清单与演示版本，重新从源码构建并执行测试，复查每个报告编号",
+    "expected": "不含个人存档和临时盘，卡带、内核、成绩、报告和视频来源可对应，缺项有明确错误",
+    "command": "python3 scripts/test.py --case Q40",
+    "stamp": {
+      "build": {
+        "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+        "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+        "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+        "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+      },
+      "code": {
+        "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+        "release.py": "c595610024272018771f1e785f224e2e239e5b9419617563dcb6a43610808f7d",
+        "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+      },
+      "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+    },
+    "environment": "Linux / release",
+    "status": "PARTIAL",
+    "actual": {
+      "summary": "开发包清单、重建和全量测试通过，缺视频时严格提交被拒绝。未录制或核验新版演示。",
+      "rebuild": {
+        "status": "PASS",
+        "method": "fresh temporary directory; prebuilt build/ removed before build",
+        "commands": [
+          [
+            "python3",
+            "scripts/build.py"
+          ],
+          [
+            "python3",
+            "scripts/test.py",
+            "--jobs",
+            "3"
+          ],
+          [
+            "python3",
+            "src/game/check_mgba.py"
+          ],
+          [
+            "python3",
+            "scripts/verify_results.py"
+          ]
+        ],
+        "docs_count": 245,
+        "archive_sha256": "bd817569830d22ec95976324c6491e0034925d0b1e8b3720f4a9267bd6ac89f3",
+        "archive_freshness": "manifest and extracted contents checked against all current inputs",
+        "checked_at": "2027-01-01T12:46:34Z",
+        "reproducible_sha256": {
+          "build/kernel.elf": {
+            "original": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+            "clean": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696"
+          },
+          "build/feather.gba": {
+            "original": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+            "clean": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e"
+          },
+          "build/music.pcm": {
+            "original": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+            "clean": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a"
+          },
+          "build/effects.pcm": {
+            "original": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869",
+            "clean": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+          }
+        }
+      }
+    },
+    "seconds": 453.19
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "id": "Q02",
+  "purpose": "将已迁移但关系未恢复的状态另存、重启、再导入，完成一次约拍",
+  "expected": "可达满好感，首次效果仅触发一次，礼物和成就不重发",
+  "command": "python3 scripts/test.py --case Q02",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "导入后另存、重启、重载与再次导入，关系 3→7，重复开关手记未重复发奖",
+    "badges": 4097
+  },
+  "seconds": 19.61
+}

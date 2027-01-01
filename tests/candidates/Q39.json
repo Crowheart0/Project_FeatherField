@@ -1,0 +1,57 @@
+{
+  "id": "Q39",
+  "purpose": "在目标 Linux 环境与最低支持的 QEMU 8.2 中各跑构建、单项和全量回归。比较单进程与三进程，断开可用音频后端再恢复",
+  "expected": "命令可复现，失败明确，分组与单项结果一致，不能误用旧二进制",
+  "command": "python3 scripts/test.py --case Q39",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "release.py": "c595610024272018771f1e785f224e2e239e5b9419617563dcb6a43610808f7d",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+  },
+  "environment": "Linux / release",
+  "status": "PASS",
+  "actual": {
+    "summary": "4/4 版本与并发组合通过",
+    "runs": [
+      {
+        "version": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1)",
+        "jobs": 1,
+        "passed": 245,
+        "seconds": 846.52,
+        "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+      },
+      {
+        "version": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+        "jobs": 1,
+        "passed": 245,
+        "seconds": 866.61,
+        "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+      },
+      {
+        "version": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1)",
+        "jobs": 3,
+        "passed": 245,
+        "seconds": 295.43,
+        "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+      },
+      {
+        "version": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+        "jobs": 3,
+        "passed": 245,
+        "seconds": 286.31,
+        "backend_error": "qemu-system-arm: -audiodev missing,id=sound: Parameter 'driver' does not accept value 'missing'\n"
+      }
+    ],
+    "failures": []
+  },
+  "seconds": 1511.22
+}

@@ -1,0 +1,19 @@
+{
+  "id": "CAM-09",
+  "purpose": "用升级前卡带标识构造旧相册并通过主菜单导入",
+  "expected": "保留原照片和行为，不虚构原始像素或分数",
+  "command": "python3 scripts/test.py --case CAM-09",
+  "environment": "QEMU ARM / FeatherOS",
+  "build": {
+    "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+    "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "actual": {
+    "photo": 15,
+    "behavior": 8,
+    "score": null
+  },
+  "status": "PASS"
+}

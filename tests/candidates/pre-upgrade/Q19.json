@@ -1,0 +1,30 @@
+{
+  "id": "Q19",
+  "purpose": "同站连续重开和正常结束，分别完成四季飞行及十二地方章中的一项",
+  "expected": "明确重开是否推进季节，两项目标独立显示完成情况",
+  "command": "python3 scripts/test.py --case Q19",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "guest.c": "3c45299e7dbedb9b769304430e7ecbb0b3ee1d8f34db7593f1d5e6d034b297ae",
+      "layout.py": "4bd70ea13280841848932143db05214221344424a8f0a63991896a24761a2fb3",
+      "layout.c": "202d731e867fd91a5198ce873d4c068defee4712c8c93b910ba6eab8aa9da546"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "FAIL",
+  "actual": {
+    "summary": "EXTRA Q19 PASS checks=24 observed=0 failed_line=0 / UI FAIL",
+    "source": "scripts/qa/guest.c",
+    "log": "build/qa/Q19/serial.log"
+  },
+  "seconds": 9.15
+}

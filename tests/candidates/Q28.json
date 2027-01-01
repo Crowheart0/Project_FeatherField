@@ -1,0 +1,95 @@
+{
+  "id": "Q28",
+  "purpose": "标题、读档、取消、关于页、码头、组队、换装、暂停、礼物往返，记录曲号、曲位和切换次数",
+  "expected": "临时菜单继承背景音乐，真正换地区才按约定切换",
+  "command": "python3 scripts/test.py --case Q28",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+    },
+    "base": "b99e50fc3d34e4a932d2683c67174d8dd7f683f511ea3a9e36ee35cd499fc0ee"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "标题、读档、关于、暂停、换装、礼物、码头及组队的曲号与曲位均正确",
+    "samples": [
+      [
+        "title",
+        0,
+        0,
+        45021
+      ],
+      [
+        "load",
+        0,
+        0,
+        67151
+      ],
+      [
+        "back",
+        0,
+        0,
+        89033
+      ],
+      [
+        "about",
+        0,
+        0,
+        111133
+      ],
+      [
+        "land",
+        1,
+        1,
+        19661
+      ],
+      [
+        "pause",
+        1,
+        1,
+        41784
+      ],
+      [
+        "outfit",
+        1,
+        1,
+        85792
+      ],
+      [
+        "gifts",
+        1,
+        1,
+        107903
+      ],
+      [
+        "port",
+        5,
+        2,
+        8027
+      ],
+      [
+        "team",
+        5,
+        2,
+        30118
+      ],
+      [
+        "port2",
+        5,
+        2,
+        52217
+      ]
+    ]
+  },
+  "seconds": 17.1
+}

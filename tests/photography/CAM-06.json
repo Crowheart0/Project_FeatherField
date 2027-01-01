@@ -1,0 +1,25 @@
+{
+  "id": "CAM-06",
+  "purpose": "真实键盘拍摄欧亚鸲，查看详情、首张和置顶，保存后重启",
+  "expected": "评分分项合法，首张、置顶与相册一致，重启后分数及像素一致",
+  "command": "python3 scripts/test.py --case CAM-06",
+  "environment": "QEMU ARM / FeatherOS",
+  "build": {
+    "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+    "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "actual": {
+    "components": [
+      8,
+      17,
+      20,
+      20,
+      17
+    ],
+    "total": 82,
+    "frame": "2583c43de6f1761e7c34da9ba0b45c9ad53af3c377659f39c83ce9cd89471b0b"
+  },
+  "status": "PASS"
+}

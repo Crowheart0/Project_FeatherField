@@ -1,0 +1,28 @@
+{
+  "id": "Q21",
+  "purpose": "12 名队员逐人替换，固定鸟种、大小、时段和路线，测试各技能命中及未命中",
+  "expected": "逐项加分准确，提示技能可见，同组不同顺序收益一致，辅助模式不凭空得分",
+  "command": "python3 scripts/test.py --case Q21",
+  "stamp": {
+    "build": {
+      "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+      "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "guest.c": "3c45299e7dbedb9b769304430e7ecbb0b3ee1d8f34db7593f1d5e6d034b297ae"
+    },
+    "base": "bae915532b1404d9d502b058df4efce83a7dcb66ff9c183b3ecc99cc612a3047"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "EXTRA Q21 PASS checks=25 observed=16 failed_line=0",
+    "source": "scripts/qa/guest.c",
+    "log": "build/qa/Q21/serial.log"
+  },
+  "seconds": 0.14
+}

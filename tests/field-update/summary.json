@@ -1,0 +1,11 @@
+{
+  "id": "G15",
+  "status": "PASS",
+  "method": "QEMU keyboard; read-only state",
+  "checks": [
+    "burst skips track, records once, costs four energy including travel",
+    "stationary composition retained",
+    "local revisit begins at familiar perch"
+  ],
+  "sha256_rom": "f961379987c4e147d0fd2250932790a3af1d2962a65311b27452a64c5cbf8555"
+}
