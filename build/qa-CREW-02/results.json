@@ -1,0 +1,12 @@
+[
+  {
+    "id": "CREW-02",
+    "purpose": "导入前版 ROM 的 12 名签约者样本，三页名册，替换首位后登船。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CREW-02",
+    "expected": "12 人保留，四人掩码 30，无伪造照片。",
+    "actual": "pages=3, crew=4095, squad=30, prints=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-072712-182896/team/"
+  }
+]

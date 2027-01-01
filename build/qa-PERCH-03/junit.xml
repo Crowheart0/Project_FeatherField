@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="0"><testcase name="PERCH-03" classname="QEMU ARM926 / PL050 + QMP"><system-out>same=True, flight timer=1677</system-out></testcase></testsuite>

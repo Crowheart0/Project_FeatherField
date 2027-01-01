@@ -1,0 +1,41 @@
+BOOT FeatherOS ARM926 versatilepb
+TEST CPU-01 PASS
+TEST CPU-02 PASS
+TEST CPU-03 PASS
+TEST CPU-04 PASS
+TEST BUS-01 PASS
+TEST BUS-02 PASS
+TEST BUS-03 PASS
+TEST DMA-01 PASS
+TEST CPU-06 PASS
+TEST CPU-07 PASS
+TEST CPU-08 PASS
+TEST DMA-02 PASS
+TEST DMA-03 PASS
+TEST CPU-05 PASS
+TEST SCHED-01 PASS
+TEST SCHED-02 PASS
+TEST QUEUE-01 PASS
+TEST SNAP-01 PASS
+TEST SNAP-02 PASS
+TEST CPU-09 PASS
+TEST CPU-11 PASS
+TEST CPU-10 PASS
+TEST BUS-04 PASS
+TEST BUS-05 PASS
+TEST KEY-01 PASS
+TEST DMA-04 PASS
+TEST DMA-05 PASS
+TEST DMA-06 PASS
+TEST SCHED-03 PASS
+TEST SCHED-04 PASS
+TEST QUEUE-02 PASS
+TEST SNAP-04 PASS
+TEST SAVE-05 PASS
+TEST SAVE-06 PASS
+TEST GAME-01 PASS
+SELFTEST failures=0
+READY ROM=524288
+STAT us=1055721 ins=6792327 audio=22880 loops=3464 frames=37 playing=1 track=0 trackpos=22880 effects=0 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=2056009 ins=13422853 audio=44948 loops=6844 frames=49 playing=1 track=1 trackpos=20283 effects=4 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=16 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=3056288 ins=20133317 audio=67211 loops=10189 frames=56 playing=1 track=1 trackpos=42546 effects=6 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=8 habitat=0 energy=9 day=1 score=0 seen=0

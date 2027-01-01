@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="0"><testcase name="CLOCK-01" classname="QEMU ARM926 / PL050 + QMP"><system-out>saved, later, restored, excess=[(86, 212, 94, -4.1), (98, 224, 107, -3.1), (110, 236, 118, -4.1)]</system-out></testcase></testsuite>

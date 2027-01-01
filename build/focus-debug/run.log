@@ -1,0 +1,4 @@
+field phase 1 hab 0 sel 0
+after z1: phase 16 bird_x 30 bird_y 8 cam 0
+after center: cam 24 phase 16
+after z2: phase 6

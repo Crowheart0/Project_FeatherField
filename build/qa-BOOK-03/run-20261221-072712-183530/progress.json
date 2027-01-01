@@ -1,0 +1,12 @@
+{
+  "BOOK-03": {
+    "id": "BOOK-03",
+    "purpose": "首拍后在手记置顶，逐页浏览，开启循声，保存并重启加载。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOOK-03",
+    "expected": "五页画面不同，照片、置顶和模式持久化。",
+    "actual": "pages=5, print=14, favorite=1, trail=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-072712-183530/prints/"
+  }
+}

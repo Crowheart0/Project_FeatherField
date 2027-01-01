@@ -1,0 +1,46 @@
+BOOT FeatherOS ARM926 versatilepb
+TEST CPU-01 PASS
+TEST CPU-02 PASS
+TEST CPU-03 PASS
+TEST CPU-04 PASS
+TEST BUS-01 PASS
+TEST BUS-02 PASS
+TEST BUS-03 PASS
+TEST DMA-01 PASS
+TEST CPU-06 PASS
+TEST CPU-07 PASS
+TEST CPU-08 PASS
+TEST DMA-02 PASS
+TEST DMA-03 PASS
+TEST CPU-05 PASS
+TEST SCHED-01 PASS
+TEST QUEUE-01 PASS
+TEST SNAP-01 PASS
+TEST SNAP-02 PASS
+TEST GAME-01 PASS
+SELFTEST failures=0
+READY ROM=524288
+STAT us=1020321 ins=6585112 audio=22908 loops=3239 frames=161 playing=1 snapshot=0 fault=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=2020368 ins=13002430 audio=44980 loops=6438 frames=321 playing=1 snapshot=0 fault=0 phase=1 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=3020524 ins=19492068 audio=67046 loops=9646 frames=482 playing=1 snapshot=0 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+EVENT SNAPSHOT SAVED
+STAT us=4020714 ins=25668352 audio=89155 loops=12692 frames=634 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=5020971 ins=32167456 audio=111265 loops=15879 frames=793 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=6021266 ins=38690064 audio=133349 loops=19087 frames=954 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=7021369 ins=44075984 audio=155225 loops=21724 frames=1086 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=8021633 ins=50563632 audio=177317 loops=24896 frames=1244 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=9021739 ins=56011744 audio=199417 loops=27576 frames=1378 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=10021871 ins=62169216 audio=221498 loops=30593 frames=1529 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=11021868 ins=68691824 audio=243579 loops=33801 frames=1690 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=12021877 ins=74734688 audio=265672 loops=36762 frames=1838 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=13022130 ins=80462768 audio=287568 loops=39563 frames=1978 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=14022322 ins=85802560 audio=309662 loops=42187 frames=2109 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=15022533 ins=91591328 audio=331776 loops=45027 frames=2251 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=16022588 ins=97052052 audio=353822 loops=47710 frames=2385 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=17022855 ins=103245760 audio=375939 loops=50751 frames=2537 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=18023038 ins=109643600 audio=397786 loops=53876 frames=2693 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=19023347 ins=115730692 audio=419872 loops=56865 frames=2843 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=20023404 ins=119557792 audio=441984 loops=58750 frames=2937 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=21023617 ins=124603904 audio=464070 loops=61221 frames=3061 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=22023728 ins=131103984 audio=486161 loops=64418 frames=3220 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0
+STAT us=23023854 ins=137434016 audio=508235 loops=67513 frames=3375 playing=1 snapshot=1 fault=0 phase=4 habitat=1 energy=9 day=1 score=0 seen=0

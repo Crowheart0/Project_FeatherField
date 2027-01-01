@@ -1,0 +1,734 @@
+{
+  "reviewed": "2026-12-08",
+  "scope": "Annual provincial occurrence; not a same-season census",
+  "maps": [
+    {
+      "name": "Shanghai",
+      "habitats": [
+        [
+          {
+            "id": 0,
+            "name": "EUROPEAN ROBIN",
+            "scientific": "ERITHACUS RUBECULA"
+          },
+          {
+            "id": 1,
+            "name": "LIGHT-VENTED BULBUL",
+            "scientific": "PYCNONOTUS SINENSIS"
+          },
+          {
+            "id": 2,
+            "name": "SPOTTED DOVE",
+            "scientific": "SPILOPELIA CHINENSIS"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 4,
+            "name": "LITTLE EGRET",
+            "scientific": "EGRETTA GARZETTA"
+          },
+          {
+            "id": 5,
+            "name": "NIGHT HERON",
+            "scientific": "NYCTICORAX NYCTICORAX"
+          }
+        ],
+        [
+          {
+            "id": 6,
+            "name": "BLACK KITE",
+            "scientific": "MILVUS MIGRANS"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 8,
+            "name": "PEREGRINE FALCON",
+            "scientific": "FALCO PEREGRINUS"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Zhejiang",
+      "habitats": [
+        [
+          {
+            "id": 9,
+            "name": "BLACK-THROATED TIT",
+            "scientific": "AEGITHALOS CONCINNUS"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 11,
+            "name": "RED-BILLED BLUE MAGPIE",
+            "scientific": "UROCISSA ERYTHRORYNCHA"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 10,
+            "name": "MANDARIN DUCK",
+            "scientific": "AIX GALERICULATA"
+          },
+          {
+            "id": 5,
+            "name": "NIGHT HERON",
+            "scientific": "NYCTICORAX NYCTICORAX"
+          }
+        ],
+        [
+          {
+            "id": 12,
+            "name": "AZURE-WINGED MAGPIE",
+            "scientific": "CYANOPICA CYANUS"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 2,
+            "name": "SPOTTED DOVE",
+            "scientific": "SPILOPELIA CHINENSIS"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Jiangsu",
+      "habitats": [
+        [
+          {
+            "id": 12,
+            "name": "AZURE-WINGED MAGPIE",
+            "scientific": "CYANOPICA CYANUS"
+          },
+          {
+            "id": 1,
+            "name": "LIGHT-VENTED BULBUL",
+            "scientific": "PYCNONOTUS SINENSIS"
+          },
+          {
+            "id": 2,
+            "name": "SPOTTED DOVE",
+            "scientific": "SPILOPELIA CHINENSIS"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 13,
+            "name": "EURASIAN SPOONBILL",
+            "scientific": "PLATALEA LEUCORODIA"
+          },
+          {
+            "id": 14,
+            "name": "REED PARROTBILL",
+            "scientific": "PARADOXORNIS HEUDEI"
+          }
+        ],
+        [
+          {
+            "id": 6,
+            "name": "BLACK KITE",
+            "scientific": "MILVUS MIGRANS"
+          },
+          {
+            "id": 4,
+            "name": "LITTLE EGRET",
+            "scientific": "EGRETTA GARZETTA"
+          },
+          {
+            "id": 27,
+            "name": "RED-CROWNED CRANE",
+            "scientific": "GRUS JAPONENSIS"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Fujian",
+      "habitats": [
+        [
+          {
+            "id": 15,
+            "name": "RED-WHISKERED BULBUL",
+            "scientific": "PYCNONOTUS JOCOSUS"
+          },
+          {
+            "id": 1,
+            "name": "LIGHT-VENTED BULBUL",
+            "scientific": "PYCNONOTUS SINENSIS"
+          },
+          {
+            "id": 23,
+            "name": "SILVER PHEASANT",
+            "scientific": "LOPHURA NYCTHEMERA"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 16,
+            "name": "WHITE-THROATED KINGFISHER",
+            "scientific": "HALCYON SMYRNENSIS"
+          },
+          {
+            "id": 5,
+            "name": "NIGHT HERON",
+            "scientific": "NYCTICORAX NYCTICORAX"
+          }
+        ],
+        [
+          {
+            "id": 18,
+            "name": "CRESTED MYNA",
+            "scientific": "ACRIDOTHERES CRISTATELLUS"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 17,
+            "name": "FORK-TAILED SUNBIRD",
+            "scientific": "AETHOPYGA CHRISTINAE"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Jiangxi",
+      "habitats": [
+        [
+          {
+            "id": 21,
+            "name": "RED-BILLED LEIOTHRIX",
+            "scientific": "LEIOTHRIX LUTEA"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 11,
+            "name": "RED-BILLED BLUE MAGPIE",
+            "scientific": "UROCISSA ERYTHRORYNCHA"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 19,
+            "name": "PHEASANT-TAILED JACANA",
+            "scientific": "HYDROPHASIANUS CHIRURGUS"
+          },
+          {
+            "id": 20,
+            "name": "SIBERIAN CRANE",
+            "scientific": "LEUCOGERANUS LEUCOGERANUS"
+          }
+        ],
+        [
+          {
+            "id": 18,
+            "name": "CRESTED MYNA",
+            "scientific": "ACRIDOTHERES CRISTATELLUS"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 23,
+            "name": "SILVER PHEASANT",
+            "scientific": "LOPHURA NYCTHEMERA"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Hunan",
+      "habitats": [
+        [
+          {
+            "id": 21,
+            "name": "RED-BILLED LEIOTHRIX",
+            "scientific": "LEIOTHRIX LUTEA"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 23,
+            "name": "SILVER PHEASANT",
+            "scientific": "LOPHURA NYCTHEMERA"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 10,
+            "name": "MANDARIN DUCK",
+            "scientific": "AIX GALERICULATA"
+          },
+          {
+            "id": 5,
+            "name": "NIGHT HERON",
+            "scientific": "NYCTICORAX NYCTICORAX"
+          }
+        ],
+        [
+          {
+            "id": 6,
+            "name": "BLACK KITE",
+            "scientific": "MILVUS MIGRANS"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 26,
+            "name": "REEVES PHEASANT",
+            "scientific": "SYRMATICUS REEVESII"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Sichuan",
+      "habitats": [
+        [
+          {
+            "id": 9,
+            "name": "BLACK-THROATED TIT",
+            "scientific": "AEGITHALOS CONCINNUS"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 24,
+            "name": "GOLDEN PHEASANT",
+            "scientific": "CHRYSOLOPHUS PICTUS"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 10,
+            "name": "MANDARIN DUCK",
+            "scientific": "AIX GALERICULATA"
+          },
+          {
+            "id": 5,
+            "name": "NIGHT HERON",
+            "scientific": "NYCTICORAX NYCTICORAX"
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "name": "RED-BILLED LEIOTHRIX",
+            "scientific": "LEIOTHRIX LUTEA"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 11,
+            "name": "RED-BILLED BLUE MAGPIE",
+            "scientific": "UROCISSA ERYTHRORYNCHA"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Yunnan",
+      "habitats": [
+        [
+          {
+            "id": 21,
+            "name": "RED-BILLED LEIOTHRIX",
+            "scientific": "LEIOTHRIX LUTEA"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 23,
+            "name": "SILVER PHEASANT",
+            "scientific": "LOPHURA NYCTHEMERA"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 16,
+            "name": "WHITE-THROATED KINGFISHER",
+            "scientific": "HALCYON SMYRNENSIS"
+          },
+          {
+            "id": 5,
+            "name": "NIGHT HERON",
+            "scientific": "NYCTICORAX NYCTICORAX"
+          }
+        ],
+        [
+          {
+            "id": 9,
+            "name": "BLACK-THROATED TIT",
+            "scientific": "AEGITHALOS CONCINNUS"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 11,
+            "name": "RED-BILLED BLUE MAGPIE",
+            "scientific": "UROCISSA ERYTHRORYNCHA"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Guizhou",
+      "habitats": [
+        [
+          {
+            "id": 9,
+            "name": "BLACK-THROATED TIT",
+            "scientific": "AEGITHALOS CONCINNUS"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 24,
+            "name": "GOLDEN PHEASANT",
+            "scientific": "CHRYSOLOPHUS PICTUS"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 4,
+            "name": "LITTLE EGRET",
+            "scientific": "EGRETTA GARZETTA"
+          },
+          {
+            "id": 5,
+            "name": "NIGHT HERON",
+            "scientific": "NYCTICORAX NYCTICORAX"
+          }
+        ],
+        [
+          {
+            "id": 21,
+            "name": "RED-BILLED LEIOTHRIX",
+            "scientific": "LEIOTHRIX LUTEA"
+          },
+          {
+            "id": 7,
+            "name": "CHINESE BLACKBIRD",
+            "scientific": "TURDUS MANDARINUS"
+          },
+          {
+            "id": 26,
+            "name": "REEVES PHEASANT",
+            "scientific": "SYRMATICUS REEVESII"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Heilongjiang",
+      "habitats": [
+        [
+          {
+            "id": 12,
+            "name": "AZURE-WINGED MAGPIE",
+            "scientific": "CYANOPICA CYANUS"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 28,
+            "name": "HAZEL GROUSE",
+            "scientific": "TETRASTES BONASIA"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 10,
+            "name": "MANDARIN DUCK",
+            "scientific": "AIX GALERICULATA"
+          },
+          {
+            "id": 27,
+            "name": "RED-CROWNED CRANE",
+            "scientific": "GRUS JAPONENSIS"
+          }
+        ],
+        [
+          {
+            "id": 6,
+            "name": "BLACK KITE",
+            "scientific": "MILVUS MIGRANS"
+          },
+          {
+            "id": 13,
+            "name": "EURASIAN SPOONBILL",
+            "scientific": "PLATALEA LEUCORODIA"
+          },
+          {
+            "id": 25,
+            "name": "WHITE-TAILED EAGLE",
+            "scientific": "HALIAEETUS ALBICILLA"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Jilin",
+      "habitats": [
+        [
+          {
+            "id": 12,
+            "name": "AZURE-WINGED MAGPIE",
+            "scientific": "CYANOPICA CYANUS"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 28,
+            "name": "HAZEL GROUSE",
+            "scientific": "TETRASTES BONASIA"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 10,
+            "name": "MANDARIN DUCK",
+            "scientific": "AIX GALERICULATA"
+          },
+          {
+            "id": 27,
+            "name": "RED-CROWNED CRANE",
+            "scientific": "GRUS JAPONENSIS"
+          }
+        ],
+        [
+          {
+            "id": 6,
+            "name": "BLACK KITE",
+            "scientific": "MILVUS MIGRANS"
+          },
+          {
+            "id": 13,
+            "name": "EURASIAN SPOONBILL",
+            "scientific": "PLATALEA LEUCORODIA"
+          },
+          {
+            "id": 25,
+            "name": "WHITE-TAILED EAGLE",
+            "scientific": "HALIAEETUS ALBICILLA"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Liaoning",
+      "habitats": [
+        [
+          {
+            "id": 12,
+            "name": "AZURE-WINGED MAGPIE",
+            "scientific": "CYANOPICA CYANUS"
+          },
+          {
+            "id": 22,
+            "name": "EURASIAN SPARROWHAWK",
+            "scientific": "ACCIPITER NISUS"
+          },
+          {
+            "id": 2,
+            "name": "SPOTTED DOVE",
+            "scientific": "SPILOPELIA CHINENSIS"
+          }
+        ],
+        [
+          {
+            "id": 3,
+            "name": "SPOT-BILLED DUCK",
+            "scientific": "ANAS ZONORHYNCHA"
+          },
+          {
+            "id": 13,
+            "name": "EURASIAN SPOONBILL",
+            "scientific": "PLATALEA LEUCORODIA"
+          },
+          {
+            "id": 29,
+            "name": "BLACK-FACED SPOONBILL",
+            "scientific": "PLATALEA MINOR"
+          }
+        ],
+        [
+          {
+            "id": 6,
+            "name": "BLACK KITE",
+            "scientific": "MILVUS MIGRANS"
+          },
+          {
+            "id": 4,
+            "name": "LITTLE EGRET",
+            "scientific": "EGRETTA GARZETTA"
+          },
+          {
+            "id": 25,
+            "name": "WHITE-TAILED EAGLE",
+            "scientific": "HALIAEETUS ALBICILLA"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Western Pacific pelagic route",
+      "habitats": [
+        [
+          {
+            "id": 37,
+            "name": "STREAKED SHEARWATER",
+            "scientific": "CALONECTRIS LEUCOMELAS"
+          },
+          {
+            "id": 31,
+            "name": "BROWN BOOBY",
+            "scientific": "SULA LEUCOGASTER"
+          },
+          {
+            "id": 30,
+            "name": "MASKED BOOBY",
+            "scientific": "SULA DACTYLATRA"
+          }
+        ],
+        [
+          {
+            "id": 35,
+            "name": "WHITE-TAILED TROPICBIRD",
+            "scientific": "PHAETHON LEPTURUS"
+          },
+          {
+            "id": 32,
+            "name": "RED-FOOTED BOOBY",
+            "scientific": "SULA SULA"
+          },
+          {
+            "id": 33,
+            "name": "SWINHOES STORM PETREL",
+            "scientific": "HYDROBATES MONORHIS"
+          }
+        ],
+        [
+          {
+            "id": 38,
+            "name": "BULWERS PETREL",
+            "scientific": "BULWERIA BULWERII"
+          },
+          {
+            "id": 34,
+            "name": "RED-TAILED TROPICBIRD",
+            "scientific": "PHAETHON RUBRICAUDA"
+          },
+          {
+            "id": 36,
+            "name": "BONIN PETREL",
+            "scientific": "PTERODROMA HYPOLEUCA"
+          }
+        ]
+      ]
+    }
+  ]
+}

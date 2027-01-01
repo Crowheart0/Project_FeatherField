@@ -1,0 +1,12 @@
+{
+  "VOYAGE-05": {
+    "id": "VOYAGE-05",
+    "purpose": "跳至第三航段保存，结算另存，读取第三航段。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-05",
+    "expected": "摘要为第三段与已结算，读回仍为第三段。",
+    "actual": "day=3, report=15, loaded=3",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-072859-063366/clocks/"
+  }
+}

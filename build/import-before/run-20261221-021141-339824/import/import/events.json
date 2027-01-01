@@ -1,0 +1,30 @@
+[
+  {
+    "t": 1.341,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.462,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.584,
+    "keys": [
+      "a"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.725,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  }
+]

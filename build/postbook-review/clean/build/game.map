@@ -1,0 +1,155 @@
+
+Discarded input sections
+
+ .ARM.attributes
+                0x00000000       0x20 /tmp/ccQWcloM.o
+ .comment       0x00000000       0x27 /tmp/ccNjNlfZ.o
+ .ARM.attributes
+                0x00000000       0x2a /tmp/ccNjNlfZ.o
+ .comment       0x00000000       0x27 /tmp/ccIrYbp1.o
+ .ARM.attributes
+                0x00000000       0x2a /tmp/ccIrYbp1.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ROM              0x08000000         0x02000000         xr
+EWRAM            0x02000000         0x00040000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccQWcloM.o
+LOAD /tmp/ccNjNlfZ.o
+LOAD /tmp/ccIrYbp1.o
+
+.entry          0x08000000       0xf0
+ *(.entry)
+ .entry         0x08000000       0xf0 /tmp/ccQWcloM.o
+                0x08000000                _start
+
+.text           0x080000f0    0x5fc64
+ *(.text*)
+ .text          0x080000f0        0x0 /tmp/ccQWcloM.o
+ .text          0x080000f0    0x178d4 /tmp/ccNjNlfZ.o
+                0x08012e00                field_idle
+                0x08016e24                game_main
+ .text          0x080179c4     0x7474 /tmp/ccIrYbp1.o
+                0x08018df0                region_species
+                0x08018e0c                species_is_guest
+                0x08018e18                species_rarity
+                0x08018e2c                species_status
+                0x08018e40                species_rarity_text
+                0x08018e5c                species_galliform_mask
+                0x08018e64                rules_count
+                0x08018e8c                rules_atlas_has
+                0x08018ec0                rules_atlas_count
+                0x08018f20                rules_cost
+                0x08019020                rules_focus_start
+                0x080190cc                rules_focus_width
+                0x08019238                rules_subject
+                0x080192ec                rules_gold_start
+                0x080193ac                rules_framed
+                0x080193ec                rules_focus_blur
+                0x080194dc                campaign_badge_hidden
+                0x08019508                field_team
+                0x080195a0                deck_ready
+                0x080195f0                guide_lead
+                0x08019608                plan_options
+                0x0801963c                rules_tick
+                0x0801a390                world_perch_x
+                0x0801a3ac                world_perch_y
+                0x0801a3c8                world_exit_x
+                0x0801a3d0                world_exit_y
+                0x0801a3e8                world_west_y
+                0x0801a438                world_walkable
+                0x0801a50c                world_guide_x
+                0x0801a524                world_guide_y
+                0x0801a53c                world_post_x
+                0x0801a554                world_post_y
+                0x0801a56c                world_spawn_x
+                0x0801a588                world_spawn_y
+                0x0801a5a0                world_dock_x
+                0x0801a5a8                world_dock_y
+                0x0801a5b0                campaign_goal
+                0x0801a5d4                campaign_boss_slot
+                0x0801a60c                campaign_boss_target
+                0x0801a664                campaign_badge_name
+                0x0801a678                campaign_badge_goal
+                0x0801a68c                campaign_cost
+                0x0801a724                campaign_focus_width
+                0x0801a7b0                campaign_follow_time
+                0x0801a828                campaign_penalty
+                0x0801a864                guide_subject
+                0x0801a87c                world_perch_slot
+                0x0801a9e8                world_tick
+                0x0801aaec                world_observe_here
+                0x0801b18c                rules_init
+                0x0801b310                rules_watch_attempt
+                0x0801b4bc                rules_input
+ *(.rodata*)
+ .rodata        0x0801ee38    0x39a1c /tmp/ccNjNlfZ.o
+ .rodata.str1.4
+                0x08058854     0x6cd4 /tmp/ccNjNlfZ.o
+                               0x5fba (size before relaxing)
+ .rodata        0x0805f528      0x82c /tmp/ccIrYbp1.o
+                0x0805f774                birds
+ .rodata.str1.4
+                0x0805fd54        0x0 /tmp/ccIrYbp1.o
+                                0xe10 (size before relaxing)
+
+.glue_7         0x0805fd54        0x0
+ .glue_7        0x0805fd54        0x0 linker stubs
+
+.glue_7t        0x0805fd54        0x0
+ .glue_7t       0x0805fd54        0x0 linker stubs
+
+.vfp11_veneer   0x0805fd54        0x0
+ .vfp11_veneer  0x0805fd54        0x0 linker stubs
+
+.v4_bx          0x0805fd54        0x0
+ .v4_bx         0x0805fd54        0x0 linker stubs
+
+.iplt           0x0805fd54        0x0
+ .iplt          0x0805fd54        0x0 /tmp/ccQWcloM.o
+
+.rel.dyn        0x0805fd54        0x0
+ .rel.iplt      0x0805fd54        0x0 /tmp/ccQWcloM.o
+
+.bss            0x02000000    0x3cf78
+                0x02000000                        __bss_start = .
+ *(.game_state)
+ .game_state    0x02000000      0x58c /tmp/ccNjNlfZ.o
+                0x02000000                game_state
+ *(.bss*)
+ .bss           0x0200058c        0x0 /tmp/ccQWcloM.o
+ *fill*         0x0200058c        0x4 
+ .bss           0x02000590    0x3c9e8 /tmp/ccNjNlfZ.o
+ .bss           0x0203cf78        0x0 /tmp/ccIrYbp1.o
+ *(COMMON)
+                0x0203cf78                        . = ALIGN (0x4)
+                0x0203cf78                        __bss_end = .
+
+.data           0x0203cf78        0x0
+ *(.data*)
+ .data          0x0203cf78        0x0 /tmp/ccQWcloM.o
+ .data          0x0203cf78        0x0 /tmp/ccNjNlfZ.o
+ .data          0x0203cf78        0x0 /tmp/ccIrYbp1.o
+ *(.data.*)
+
+.igot.plt       0x0203cf78        0x0
+ .igot.plt      0x0203cf78        0x0 /tmp/ccQWcloM.o
+
+/DISCARD/
+ *(.comment)
+ *(.ARM.attributes)
+ *(.eh_frame)
+                0x00000001                        ASSERT ((SIZEOF (.data) == 0x0), game code must not define initialised statics)
+                0x00000001                        ASSERT ((SIZEOF (.entry) >= 0xc0), GBA header must reserve 192 bytes)
+OUTPUT(/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/build/postbook-review/clean/build/game.elf elf32-littlearm)
+LOAD linker stubs
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccQWcloM.o

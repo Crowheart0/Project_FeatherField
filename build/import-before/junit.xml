@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="1"><testcase name="IMPORT-01" classname="QEMU ARM926 / PL050 + QMP"><failure message="四行分别显示可导入、损坏、其他版本和空白">v2/damaged/foreign/empty=[0, 0, 0, 0]</failure><system-out>v2/damaged/foreign/empty=[0, 0, 0, 0]</system-out></testcase></testsuite>

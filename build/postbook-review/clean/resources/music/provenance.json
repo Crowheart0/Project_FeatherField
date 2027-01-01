@@ -1,0 +1,13 @@
+{
+  "title": "Dawn in the Canopy",
+  "provider": "Meta MusicGen local free",
+  "model": "facebook/musicgen-small",
+  "source_url": "https://huggingface.co/facebook/musicgen-small",
+  "prompt": "Peaceful instrumental ambient music for birdwatching in a forest at sunrise. Soft flute melodies like songbirds answering each other, delicate wooden mallets, gentle acoustic harp, warm sustained harmonies. Quiet distant birds chirping, leaves rustling in a soft breeze, a natural woodland atmosphere. Slow spacious pentatonic melody, calm and curious, soft dynamics, no drums, no vocals, no speech. A continuous gentle musical bed suitable for a relaxing nature exploration game.\n",
+  "imported_at_utc": "2026-11-27T16:53:24.873789+00:00",
+  "source_sha256": "646294b7b1e02501fa7e559aec9fe277756ee92f3d2a1d545ce46696f983d07c",
+  "output_sha256": "262687c3c0356689a139bc2e1cba620dafca01e6681ccb9baa9a03b29e7b011f",
+  "processing": "mono 22050Hz S16; loudnorm -22 LUFS; 1-second overlap crossfade",
+  "duration_seconds": 22.94,
+  "license": "MusicGen model weights: CC-BY-NC-4.0, per Meta model card. Project use: noncommercial course work. No unrestricted commercial license asserted."
+}

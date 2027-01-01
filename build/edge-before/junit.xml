@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="1"><testcase name="BOOT-01" classname="QEMU ARM926 / kernel self-test"><failure message="BOOT 标记，内核自测失败数 0">134 / 134 assertions, failures=['STATE-06', 'STATE-07', 'STATE-08'], unregistered=[]</failure><system-out>134 / 134 assertions, failures=['STATE-06', 'STATE-07', 'STATE-08'], unregistered=[]</system-out></testcase></testsuite>

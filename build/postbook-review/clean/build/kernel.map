@@ -1,0 +1,398 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+                              /tmp/ccLOYW9J.o (__aeabi_uidivmod)
+/usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+                              /tmp/ccLOYW9J.o (__aeabi_idivmod)
+/usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00010000                        . = 0x10000
+
+.text           0x00010000    0x1b1a8
+ *(.text.boot)
+ .text.boot     0x00010000       0x34 /tmp/ccgNbqJV.o
+                0x00010000                _start
+ *(.text*)
+ .text          0x00010034        0x0 /tmp/ccgNbqJV.o
+ .text          0x00010034      0xd38 /tmp/ccZ79qRk.o
+                0x00010504                kernel_main
+ .text          0x00010d6c     0x1204 /tmp/ccPRnKPI.o
+                0x00010e8c                uart_puts
+                0x00010ec0                uart_num
+                0x00010f48                uart_hex
+                0x00010fbc                clock_us
+                0x00010fd0                platform_init
+                0x000110d0                keyboard_poll
+                0x00011118                keyboard_decode
+                0x0001134c                audio_toggle
+                0x00011368                audio_playing
+                0x00011378                audio_count
+                0x00011388                audio_track
+                0x00011398                audio_track_position
+                0x000113a8                audio_switch_count
+                0x000113b8                audio_select
+                0x0001143c                audio_fx_count
+                0x0001144c                audio_fx_reset
+                0x0001146c                audio_fx_toggle
+                0x000114a4                audio_fx
+                0x00011588                audio_boot_checks
+                0x000117bc                audio_pump
+                0x000119a0                screen_rect
+                0x00011a3c                screen_text
+                0x00011b48                screen_number
+                0x00011cb4                screen_game_reset
+                0x00011ccc                screen_game_present
+ .text          0x00011f70       0xd0 /tmp/ccN0ghhW.o
+                0x00011f70                memcpy
+                0x00011f94                memset
+                0x00011fb8                __aeabi_memcpy
+                0x00011fdc                __aeabi_memcpy4
+                0x00012000                __aeabi_memclr
+                0x00012020                __aeabi_memclr4
+ .text          0x00012040      0xe0c /tmp/ccSxJaPR.o
+                0x00012660                queue_push
+                0x000126ac                queue_pop
+                0x000126ec                snapshot_clear
+                0x00012700                snapshot_save
+                0x00012730                snapshot_load
+                0x00012770                snapshot_valid
+                0x00012780                save_bank_write
+                0x00012858                save_bank_read
+                0x00012890                save_bank_summary
+                0x00012a10                save_import_journal
+                0x00012d8c                save_slot_valid
+                0x00012db0                save_slot_write
+                0x00012dc0                save_slot_read
+                0x00012e04                save_slot_summary
+ .text          0x00012e4c      0x49c /tmp/ccJAu8yr.o
+                0x00012fac                gba_init
+                0x00013008                gba_keys
+                0x00013024                gba_read
+                0x00013068                gba_write
+                0x00013188                gba_dma_step
+ .text          0x000132e8      0xcec /tmp/ccNet9eO.o
+                0x00013f80                gba_run
+                0x00013f8c                gba_run_until_ewram_change
+ .text          0x00013fd4     0x29e4 /tmp/ccSthvKo.o
+                0x00014044                core_tests
+ .text          0x000169b8     0x7388 /tmp/ccFTlTnD.o
+                0x00017db8                region_species
+                0x00017dd4                species_is_guest
+                0x00017de0                species_rarity
+                0x00017df4                species_status
+                0x00017e08                species_rarity_text
+                0x00017e24                species_galliform_mask
+                0x00017e2c                rules_count
+                0x00017e54                rules_atlas_has
+                0x00017e88                rules_atlas_count
+                0x00017ee0                rules_cost
+                0x00017fc8                rules_focus_start
+                0x00018074                rules_focus_width
+                0x000181cc                rules_subject
+                0x00018280                rules_gold_start
+                0x0001833c                rules_framed
+                0x0001837c                rules_focus_blur
+                0x00018470                campaign_badge_hidden
+                0x0001849c                field_team
+                0x00018530                deck_ready
+                0x00018580                guide_lead
+                0x0001859c                plan_options
+                0x000185d0                rules_tick
+                0x00019318                world_perch_x
+                0x00019334                world_perch_y
+                0x00019350                world_exit_x
+                0x00019358                world_exit_y
+                0x00019370                world_west_y
+                0x000193bc                world_walkable
+                0x00019490                world_guide_x
+                0x000194a8                world_guide_y
+                0x000194c0                world_post_x
+                0x000194d8                world_post_y
+                0x000194f0                world_spawn_x
+                0x0001950c                world_spawn_y
+                0x00019524                world_dock_x
+                0x0001952c                world_dock_y
+                0x00019534                campaign_goal
+                0x00019558                campaign_boss_slot
+                0x00019590                campaign_boss_target
+                0x000195e8                campaign_badge_name
+                0x000195fc                campaign_badge_goal
+                0x00019610                campaign_cost
+                0x0001969c                campaign_focus_width
+                0x00019724                campaign_follow_time
+                0x00019798                campaign_penalty
+                0x000197d4                guide_subject
+                0x000197ec                world_perch_slot
+                0x00019954                world_tick
+                0x00019a58                world_observe_here
+                0x0001a0e4                rules_init
+                0x0001a260                rules_watch_attempt
+                0x0001a408                rules_input
+ .text          0x0001dd40     0x50e8 /tmp/ccLOYW9J.o
+                0x0001faf8                game_rules_selftest
+ .text          0x00022e28     0x62e4 /tmp/cctMjSWM.o
+                0x00028694                game_extension_tests
+ .text          0x0002910c     0x1e3c /tmp/ccZJaAOL.o
+                0x0002910c                state_edges
+ .text          0x0002af48      0x114 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+                0x0002af48                __udivsi3
+                0x0002af48                __aeabi_uidiv
+                0x0002b03c                __aeabi_uidivmod
+ .text          0x0002b05c      0x148 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+                0x0002b05c                __aeabi_idiv
+                0x0002b05c                __divsi3
+                0x0002b184                __aeabi_idivmod
+ .text          0x0002b1a4        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+                0x0002b1a4                __aeabi_ldiv0
+                0x0002b1a4                __aeabi_idiv0
+
+.glue_7         0x0002b1a8        0x0
+ .glue_7        0x0002b1a8        0x0 linker stubs
+
+.glue_7t        0x0002b1a8        0x0
+ .glue_7t       0x0002b1a8        0x0 linker stubs
+
+.vfp11_veneer   0x0002b1a8        0x0
+ .vfp11_veneer  0x0002b1a8        0x0 linker stubs
+
+.v4_bx          0x0002b1a8        0x0
+ .v4_bx         0x0002b1a8        0x0 linker stubs
+
+.iplt           0x0002b1a8        0x0
+ .iplt          0x0002b1a8        0x0 /tmp/ccgNbqJV.o
+
+.rodata         0x0002b1a8     0x2678
+ *(.rodata*)
+ .rodata.str1.4
+                0x0002b1a8     0x16f3 /tmp/ccZ79qRk.o
+                                0x29b (size before relaxing)
+ .rodata        0x0002c89b        0x5 /tmp/ccZ79qRk.o
+ .rodata.str1.4
+                0x0002c8a0        0x0 /tmp/ccPRnKPI.o
+                                 0x29 (size before relaxing)
+ .rodata        0x0002c8a0      0x345 /tmp/ccPRnKPI.o
+ *fill*         0x0002cbe5        0x3 
+ .rodata        0x0002cbe8       0x28 /tmp/ccSxJaPR.o
+ .rodata        0x0002cc10        0xd /tmp/ccJAu8yr.o
+ *fill*         0x0002cc1d        0x1 
+ .rodata        0x0002cc1e       0x2e /tmp/ccNet9eO.o
+ .rodata.str1.4
+                0x0002cc4c        0x0 /tmp/ccSthvKo.o
+                                0x1d4 (size before relaxing)
+ .rodata        0x0002cc4c       0x38 /tmp/ccSthvKo.o
+ .rodata        0x0002cc84      0x82c /tmp/ccFTlTnD.o
+                0x0002ced0                birds
+ .rodata.str1.4
+                0x0002d4b0        0x0 /tmp/ccFTlTnD.o
+                                0xe10 (size before relaxing)
+ .rodata        0x0002d4b0      0x153 /tmp/ccLOYW9J.o
+ .rodata.str1.4
+                0x0002d603        0x0 /tmp/ccLOYW9J.o
+                                 0x3a (size before relaxing)
+ .rodata.str1.4
+                0x0002d603        0x0 /tmp/cctMjSWM.o
+                                0x429 (size before relaxing)
+ *fill*         0x0002d603        0x1 
+ .rodata        0x0002d604      0x1c0 /tmp/cctMjSWM.o
+ .rodata.str1.4
+                0x0002d7c4        0x0 /tmp/ccZJaAOL.o
+                                0x12b (size before relaxing)
+ .rodata        0x0002d7c4       0x5c /tmp/ccZJaAOL.o
+
+.rel.dyn        0x0002d820        0x0
+ .rel.iplt      0x0002d820        0x0 /tmp/ccgNbqJV.o
+
+.data           0x0002d820   0x446aff
+ *(.data*)
+ .data          0x0002d820        0x0 /tmp/ccgNbqJV.o
+ .data          0x0002d820        0x4 /tmp/ccZ79qRk.o
+ .data          0x0002d824        0x8 /tmp/ccPRnKPI.o
+ .data          0x0002d82c        0x0 /tmp/ccN0ghhW.o
+ .data          0x0002d82c        0x0 /tmp/ccSxJaPR.o
+ .data          0x0002d82c        0x0 /tmp/ccJAu8yr.o
+ .data          0x0002d82c        0x0 /tmp/ccNet9eO.o
+ .data          0x0002d82c        0x0 /tmp/ccSthvKo.o
+ .data          0x0002d82c        0x0 /tmp/ccFTlTnD.o
+ .data          0x0002d82c        0x0 /tmp/ccLOYW9J.o
+ .data          0x0002d82c        0x0 /tmp/cctMjSWM.o
+ .data          0x0002d82c        0x0 /tmp/ccZJaAOL.o
+ .data          0x0002d82c    0x80000 build/rom.o
+                0x0002d82c                _binary_build_feather_gba_start
+                0x000ad82c                _binary_build_feather_gba_end
+ .data          0x000ad82c   0x393ea3 build/music.o
+                0x000ad82c                _binary_build_music_pcm_start
+                0x004416cf                _binary_build_music_pcm_end
+ .data          0x004416cf    0x32c50 build/effects.o
+                0x004416cf                _binary_build_effects_pcm_start
+                0x0047431f                _binary_build_effects_pcm_end
+ .data          0x0047431f        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .data          0x0047431f        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+ .data          0x0047431f        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+
+.igot.plt       0x00474320        0x0
+ .igot.plt      0x00474320        0x0 /tmp/ccgNbqJV.o
+                0x00474320                        . = ALIGN (0x10)
+                0x00474320                        _bss_start = .
+
+.bss            0x00475000   0x3d4974
+ *(.bss*)
+ .bss           0x00475000        0x0 /tmp/ccgNbqJV.o
+ .bss           0x00475000    0x785c4 /tmp/ccZ79qRk.o
+                0x004750bc                game_state_view
+                0x00475154                game
+ *fill*         0x004ed5c4      0xa3c 
+ .bss           0x004ee000   0x26b000 /tmp/ccPRnKPI.o
+ .bss           0x00759000        0x0 /tmp/ccN0ghhW.o
+ .bss           0x00759000    0x7847c /tmp/ccSxJaPR.o
+ .bss           0x007d147c        0x0 /tmp/ccJAu8yr.o
+ .bss           0x007d147c        0x0 /tmp/ccNet9eO.o
+ .bss           0x007d147c    0x784f8 /tmp/ccSthvKo.o
+ .bss           0x00849974        0x0 /tmp/ccFTlTnD.o
+ .bss           0x00849974        0x0 /tmp/ccLOYW9J.o
+ .bss           0x00849974        0x0 /tmp/cctMjSWM.o
+ .bss           0x00849974        0x0 /tmp/ccZJaAOL.o
+ .bss           0x00849974        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .bss           0x00849974        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+ .bss           0x00849974        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+ *(COMMON)
+                0x00849980                        . = ALIGN (0x10)
+                0x00849980                        _bss_end = .
+                0x00859980                        . = (. + 0x10000)
+                0x00859980                        _stack_top = .
+                0x00000001                        ASSERT ((_stack_top < 0xe00000), kernel overlaps read-only legacy saves)
+LOAD /tmp/ccgNbqJV.o
+LOAD /tmp/ccZ79qRk.o
+LOAD /tmp/ccPRnKPI.o
+LOAD /tmp/ccN0ghhW.o
+LOAD /tmp/ccSxJaPR.o
+LOAD /tmp/ccJAu8yr.o
+LOAD /tmp/ccNet9eO.o
+LOAD /tmp/ccSthvKo.o
+LOAD /tmp/ccFTlTnD.o
+LOAD /tmp/ccLOYW9J.o
+LOAD /tmp/cctMjSWM.o
+LOAD /tmp/ccZJaAOL.o
+LOAD build/rom.o
+LOAD build/music.o
+LOAD build/effects.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a
+OUTPUT(build/kernel.elf elf32-littlearm)
+LOAD linker stubs
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccgNbqJV.o
+
+.ARM.attributes
+                0x00000000       0x2e
+ .ARM.attributes
+                0x00000000       0x22 /tmp/ccgNbqJV.o
+ .ARM.attributes
+                0x00000022       0x2c /tmp/ccZ79qRk.o
+ .ARM.attributes
+                0x0000004e       0x2c /tmp/ccPRnKPI.o
+ .ARM.attributes
+                0x0000007a       0x2c /tmp/ccN0ghhW.o
+ .ARM.attributes
+                0x000000a6       0x2c /tmp/ccSxJaPR.o
+ .ARM.attributes
+                0x000000d2       0x2c /tmp/ccJAu8yr.o
+ .ARM.attributes
+                0x000000fe       0x2c /tmp/ccNet9eO.o
+ .ARM.attributes
+                0x0000012a       0x2c /tmp/ccSthvKo.o
+ .ARM.attributes
+                0x00000156       0x2c /tmp/ccFTlTnD.o
+ .ARM.attributes
+                0x00000182       0x2c /tmp/ccLOYW9J.o
+ .ARM.attributes
+                0x000001ae       0x2c /tmp/cctMjSWM.o
+ .ARM.attributes
+                0x000001da       0x2c /tmp/ccZJaAOL.o
+ .ARM.attributes
+                0x00000206       0x1c /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000222       0x1c /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x0000023e       0x1c /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /tmp/ccZ79qRk.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccPRnKPI.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccN0ghhW.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccSxJaPR.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccJAu8yr.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccNet9eO.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccSthvKo.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccFTlTnD.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccLOYW9J.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cctMjSWM.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccZJaAOL.o
+                                 0x27 (size before relaxing)
+
+.debug_frame    0x00000000       0x40
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+
+.debug_line     0x00000000      0x124
+ .debug_line    0x00000000       0x67 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000067       0x73 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+ .debug_line    0x000000da       0x4a /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+
+.debug_line_str
+                0x00000000       0x7e
+ .debug_line_str
+                0x00000000       0x7e /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x0000007e        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+                                 0x7e (size before relaxing)
+ .debug_line_str
+                0x0000007e        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+                                 0x7e (size before relaxing)
+
+.debug_info     0x00000000       0xb8
+ .debug_info    0x00000000       0x3e /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3e /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+ .debug_info    0x0000007c       0x3c /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+
+.debug_abbrev   0x00000000       0x76
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x28 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x00000050       0x26 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+
+.debug_aranges  0x00000000       0x60
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x00000040       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+
+.debug_str      0x00000000       0xda
+ .debug_str     0x00000000       0xda /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_udivsi3.o)
+                                 0xa5 (size before relaxing)
+ .debug_str     0x000000da        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_divsi3.o)
+                                 0xa3 (size before relaxing)
+ .debug_str     0x000000da        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/libgcc.a(_dvmd_tls.o)
+                                 0xa6 (size before relaxing)

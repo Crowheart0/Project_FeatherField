@@ -1,0 +1,12 @@
+{
+  "PERCH-03": {
+    "id": "PERCH-03",
+    "purpose": "南汇码头向右走到 10,1，等待惊飞后逐像素比对标题。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PERCH-03",
+    "expected": "前 16 行一致，惊飞计时已启动。",
+    "actual": "same=True, flight timer=1677",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-072859-062793/clocks/"
+  }
+}

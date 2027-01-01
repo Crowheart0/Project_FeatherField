@@ -1,0 +1,12 @@
+[
+  {
+    "id": "TRAIL-02",
+    "purpose": "读回循声存档，选择未拍鸟，尝试直接按 A，再校准方向。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRAIL-02",
+    "expected": "初始不能跳过，移动后可观察。",
+    "actual": "phase=4, solved=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-072859-068578/prints/"
+  }
+]
