@@ -1,0 +1,173 @@
+[
+  {
+    "t": 1.49,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.631,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.783,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.924,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.076,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.217,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.37,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.511,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.664,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.805,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.159,
+    "key": "right",
+    "hold_ms": 160
+  },
+  {
+    "t": 3.161,
+    "key": "down",
+    "hold_ms": 160
+  },
+  {
+    "t": 5.098,
+    "key": "z",
+    "hold_ms": 120
+  },
+  {
+    "t": 5.154,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.277,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.452,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.573,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.747,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.868,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.043,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.163,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.337,
+    "key": "z",
+    "hold_ms": 120
+  },
+  {
+    "t": 7.418,
+    "key": "z",
+    "hold_ms": 90
+  },
+  {
+    "t": 7.662,
+    "key": "f5",
+    "hold_ms": 100
+  },
+  {
+    "t": 15.041,
+    "key": "f9",
+    "hold_ms": 100
+  },
+  {
+    "t": 17.164,
+    "key": "z",
+    "hold_ms": 80
+  },
+  {
+    "t": 19.089,
+    "key": "z",
+    "hold_ms": 100
+  }
+]
