@@ -1,0 +1,12 @@
+{
+  "COLLECT-01": {
+    "id": "COLLECT-01",
+    "purpose": "无辅助键盘走完南汇三天，依次拍摄鸟位 0、4、8 / 6、1、3、7 / 2、5，每天完成委托并核对体力",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case COLLECT-01",
+    "expected": "体力依次剩 1、0、1，三枚印章，九种均收录，76 分，进入结算且无故障",
+    "actual": "days=3, energy=1/0/1, stamps=7, seen=511, score=76, phase=2, fault=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-184714-041123/collection/"
+  }
+}

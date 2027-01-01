@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ASSIST-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ASSIST-01",
+    "expected": "twelve-key code toggles free travel without awarding badges",
+    "actual": "0"
+  }
+]

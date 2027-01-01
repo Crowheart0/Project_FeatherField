@@ -1,0 +1,58 @@
+[
+  {
+    "t": 1.7,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.821,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.945,
+    "keys": [
+      "a"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.087,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.253,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.375,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.501,
+    "keys": [
+      "a"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.622,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  }
+]

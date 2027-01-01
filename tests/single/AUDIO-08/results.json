@@ -1,0 +1,12 @@
+[
+  {
+    "id": "AUDIO-08",
+    "purpose": "关闭音效，依次访问标题、辽宁及其收音机、南汇、福建、四川和码头，比对 PL041 录音与七首原曲",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-08",
+    "expected": "左右通道相同，每首 16 个不同时间的 512 采样块至少 12 个与对应曲目匹配，指令和音频持续推进",
+    "actual": "512-sample matches per track (16 blocks each)={0: 16, 4: 16, 6: 16, 1: 16, 2: 16, 3: 16, 5: 16}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-134900-078569/score_identity/"
+  }
+]

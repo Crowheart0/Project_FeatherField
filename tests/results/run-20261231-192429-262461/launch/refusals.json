@@ -1,0 +1,8 @@
+[
+  "Feather Field is already running with this RAM image: <temp>/session.ram. Close the other window or pass a different --ram path.",
+  "Feather Field is already running with this RAM image: <temp>/session.ram. Close the other window or pass a different --ram path.",
+  "Cannot start Feather Field: RAM file is too short (20 bytes, need 134217728): <temp>/short.ram",
+  "Cannot start Feather Field: RAM path is not a regular file: <temp>",
+  "Cannot start Feather Field: RAM directory does not exist: <temp>/missing",
+  "QEMU failed to start: qemu-system-arm: unsupported machine type: \"invalid-feather-machine\"\nUse -machine help to list supported machines"
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "AUDIO-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-02",
+    "expected": "pause produces silence, resume produces sound, game keeps executing",
+    "actual": "mute_rms=0.00, resumed_rms=2685.6, game_progress=True"
+  }
+]

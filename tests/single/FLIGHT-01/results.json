@@ -1,0 +1,9 @@
+[
+  {
+    "id": "FLIGHT-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FLIGHT-01",
+    "expected": "move the frame, lock a moving bird, then use the focus meter and record once",
+    "actual": "framed at 170,34; score=6, energy=8"
+  }
+]

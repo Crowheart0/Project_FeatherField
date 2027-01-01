@@ -1,0 +1,9 @@
+[
+  {
+    "id": "AUDIO-05",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-05",
+    "expected": "a muted window records silence and unmuting restores audible music",
+    "actual": "rms muted=0.0 loud=1963.3; playing back at 1"
+  }
+]

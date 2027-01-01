@@ -1,0 +1,9 @@
+[
+  {
+    "id": "AUDIO-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-03",
+    "expected": "three pause-menu toggles stop/start the music each time and end back on",
+    "actual": "audio_off=[1, 0, 1] settle=[0.0, 0.35, 0.5]s fault=0"
+  }
+]

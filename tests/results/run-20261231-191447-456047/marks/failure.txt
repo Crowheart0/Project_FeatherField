@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/test.py", line 142, in run_group
+    else:fn(evidence,record)
+         ~~^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/upgrade_cases.py", line 144, in test_marks
+    assert st['sea_day']==day and st['sea_count']>0, (day,st['sea_day'],st['sea_count'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (2, 3, 0)
