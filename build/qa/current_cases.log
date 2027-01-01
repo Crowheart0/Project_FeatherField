@@ -1,0 +1,35 @@
+Q02 PASS {'summary': '导入后另存、重启、重载与再次导入，关系 3→7，重复开关手记未重复发奖', 'badges': 4097}
+Q03 PASS {'summary': '四种取消退出均保持记录与槽位不变', 'cases': {'outfit': [0, 9, 0, 0, 0, 0, 1], 'two': [10, 5, 0, 0, 2, 0, 1], 'saved': [10, 5, 0, 0, 2, 0, 1], 'pin': [10, 5, 0, 0, 2, 1, 1]}}
+Q04 PASS {'summary': '标记失效、复制中、写完三次重启，其他三槽字节完全一致', 'slots': [3, 3, 2147549184]}
+Q05 PASS {'summary': '全部资源异常按预期处理', 'checks': {'RES-02': 'rejected=6, short file intact=True, owner audio=22985->45139, reopened=True', 'with space': True, 'with,comma': True, 'read_only': True, 'moc
+Q01 PASS {'summary': '两种 v2 布局和六种 v3 卡带，空、部分、全量共 288 站核对', 'versions': [2, 20, 1725333272, 2523202231, 1665750985, 1406666237, 3050832104, 2026636809]}
+Q06 PASS {'summary': '南汇补位白头鹎，预约槽 2，正午自动选中。空名单保护由同次启动 GUIDE-04 检查'}
+qemu-system-arm: terminating on signal 15 from pid 494 (/usr/bin/python3)
+Q08 PASS {'summary': 'EXTRA Q08 PASS checks=5 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q08/serial.log'}
+Q09 PASS {'summary': 'EXTRA Q09 PASS checks=4468 observed=30960 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q09/serial.log'}
+Q10 PASS {'summary': 'EXTRA Q10 PASS checks=24 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q10/serial.log'}
+Q11 PASS {'summary': 'EXTRA Q11 PASS checks=40 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q11/serial.log'}
+Q13 PASS {'summary': 'EXTRA Q13 PASS checks=544 observed=74 failed_line=0 / UI PASS', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q13/serial.log'}
+Q14 PASS {'summary': 'EXTRA Q14 PASS checks=8 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q14/serial.log'}
+Q07 PASS {'summary': "预约、准时、提前、取消、跨站、读档及过期检查 {'early': [0, 1, 0, 0], 'noon': [0, 5, 1, 0], 'late': [0, 1, 2, 0], 'cancel': [0, 1, 0, 0], 'travel': [2, 1, 0, 1]}", 'observations': {'early': [0, 1, 0, 
+Q16 PASS {'summary': 'EXTRA Q16 PASS checks=134401 observed=64512 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q16/serial.log'}
+Q17 PASS {'summary': 'EXTRA Q17 PASS checks=72 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q17/serial.log'}
+Q18 PASS {'summary': 'EXTRA Q18 PASS checks=12 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q18/serial.log'}
+Q19 PASS {'summary': 'EXTRA Q19 PASS checks=24 observed=0 failed_line=0 / UI PASS', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q19/serial.log'}
+Q20 PASS {'summary': 'EXTRA Q20 PASS checks=1015 observed=990 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q20/serial.log'}
+Q21 PASS {'summary': 'EXTRA Q21 PASS checks=25 observed=16 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q21/serial.log'}
+Q22 PASS {'summary': 'EXTRA Q22 PASS checks=12 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q22/serial.log'}
+Q23 PASS {'summary': 'EXTRA Q23 PASS checks=40 observed=20 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q23/serial.log'}
+Q24 PASS {'summary': 'EXTRA Q24 PASS checks=2798 observed=2616 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q24/serial.log'}
+Q25 PASS {'summary': 'EXTRA Q25 PASS checks=32 observed=16 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q25/serial.log'}
+Q27 PASS {'summary': 'EXTRA Q27 PASS checks=36 observed=15 failed_line=0 / UI PASS', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q27/serial.log'}
+Q15 PASS {'summary': '循声在四个等待区间举镜，长等待有声与静音 RMS [537.95, 0.0, 0.0]', 'trials': [[0, -108, 10, 4.829501133786848, 4.829501133786848, 0], [6, 4294967188, 8, 5.433219954648526, 5.433219954648526, 0], [48
+Q29 PASS {'summary': '五个热键均为长按一次、分按三次，地图长按右键移动 3 格', 'counts': {'pTrue': 1, 'pFalse': 3, 'mTrue': 1, 'mFalse': 3, 'f5True': 1, 'f5False': 3, 'f9True': 1, 'f9False': 3, 'f10True': 1, 'f10False': 3}}
+Q28 PASS {'summary': '标题、读档、关于、暂停、换装、礼物、码头及组队的曲号与曲位均正确', 'samples': [('title', 0, 0, 45021), ('load', 0, 0, 67151), ('back', 0, 0, 89033), ('about', 0, 0, 111133), ('land', 1, 1, 19661), ('pause', 1,
+Q31 PASS {'summary': 'EXTRA Q31 PASS checks=26 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q31/serial.log'}
+Q30 PASS {'summary': 'GTK 焦点移出、移入，别名交叉、相反方向、暂停及快照释放均归零', 'masks': [1, 1, 0, 2, 0, 16, 0], 'focus': [32, 0]}
+Q33 PASS {'summary': '五种界面各恢复两次，另在长 DMA 剩余 63488 单元时保存，恢复两轮并比较图鉴像素', 'checks': [[22, 1, 0], [22, 1, 0], [4, 0, 0], [4, 0, 0], [1, 1, 1], [1, 1, 1], [18, 1, 0], [18, 1, 0], [24, 30, 30, 0], [24, 30, 3
+Q36 PASS {'summary': '满队列时注入礼物和徽章，联动 F5 与图鉴翻转，16 次共 32 个高优先级音效进入声部，另记录普通按键延迟', 'stress': {'no_load': {'median': 95.185, 'p95': 96.07, 'maximum': 96.07, 'ms': [94.73, 95.76, 95.36, 95.56, 95.59, 43.01
+Q38 PASS {'summary': '扫描 833 页，布局与灰度检查异常 0 处，2047 大字正确显示 13/13，图册与返回提示 114/148，静音徽章提示 36 次', 'errors': [], 'checks': [1, 1, 1, 114, 148, 36]}
+Q37 PASS {'summary': '六场景逐帧核对 PL110 提交前的 600×400 像素与 GBA 快照，另取 GTK 客户区实图。范围限于虚拟显示设备。', 'samples': {'route': {'distinct': 2, 'before': 17, 'after': 17, 'gtk_colours': 20, 'publications': 20}, 'badges'
+RECHECK 37 []

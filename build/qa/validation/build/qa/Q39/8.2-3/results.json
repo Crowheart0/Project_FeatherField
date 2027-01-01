@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "CPU-01",
+    "purpose": "运行手写 MOV、ADD",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-01",
+    "expected": "寄存器为 42、43",
+    "actual": "TEST CPU-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-02",
+    "purpose": "CMP 后条件 MOV",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-02",
+    "expected": "只执行 EQ 分支",
+    "actual": "TEST CPU-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-03",
+    "purpose": "ARM B 跳过一条指令",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-03",
+    "expected": "PC 管线偏移正确",
+    "actual": "TEST CPU-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-04",
+    "purpose": "逻辑右移",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-04",
+    "expected": "0x80000000 右移 2 位得 0x20000000",
+    "actual": "TEST CPU-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-05",
+    "purpose": "BX 到 Thumb 地址",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-05",
+    "expected": "明确拒绝未支持状态",
+    "actual": "TEST CPU-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-06",
+    "purpose": "执行未支持 MRS",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-06",
+    "expected": "fault=2，不误当运算",
+    "actual": "TEST CPU-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-07",
+    "purpose": "执行未定义 LDR 编码",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-07",
+    "expected": "fault=2，不读取数据",
+    "actual": "TEST CPU-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-08",
+    "purpose": "PC 作为寄存器移位操作数",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-08",
+    "expected": "使用 ARM7 的 PC+12 语义",
+    "actual": "TEST CPU-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-01",
+    "purpose": "EWRAM 字/字节读写",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-01",
+    "expected": "小端往返正确",
+    "actual": "TEST BUS-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-02",
+    "purpose": "跨 EWRAM 末尾写半字",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-02",
+    "expected": "报告边界错误",
+    "actual": "TEST BUS-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-03",
+    "purpose": "写入 ROM",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-03",
+    "expected": "明确拒绝",
+    "actual": "TEST BUS-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-01",
+    "purpose": "固定源 DMA3 填充",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-01",
+    "expected": "目标像素正确，完成清除 enable",
+    "actual": "TEST DMA-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-02",
+    "purpose": "count=0 的 65536 单位传输，仅给 2048 预算",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-02",
+    "expected": "只搬运 2048 单位，CPU 尚未执行",
+    "actual": "TEST DMA-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-03",
+    "purpose": "无效源与有效哨兵目的地址",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-03",
+    "expected": "报错且目的哨兵不变",
+    "actual": "TEST DMA-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SCHED-01",
+    "purpose": "客体执行无限分支循环",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-01",
+    "expected": "1000 指令预算后返回内核",
+    "actual": "TEST SCHED-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SCHED-02",
+    "purpose": "先发布一个 EWRAM 字、紧接着写入清除值",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-02",
+    "expected": "首次写入立即让出（仅执行 1 条指令），发布值可读且无故障",
+    "actual": "TEST SCHED-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "QUEUE-01",
+    "purpose": "入队 32 个元素，再入队一个，全部出队",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case QUEUE-01",
+    "expected": "拒绝第 33 个，丢弃计数为 1，FIFO 顺序正确，空队列拒绝",
+    "actual": "TEST QUEUE-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SNAP-01",
+    "purpose": "空快照恢复",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-01",
+    "expected": "返回失败且不伪造快照",
+    "actual": "TEST SNAP-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SNAP-02",
+    "purpose": "保存后改 CPU/RAM、恢复、覆盖再恢复",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-02",
+    "expected": "CPU/RAM 一致恢复，覆盖行为正确",
+    "actual": "TEST SNAP-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GAME-01",
+    "purpose": "执行原有整局规则和战役回归断言",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GAME-01",
+    "expected": "九鸟 76 分、三枚印章，原有战役和关卡规则全部通过",
+    "actual": "TEST GAME-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-09",
+    "purpose": "执行 SWI 0xEF000000",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-09",
+    "expected": "fault=2，执行计数为 1",
+    "actual": "TEST CPU-09 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-10",
+    "purpose": "从 0x02000001 未对齐读取 0x11223344 所在字",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-10",
+    "expected": "按 ARMv4 旋转得到 0x44112233，无故障",
+    "actual": "TEST CPU-10 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-11",
+    "purpose": "执行协处理器指令 `0xee000010`",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-11",
+    "expected": "未实现协处理器 → fault=2",
+    "actual": "TEST CPU-11 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-04",
+    "purpose": "读 0x05000000 与读 VCOUNT（0x04000006）",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-04",
+    "expected": "越界读 fault=1；VCOUNT=(instructions/256)%228 且可读",
+    "actual": "TEST BUS-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-05",
+    "purpose": "检查 EWRAM 最后一个合法字、首个越界字节及跨界读取",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-05",
+    "expected": "末字 0xDEADBEEF 往返，越界写和跨界读均 fault=1",
+    "actual": "TEST BUS-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "KEY-01",
+    "purpose": "注入无键、A 和 Start 并读 KEYINPUT",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case KEY-01",
+    "expected": "低有效值依次为 0x3FF、0x3FE、0x3F7，读取标志置位",
+    "actual": "TEST KEY-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-04",
+    "purpose": "控制字 `0x82000001`（置 repeat 位）发传输",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-04",
+    "expected": "立即 fault=3，长度与 remaining 不变",
+    "actual": "TEST DMA-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-05",
+    "purpose": "目的地址 0x04000000 的传输",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-05",
+    "expected": "立即 fault=3，不搬数据",
+    "actual": "TEST DMA-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-06",
+    "purpose": "传输长度填 0",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-06",
+    "expected": "按 65536 解释，步进 2048 后 remaining=63488",
+    "actual": "TEST DMA-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SCHED-03",
+    "purpose": "预算 0 tick 的调度片",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-03",
+    "expected": "一条游戏指令也不执行",
+    "actual": "TEST SCHED-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SCHED-04",
+    "purpose": "EWRAM 未变化的调度片",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-04",
+    "expected": "跑满 50 条后主动让出",
+    "actual": "TEST SCHED-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "QUEUE-02",
+    "purpose": "三轮各入队 12 项、出队 6 项，再清空",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case QUEUE-02",
+    "expected": "36 个值按 FIFO 取出，dropped=0",
+    "actual": "TEST QUEUE-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SNAP-04",
+    "purpose": "快照后重新 `gba_init`，再 clear 后载入",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-04",
+    "expected": "首次可载入恢复；clear 后载入失败",
+    "actual": "TEST SNAP-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-05",
+    "purpose": "越界槽（4 号）写入与读取（内核自测）",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-05",
+    "expected": "写入被忽略、读取返回 0，合法槽不受影响",
+    "actual": "TEST SAVE-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-06",
+    "purpose": "摘要位域钳位（内核自测）",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-06",
+    "expected": "score→0x7FF、day>15→0、region>255→255、seen=5→2",
+    "actual": "TEST SAVE-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-01",
+    "purpose": "在追飞和对焦中按 Enter",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-01",
+    "expected": "当前阶段、得分、天数、体力与观察记录不被重置",
+    "actual": "TEST STATE-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-02",
+    "purpose": "有鸟群、成就和失误提示时，暂停 120 帧后继续",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-02",
+    "expected": "短时奖励窗口及动画计数均冻结",
+    "actual": "TEST STATE-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-03",
+    "purpose": "海上第二场暂停、进入换装后返回游戏",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-03",
+    "expected": "回到原航程，原有时间、计数和分数不变",
+    "actual": "TEST STATE-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-04",
+    "purpose": "32 个固定种子分别运行完整日间航段",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-04",
+    "expected": "至少 28 个航段同时有左、右两个方向的海鸟",
+    "actual": "TEST STATE-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-05",
+    "purpose": "在未解锁地区调查中关闭自由旅行",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-05",
+    "expected": "回到合法区域，清除跨地图的本轮分数和拍摄记录，保留既有收藏",
+    "actual": "TEST STATE-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-06",
+    "purpose": "用 512 个种子进入找鸟，比较初始坐标和第六步的首次跳动",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-06",
+    "expected": "目标可出现在视野外，初始横纵偏移分别不超过 96、40，每轴首次移动在 −3 至 4 像素内",
+    "actual": "TEST STATE-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-07",
+    "purpose": "首次拍摄触发成就后读取本帧四个音效槽",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-07",
+    "expected": "成就计数只加一，队列中只有一次成就提示音",
+    "actual": "TEST STATE-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "STATE-08",
+    "purpose": "船夫询问时选外航，分别回看再跳过、取消、选外航直接跳过",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-08",
+    "expected": "回看后保持外航，取消不提交，确认外航后实际航线为外航",
+    "actual": "TEST STATE-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "AUDIO-06",
+    "purpose": "内核启动时重复选择当前曲、越界曲目，提交无效音效编号",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-06",
+    "expected": "曲号、播放进度、切换计数不变，音效队列为空",
+    "actual": "TEST AUDIO-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "AUDIO-07",
+    "purpose": "将八格音效队列填满，重复提交事件，再插入赠礼、成就与普通对话，静音后重新启用",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-07",
+    "expected": "重复事件不占槽，两个高优先级音效同时取得声道，静音清空声音，恢复只接收新事件",
+    "actual": "TEST AUDIO-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "UPGRADE-01",
+    "purpose": "选鸟、开心和海面计数阶段按 Enter，等 90 步，再试取消、确认",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case UPGRADE-01",
+    "expected": "重复 Enter 不重开，取消保留本程，A 重开且不动累计记录",
+    "actual": "TEST UPGRADE-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "UPGRADE-02",
+    "purpose": "枚举八种有记录与空航段组合，混用提前退出与自然结束并重访船长",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case UPGRADE-02",
+    "expected": "两段有记录才得铃，三段有记录才通关，重新对话不能补发",
+    "actual": "TEST UPGRADE-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "UPGRADE-03",
+    "purpose": "核对黑龙江与吉林各三天目标及第一天静止金区快门",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case UPGRADE-03",
+    "expected": "黑龙江 0/3/5 奖励护盾，吉林 4/1/2 奖励额外 4 分",
+    "actual": "TEST UPGRADE-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "UPGRADE-04",
+    "purpose": "在旧档行先取消，再二次确认导入",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case UPGRADE-04",
+    "expected": "首次 A 只弹窗，取消无请求，确认只提交进度导入命令",
+    "actual": "TEST UPGRADE-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "UPGRADE-05",
+    "purpose": "在黑龙江按正常体力分两程拍到八种和第九种，再跨程重复拍第九种。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case UPGRADE-05",
+    "expected": "本站从 8/9 变为 9/9，本程为 1/9，当地专家仅触发一次，第十张零失误照片仍独立发奖。",
+    "actual": "TEST UPGRADE-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "UPGRADE-06",
+    "purpose": "在东南三站分别以零失误金区、失误后金区、偏离金区拍摄普通鸟，再拍另一只并检查辅助模式上限。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case UPGRADE-06",
+    "expected": "只在实际返还时提示增加一点体力，不继承上一张的返还值，体力最多九点。",
+    "actual": "TEST UPGRADE-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAFE-01",
+    "purpose": "封面退回读档列表再取消，另从封面 Esc 尝试写入。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAFE-01",
+    "expected": "取消回到封面，空白封面不能提交写盘请求。",
+    "actual": "TEST SAFE-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAFE-02",
+    "purpose": "遍历四个有效槽，按两次 A、取消，再以 A 和 Enter 确认。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAFE-02",
+    "expected": "重复 A 不得写入，B 留在原槽，只有 Enter 可提交目标槽。",
+    "actual": "TEST SAFE-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "PERCH-01",
+    "purpose": "南汇林地已记白头鹎后重访，黄昏再试。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PERCH-01",
+    "expected": "黎明留在地图，黄昏转向可拍的珠颈斑鸠，不出现特别访客。",
+    "actual": "TEST PERCH-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "PERCH-02",
+    "purpose": "从不同方向接近南汇码头重叠格。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PERCH-02",
+    "expected": "朝向设施不惊飞，朝鸟前进可观察。",
+    "actual": "TEST PERCH-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CREW-01",
+    "purpose": "十二人名册替换一人，三人时按确认再补第四人。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CREW-01",
+    "expected": "未满不可提交，四人可登船，名单不回退。",
+    "actual": "TEST CREW-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BOOK-01",
+    "purpose": "图鉴向上进入手记并切换寻迹模式再退出。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOOK-01",
+    "expected": "进入正确页面，模式保留，B 返回图鉴。",
+    "actual": "TEST BOOK-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BOOK-02",
+    "purpose": "首次金区成功后，以失误飞行照重拍同种。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOOK-02",
+    "expected": "记录两种行为，低质量不覆盖最佳照片。",
+    "actual": "TEST BOOK-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GUIDE-03",
+    "purpose": "吉林约拍花尾榛鸡，主动休息两天。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GUIDE-03",
+    "expected": "预约不跳日，黄昏自动选中目标。",
+    "actual": "TEST GUIDE-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "TRAIL-01",
+    "purpose": "开启寻迹模式第一次举镜，未平移时直接确认。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRAIL-01",
+    "expected": "鸟在镜外，不能直接进入快门。",
+    "actual": "TEST TRAIL-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DECK-01",
+    "purpose": "同一外海航迹对比静止、平移跟拍、摄影向导短跟拍并连按。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DECK-01",
+    "expected": "均只能登记一次，只有有效跟拍得章，换段清零。",
+    "actual": "TEST DECK-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DECK-02",
+    "purpose": "外海完成一程和两程后，在船长提示页选择未记录目标。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DECK-02",
+    "expected": "未解锁不可选，定向首鸟跳过已收录种，未经快门不得填图鉴。",
+    "actual": "TEST DECK-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DECK-03",
+    "purpose": "仅夜航事件，无拍摄，立即结算。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DECK-03",
+    "expected": "事件 3 分，零拍摄、零记录、零有效航段。",
+    "actual": "TEST DECK-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "PLAN-01",
+    "purpose": "低体力、全拍、接取和取消，再完成跨生境计划并换天。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PLAN-01",
+    "expected": "不可行时不发任务，放弃无损，成功一次，次日清空。",
+    "actual": "TEST PLAN-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SCENE-01",
+    "purpose": "逐站在指定地形、时段和动作完成本地特写，重试同程奖励。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCENE-01",
+    "expected": "12 枚地方章可获得，同程不重复。",
+    "actual": "TEST SCENE-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEASON-01",
+    "purpose": "辽宁连续重访四季，每次等 48 步后触发预告起飞并完成拍摄。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEASON-01",
+    "expected": "天气随季节变化，四季独立记录，每次只登记一张。",
+    "actual": "TEST SEASON-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "EXHIBIT-01",
+    "purpose": "个人展览中 Enter 打开码头询问并取消。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case EXHIBIT-01",
+    "expected": "回原地，庆祝结束，无额外记录。",
+    "actual": "TEST EXHIBIT-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAFE-04",
+    "purpose": "退出确认的组合键、取消覆盖和保存失败",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAFE-04",
+    "expected": "仅独立确认可放弃，取消清除退出标记，写入失败保留暂停页",
+    "actual": "TEST SAFE-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GUIDE-04",
+    "purpose": "无候选、候补、提前拍和准时约拍",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GUIDE-04",
+    "expected": "空名单保留旧预约，A 与 Tab 选择同一候补，仅准时拍摄增加 MEET UP",
+    "actual": "TEST GUIDE-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "PLAN-02",
+    "purpose": "同日两拍的通行证、金区返还和连拍返还",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PLAN-02",
+    "expected": "不重复用证，标出需要首拍金区的组合，预览不修改实况",
+    "actual": "TEST PLAN-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DECK-04",
+    "purpose": "重叠的同种海鸟与按快门前瞬移",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DECK-04",
+    "expected": "优先上层可见鸟，持续跟拍获章，最后一刻才移镜只登记",
+    "actual": "TEST DECK-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "JOURNEY-01",
+    "purpose": "从封面领取纪念品，按正常输入与时钟走过十二站，不启用辅助或预填进度",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case JOURNEY-01",
+    "expected": "108 个陆地鸟位、30 种陆鸟，四个首领合格，十二件地方礼物及十二人签名齐全，结尾到达码头确认",
+    "actual": "TEST JOURNEY-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "JOURNEY-02",
+    "purpose": "接续同一进度，组队后完成内航、外航和定向寻找，逐个核对相册",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case JOURNEY-02",
+    "expected": "39 种照片都有来源与行为，海上 9 个鸟位全收录，18 枚成就、14 件礼物和 13 个通关标志全部点亮",
+    "actual": "TEST JOURNEY-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-12",
+    "purpose": "区分有符号溢出与无符号进位",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-12",
+    "expected": "0x7fffffff 加 1 置 N、V，0xffffffff 加 1 置 Z、C，两次的结果和其余标志均正确",
+    "actual": "TEST CPU-12 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-13",
+    "purpose": "检查寄存器移位量为 0、32 和 33 时的进位边界",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-13",
+    "expected": "左移 0 保留原值和进位，左移 32 保留原最低位为进位，左移 33 清零结果与进位",
+    "actual": "TEST CPU-13 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CPU-14",
+    "purpose": "检查分支链接与寄存器返回",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-14",
+    "expected": "BL 写入下一条指令地址，BX LR 正确返回，跳过的指令不执行",
+    "actual": "TEST CPU-14 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-06",
+    "purpose": "验证 IWRAM、I/O、VRAM、SRAM 的末字及跨界写保护",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-06",
+    "expected": "各区最后一个字可读写，越界半字触发总线错误且末字保持不变",
+    "actual": "TEST BUS-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-07",
+    "purpose": "检查卡带末尾与无映射的高地址读取",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-07",
+    "expected": "末尾完整字可读，跨末尾及 0xffffffff 的读取返回零并报总线错误",
+    "actual": "TEST BUS-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUS-08",
+    "purpose": "拒绝非法总线访问宽度",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-08",
+    "expected": "0、3、5 字节读写全部报错，原内存和按键读取标志不变",
+    "actual": "TEST BUS-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "KEY-02",
+    "purpose": "验证组合键、未定义高位与松键",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case KEY-02",
+    "expected": "十个有效键全按时读零，忽略高位，全部松开后恢复 0x3ff",
+    "actual": "TEST KEY-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-07",
+    "purpose": "验证 32 位 DMA 的源地址递减及分批执行",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-07",
+    "expected": "首批只传一字且仍忙，第二批按倒序完成两字复制并清除使能位",
+    "actual": "TEST DMA-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-08",
+    "purpose": "检查 DMA 禁用的寻址模式与延时触发",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-08",
+    "expected": "源或目标模式为 3、非立即触发及 DRQ 均返回故障码 3，目标未改写",
+    "actual": "TEST DMA-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "DMA-09",
+    "purpose": "验证 DMA 跨出目标内存时的中止位置",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-09",
+    "expected": "最后一个合法半字完成，下一次写入报错，地址和剩余计数保留在失败项",
+    "actual": "TEST DMA-09 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SCHED-05",
+    "purpose": "检查恰好结束 DMA 的调度预算",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-05",
+    "expected": "DMA 耗尽预算时不额外执行指令，下一次调度才执行第一条指令",
+    "actual": "TEST SCHED-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SCHED-06",
+    "purpose": "限制调度观察点在物理 EWRAM 范围内",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-06",
+    "expected": "最后一个完整字可观察，跨界、保留区和极大偏移立即报错且不执行指令",
+    "actual": "TEST SCHED-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "QUEUE-03",
+    "purpose": "验证队列连续溢出及释放后的恢复",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case QUEUE-03",
+    "expected": "三次溢出只增加丢弃计数，腾出一格后可重新入队，空队列弹出不改输出值",
+    "actual": "TEST QUEUE-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SNAP-06",
+    "purpose": "验证快照能从 DMA 中途恢复执行",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-06",
+    "expected": "恢复后只剩一次传输，保留第一项结果与地址，继续运行后完成第二项",
+    "actual": "TEST SNAP-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-07",
+    "purpose": "检查四槽正序写入、逆序覆写及尾部隔离",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-07",
+    "expected": "每轮都能独立取回四槽各自的寄存器、内存首字和 SRAM 末字节",
+    "actual": "TEST SAVE-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-08",
+    "purpose": "拒绝未提交、错误版本及错误长度的存档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-08",
+    "expected": "空槽、未提交记录、旧版 v2、未知版本和异常长度均无有效摘要，读取失败且不修改运行状态",
+    "actual": "TEST SAVE-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-09",
+    "purpose": "检测存档正文和校验值损坏",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-09",
+    "expected": "改动 EWRAM、SRAM 末字节或校验值均拒绝读取，不改变当前进度，邻槽仍可读取",
+    "actual": "TEST SAVE-09 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-10",
+    "purpose": "验证跨内核构建时的卡带地址重定位",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-10",
+    "expected": "相同 ROM 内容换地址后仍能读取，保留当前 ROM 地址并能继续执行指令",
+    "actual": "TEST SAVE-10 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-11",
+    "purpose": "拒绝不同内容或不同长度的 ROM 读取旧快照",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-11",
+    "expected": "同长度但内容改变、长度不同均无法恢复，现有寄存器和 ROM 绑定保持不变",
+    "actual": "TEST SAVE-11 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SAVE-12",
+    "purpose": "检查损坏槽覆写恢复及反复读档的一致性",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-12",
+    "expected": "重新保存后摘要恢复，连续两次读取均恢复同一状态且不受中间修改影响",
+    "actual": "TEST SAVE-12 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-01",
+    "purpose": "南汇九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-01",
+    "expected": "累计第 3 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-02",
+    "purpose": "浙江九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-02",
+    "expected": "累计第 4 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-03",
+    "purpose": "江苏九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-03",
+    "expected": "首领先合格，累计第 5 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-04",
+    "purpose": "福建九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-04",
+    "expected": "累计第 3 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-05",
+    "purpose": "江西九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-05",
+    "expected": "累计第 4 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-06",
+    "purpose": "湖南九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-06",
+    "expected": "首领先合格，累计第 5 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-07",
+    "purpose": "四川九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-07",
+    "expected": "累计第 4 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-08",
+    "purpose": "云南九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-08",
+    "expected": "累计第 5 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-09",
+    "purpose": "贵州九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-09",
+    "expected": "首领先合格，累计第 6 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-09 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-10",
+    "purpose": "黑龙江九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-10",
+    "expected": "累计第 4 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-10 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-11",
+    "purpose": "吉林九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-11",
+    "expected": "累计第 5 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-11 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-12",
+    "purpose": "辽宁九个鸟位逐个模拟拍摄并重开调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-12",
+    "expected": "首领先合格，累计第 6 种通关，九种本地图鉴与全国编号一致，最后一只授予本站全收集成就",
+    "actual": "TEST LAND-12 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-13",
+    "purpose": "比较十二站普通与首领对焦难度",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-13",
+    "expected": "各站窗口宽度逐一匹配，首领额外减一格，最窄三格，东北跟焦多 16 步",
+    "actual": "TEST LAND-13 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "LAND-14",
+    "purpose": "十二站分别按三天委托模拟拍摄",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LAND-14",
+    "expected": "每日目标可在当日时段拍到，按序取得印章 1、3、7 及相册成就",
+    "actual": "TEST LAND-14 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BOSS-01",
+    "purpose": "江苏首领时段、跟焦与资格",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOSS-01",
+    "expected": "错时拒拍，72 步超时扣一点，失误或偏离金区无资格，零失误金区才获对应印章并通关",
+    "actual": "TEST BOSS-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BOSS-02",
+    "purpose": "湖南首领时段、跟焦与资格",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOSS-02",
+    "expected": "错时拒拍，68 步超时扣一点，失误或偏离金区无资格，零失误金区才获对应印章并通关",
+    "actual": "TEST BOSS-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BOSS-03",
+    "purpose": "贵州首领时段、跟焦与资格",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOSS-03",
+    "expected": "错时拒拍，64 步超时扣一点，失误或偏离金区无资格，零失误金区才获对应印章并通关",
+    "actual": "TEST BOSS-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BOSS-04",
+    "purpose": "辽宁首领时段、跟焦与资格",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOSS-04",
+    "expected": "错时拒拍，76 步超时扣一点，失误或偏离金区无资格，须飞行且零失误金区才获对应印章并通关",
+    "actual": "TEST BOSS-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUFF-01",
+    "purpose": "潮汐通行证领取、保留与消耗",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUFF-01",
+    "expected": "同地拍摄和取消保留通行证，首次成功跨地免一点并获隐藏成就，再跨地正常收费",
+    "actual": "TEST BUFF-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUFF-02",
+    "purpose": "东南跨地拍摄与体力恢复",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUFF-02",
+    "expected": "无移动费，零失误金区返一点，失误和偏离金区不返，体力不超九点",
+    "actual": "TEST BUFF-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUFF-03",
+    "purpose": "西南时段连击及警觉减免",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUFF-03",
+    "expected": "错时断链，连续两次合时返两点并清空连击，警觉费最多减一点",
+    "actual": "TEST BUFF-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BUFF-04",
+    "purpose": "东北飞行护盾的获取与消耗",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUFF-04",
+    "expected": "有失误不给盾，干净飞拍后首次取消跟焦免罚，第二次扣一点",
+    "actual": "TEST BUFF-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "ATLAS-01",
+    "purpose": "同程重复、重开与跨省拍摄同种鸟",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ATLAS-01",
+    "expected": "同程无重复扣费、得分或通知，重开可重拍，跨省分别有记录，全国只计一种",
+    "actual": "TEST ATLAS-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "ATLAS-02",
+    "purpose": "七页图鉴正反翻页、退出与无效编号",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ATLAS-02",
+    "expected": "第七页可回首页，反向可达末页，按来源返回，越界编号不入册",
+    "actual": "TEST ATLAS-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "ATLAS-03",
+    "purpose": "隔离验证海鸟 30 至 38 的存储位",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ATLAS-03",
+    "expected": "低位仅认全国记录，高位由对应地区鸟位恢复，单一物种不会点亮其他条目",
+    "actual": "TEST ATLAS-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "MEDAL-01",
+    "purpose": "核对十八枚成就名称、隐藏条件与翻页",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MEDAL-01",
+    "expected": "十五枚公开，仅 13 至 15 号未得时隐藏，获得后揭晓，五页首尾可达",
+    "actual": "TEST MEDAL-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "MEDAL-02",
+    "purpose": "三日印章成就的连续性",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MEDAL-02",
+    "expected": "第三天有失误不授予，重开清除印章，单程三天全中才授予",
+    "actual": "TEST MEDAL-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "MEDAL-03",
+    "purpose": "飞行金区隐藏成就的三个条件",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MEDAL-03",
+    "expected": "停栖、偏离金区或有失误均不授予，干净空中金区才授予",
+    "actual": "TEST MEDAL-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "MEDAL-04",
+    "purpose": "飞行与零失误照片累计门槛",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MEDAL-04",
+    "expected": "分别在第五张飞拍、第十张零失误照片时授予，同种重拍不计作新物种",
+    "actual": "TEST MEDAL-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "MEDAL-05",
+    "purpose": "逐一缺少一种鸡形目鸟，再补齐",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MEDAL-05",
+    "expected": "仅 23、24、26、28 属目标，白尾海雕不能顶替，最后一种触发成就",
+    "actual": "TEST MEDAL-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "MEDAL-06",
+    "purpose": "首次拍摄、成就横幅到期及提前关闭",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MEDAL-06",
+    "expected": "首拍出现独立音效与通知，第 180 帧消失，下次新成就可按键关闭",
+    "actual": "TEST MEDAL-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "MEDAL-07",
+    "purpose": "先完成航程再补齐最后一站",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MEDAL-07",
+    "expected": "十一站加海上记录不提前获奖，补齐陆地后获十二站成就并连续开放路线",
+    "actual": "TEST MEDAL-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CODE-01",
+    "purpose": "在标题、地图、观察和成就册输入两次辅助码",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CODE-01",
+    "expected": "第十二键才切换，后缀不误触其他操作，进度、能量和记录不变",
+    "actual": "TEST CODE-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CODE-02",
+    "purpose": "辅助码中断、超时及正常按键恢复",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CODE-02",
+    "expected": "间隔 31 帧或输入错误方向清除前缀，随后 A 正常进入换装",
+    "actual": "TEST CODE-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "CODE-03",
+    "purpose": "辅助模式零体力挑战辽宁首领",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CODE-03",
+    "expected": "能量为零可拍摄，失误不扣费，错时仍拒绝，停栖照不合格",
+    "actual": "TEST CODE-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "TALK-01",
+    "purpose": "十二位向导分别选择两种答复并回看",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TALK-01",
+    "expected": "二十四条分支均指向对应本地鸟位，只记已交谈，不赠送资源",
+    "actual": "TEST TALK-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "TALK-02",
+    "purpose": "取消、跳过和重访向导",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TALK-02",
+    "expected": "取消重置选择，跳过不算听完，同站再对话保留进度并选中推荐鸟",
+    "actual": "TEST TALK-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "WEAR-01",
+    "purpose": "五行基础换装、首轮手册与重读",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case WEAR-01",
+    "expected": "衣帽选项反向循环，首次六页手册，重开换装保留外观且可主动重读",
+    "actual": "TEST WEAR-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "WEAR-02",
+    "purpose": "只有滤镜与同时拥有胸针、滤镜时的换装",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case WEAR-02",
+    "expected": "选项仅含已获款式，胸针与滤镜独立切换，苇绿衣料增加第五色",
+    "actual": "TEST WEAR-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-01",
+    "purpose": "南汇赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-01",
+    "expected": "第八步才获得潮汐胸针，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-02",
+    "purpose": "浙江赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-02",
+    "expected": "第八步才获得秘籍口诀，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-03",
+    "purpose": "江苏赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-03",
+    "expected": "第八步才获得旧相纸滤镜，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-04",
+    "purpose": "福建赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-04",
+    "expected": "第八步才获得茶枝胸针，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-05",
+    "purpose": "江西赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-05",
+    "expected": "第八步才获得苇绿衣料，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-06",
+    "purpose": "湖南赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-06",
+    "expected": "第八步才获得月光滤镜，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-07",
+    "purpose": "四川赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-07",
+    "expected": "第八步才获得竹管收音机，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-08",
+    "purpose": "云南赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-08",
+    "expected": "第八步才获得湖羽胸针，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-09",
+    "purpose": "贵州赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-09",
+    "expected": "第八步才获得黄昏滤镜，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-09 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-10",
+    "purpose": "黑龙江赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-10",
+    "expected": "第八步才获得雪花胸针，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-10 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-11",
+    "purpose": "吉林赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-11",
+    "expected": "第八步才获得墨色滤镜，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-11 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-12",
+    "purpose": "辽宁赠礼回看、中断、领取与签名",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-12",
+    "expected": "第八步才获得红滩收音机，卡片等待按键，拒签后可补签，已签不再询问",
+    "actual": "TEST GIFT-12 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GIFT-13",
+    "purpose": "封面赠礼、稀疏收藏及三个入口",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GIFT-13",
+    "expected": "封面礼只赠一次，船铃和已获礼物可双向翻阅，分别回到图鉴、路线册和暂停菜单",
+    "actual": "TEST GIFT-13 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-01",
+    "purpose": "四人签名门槛、船长取消及返航",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-01",
+    "expected": "三人拒绝，四个不同签名可登船，跳板返回南汇",
+    "actual": "TEST SEA-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-02",
+    "purpose": "甲板三个栖点的 A 键处理",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-02",
+    "expected": "即使有残留遭遇也不能进入陆地观察或产生拍摄记录",
+    "actual": "TEST SEA-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-03",
+    "purpose": "三段航程的自然计时与奖励去重",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-03",
+    "expected": "每场第 900 帧切换，三段各有记录，第二段后获铃，第三段后获航程成就，再航不重复通知",
+    "actual": "TEST SEA-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-04",
+    "purpose": "提前结算、最佳场次与重新出航",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-04",
+    "expected": "三场 2、3、1 取最高 3，外海同种六只共 18 分，重开清分保留收藏",
+    "actual": "TEST SEA-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-05",
+    "purpose": "内湾小船事件",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-05",
+    "expected": "第 420 帧触发小船并标记第 600 帧结束，单次加两分，不提前刷新鸟群",
+    "actual": "TEST SEA-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-06",
+    "purpose": "外海海豚事件",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-06",
+    "expected": "第 420 帧触发海豚并标记第 600 帧结束，单次加三分，刷新提前 24 帧",
+    "actual": "TEST SEA-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-07",
+    "purpose": "用十六种固定种子对照日间和夜航",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-07",
+    "expected": "夜航首鸟更迟，数量少于白天一半，36、38 为主且少量出现 37",
+    "actual": "TEST SEA-07 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-08",
+    "purpose": "固定种子验证两航线物种及飞行参数",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-08",
+    "expected": "内湾四种，外海九种，两个方向与三档速度、大小均出现",
+    "actual": "TEST SEA-08 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-09",
+    "purpose": "最近目标、镜外拒绝、边缘平移及标记时长",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-09",
+    "expected": "优先最近可见鸟，同一只不重复计分，平移后可记新鸟，150 帧后关闭提示",
+    "actual": "TEST SEA-09 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-10",
+    "purpose": "陆地三十种后逐只记录九种海鸟",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-10",
+    "expected": "三十九种计数准确，高位不污染陆地，最后一只同时获得全图鉴和海鸟成就，重复只加两分",
+    "actual": "TEST SEA-10 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "SEA-11",
+    "purpose": "在海上跨越全国第十和第二十种",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SEA-11",
+    "expected": "仅达到相应门槛时点亮图鉴数量成就",
+    "actual": "TEST SEA-11 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "END-01",
+    "purpose": "辽宁首领合格、庆祝结束与码头确认",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case END-01",
+    "expected": "260 帧后仍位于辽宁，不自动重播，拒绝后可再次确认前往南汇码头",
+    "actual": "TEST END-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "END-02",
+    "purpose": "已有辽宁印章时跳过庆祝并取消转场",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case END-02",
+    "expected": "B 跳过后保留辽宁位置，R 关闭码头确认且不发出存档请求",
+    "actual": "TEST END-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "ECO-01",
+    "purpose": "三时段、三次轮换和八种林地记录组合排除访客",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ECO-01",
+    "expected": "地图不自然刷出欧亚鸲，调查界面仍可记录该访客",
+    "actual": "TEST ECO-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "ECO-02",
+    "purpose": "靠近栖点惊飞、离开、等待并返回",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ECO-02",
+    "expected": "1800 帧内保持惊飞鸟身份，到期清零，再次接近时观察目标一致",
+    "actual": "TEST ECO-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "ECO-03",
+    "purpose": "三十九种鸟的图鉴标注与游戏难度",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ECO-03",
+    "expected": "逐条匹配游戏内 LC 至 CR 标签，游戏难度四档独立存在",
+    "actual": "TEST ECO-03 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "ECO-04",
+    "purpose": "时段、鸟种、动作与准备时间",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ECO-04",
+    "expected": "鸣唱、休息、觅食、短飞对应 8、10、6、7 格，节奏变化不消耗随机数",
+    "actual": "TEST ECO-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "FIELD-01",
+    "purpose": "连拍额外体力及普通拍摄回退",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FIELD-01",
+    "expected": "三点体力时连拍不足仍可普通拍摄，四点时一段连拍扣四点并记录印章",
+    "actual": "TEST FIELD-01 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "FIELD-02",
+    "purpose": "过境鸟群、暗角拒拍、方向提示与再次调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FIELD-02",
+    "expected": "鸟群仅加三分，望远镜暗角不可拍，按提示可见，重访从熟悉位置开始",
+    "actual": "TEST FIELD-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "BOOT-01",
+    "purpose": "启动系统，读取 PL011",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOOT-01",
+    "expected": "BOOT 标记，内核自测失败数 0",
+    "actual": "164 / 164 assertions, failures=[], unregistered=[]",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-195011-234252/boot/"
+  },
+  {
+    "id": "GBA-01",
+    "purpose": "QMP Enter、Z 经 PL050 进入 ROM",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GBA-01",
+    "expected": "实际观察后 score>0、seen>0、无 VM fault",
+    "actual": "{'us': 7387570, 'ins': 24295409, 'audio': 155418, 'loops': 12489, 'frames': 76, 'playing': 1, 'track': 1, 'trackpos': 131085, 'effects': 15, 'switches': 1, 'snapshot': 0, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 0, 'phase': 5, 'habitat': 0, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "INPUT-02",
+    "purpose": "发送未映射的 V 键",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-02",
+    "expected": "分数、体力、按键计数和观察记录不变",
+    "actual": "{'us': 8387834, 'ins': 27767238, 'audio': 177349, 'loops': 14248, 'frames': 80, 'playing': 1, 'track': 1, 'trackpos': 153016, 'effects': 15, 'switches': 1, 'snapshot': 0, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 0, 'phase': 1, 'habitat': 0, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "INPUT-01",
+    "purpose": "QMP 发送右方向键",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-01",
+    "expected": "KEYINPUT 经客体指令读取后改变栖息地",
+    "actual": "{'us': 9388112, 'ins': 31355958, 'audio': 199467, 'loops': 16052, 'frames': 84, 'playing': 1, 'track': 1, 'trackpos': 175134, 'effects': 17, 'switches': 1, 'snapshot': 0, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 16, 'phase': 1, 'habitat': 1, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "SNAP-03",
+    "purpose": "F5、继续观察加分、F9",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-03",
+    "expected": "恢复先前分数；音乐不回退",
+    "actual": "{'us': 17390679, 'ins': 36300033, 'audio': 375879, 'loops': 30666, 'frames': 164, 'playing': 1, 'track': 1, 'trackpos': 351546, 'effects': 34, 'switches': 1, 'snapshot': 1, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 0, 'phase': 1, 'habitat': 1, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "DISPLAY-01",
+    "purpose": "QMP 从 PL110 screendump",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DISPLAY-01",
+    "expected": "640×480 PPM，像素内容非单色",
+    "actual": "screen.ppm: 921615 bytes",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "GBA-02",
+    "purpose": "X 前进三天结算，再 Enter",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GBA-02",
+    "expected": "进入结算，新局恢复第 1 天和零分",
+    "actual": "end={'us': 25394849, 'ins': 65301521, 'audio': 552472, 'loops': 45122, 'frames': 193, 'playing': 1, 'track': 1, 'trackpos': 79784, 'effects': 34, 'switches': 1, 'snapshot': 1, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 0, 'phase': 2, 'habitat': 0, 'energy': 9, 'day': 3, 'score': 6, 'seen': 1}; restart={'us': 26395359, 'ins': 68761988, 'audio': 574429, 'loops': 46868, 'frames': 197, 'playing': 1, 'track': 1, 'trackpos': 101741, 'effects': 34, 'switches': 1, 'snapshot': 1, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 0, 'phase': 1, 'habitat': 0, 'energy': 9, 'day': 1, 'score': 0, 'seen': 0}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "AUDIO-02",
+    "purpose": "P 暂停时操作游戏，再 P 恢复",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-02",
+    "expected": "暂停窗口 RMS<5，恢复 RMS>100，游戏继续执行",
+    "actual": "mute_rms=0.00, resumed_rms=2601.2, game_progress=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "AUDIO-01",
+    "purpose": "记录同场景实际声卡 WAV",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-01",
+    "expected": "正常播放段每 200ms 窗口 RMS>100；输入期间指令和音频计数增长",
+    "actual": "minimum_window_rms=360.5, windows=82, rate=44100, channels=2, audio_delta=507400",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/play/"
+  },
+  {
+    "id": "STRATEGY-01",
+    "purpose": "浏览湿地，记录斑嘴鸭和白鹭，浏览别处再回来",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STRATEGY-01",
+    "expected": "浏览免费；两次费用分别 2、3；警觉为 2，浏览不会重置",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 1, 'selection': 1, 'energy': 4, 'day': 1, 'time': 0, 'score': 10, 'seen': 24, 'observations': 2, 'message': 0, 'redraws': 19, 'input_count': 32, 'location': 1, 'alert': 2, 'focus_ticks': 72, 'focus_pos': 46, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 1385685110, 'airborne': 0, 'flight_ticks': 36, 'bird_x': 4294967264, 'bird_y': 4294967288, 'camera_x': 4294967260, 'camera_y': 4294967288, 'flight_dx': 4294967294, 'flight_dy': 4294967295, 'region': 0, 'unlocked': 0, 'map_x': 2, 'map_y': 4, 'facing': 2, 'atlas_seen': 24, 'atlas_page': 0, 'region_seen_0': 24, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'region_seen_12': 0, 'cleared_mask': 0, 'journal_return': 7, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 2, 'flight_count': 1, 'earned_badges': 0, 'badge_banner_ticks': 0, 'badge_banner_id': 0, 'sad_ticks': 0, 'flock_ticks': 0, 'world_ticks': 13, 'flush_ticks': 0, 'wild_slot': 0, 'encounter': 0, 'notice': 0, 'start_habitat': 0, 'wardrobe_row': 0, 'gender': 0, 'hair': 0, 'hat': 0, 'shirt': 0, 'pants': 0, 'guide_step': 0, 'reply': 0, 'branch': 0, 'tutorial_page': 0, 'guide_seen': 0, 'tutorial_seen': 1, 'idle_ticks': 86, 'sound_event': 8449, 'audio_off': 0, 'reward_flags': 0, 'filter': 0, 'pin': 0, 'bonus_track': 0, 'pause_return': 0, 'menu_row': 0, 'menu_screen': 0, 'save_request': 0, 'save_result': 0, 'save_slots_0': 0, 'save_slots_1': 0, 'save_slots_2': 0, 'save_slots_3': 0, 'crew': 0, 'game_ticks': 747, 'cheat_ticks': 0, 'scope': 0, 'sea_day': 0, 'sea_clock': 0, 'sea_count': 0, 'sea_best': 0, 'sea_spawn': 0, 'sea_mark_ticks': 0, 'sea_mark_id': 0, 'sea_gift': 0, 'sea_route': 0, 'sea_event': 0, 'sea_event_clock': 0, 'flock_0_x': 0, 'flock_0_y': 0, 'flock_0_size': 0, 'flock_0_speed': 0, 'flock_0_species': 0, 'flock_0_state': 0, 'flock_1_x': 0, 'flock_1_y': 0, 'flock_1_size': 0, 'flock_1_speed': 0, 'flock_1_species': 0, 'flock_1_state': 0, 'flock_2_x': 0, 'flock_2_y': 0, 'flock_2_size': 0, 'flock_2_speed': 0, 'flock_2_species': 0, 'flock_2_state': 0, 'flock_3_x': 0, 'flock_3_y': 0, 'flock_3_size': 0, 'flock_3_speed': 0, 'flock_3_species': 0, 'flock_3_state': 0, 'flock_4_x': 0, 'flock_4_y': 0, 'flock_4_size': 0, 'flock_4_speed': 0, 'flock_4_species': 0, 'flock_4_state': 0, 'flock_5_x': 0, 'flock_5_y': 0, 'flock_5_size': 0, 'flock_5_speed': 0, 'flock_5_species': 0, 'flock_5_state': 0, 'sea_pan': 0, 'about_gift': 0, 'badge_ping': 1, 'gift_ping': 0, 'finale_ticks': 0, 'reward_return': 0, 'finale_played': 0, 'render_busy': 1, 'render_seq': 170, 'host_clock': 981, 'sound_queue_0': 0, 'sound_queue_1': 0, 'sound_queue_2': 0, 'sound_queue_3': 0, 'atlas_high': 0, 'restart_return': 0, 'productive_legs': 0, 'energy_earned': 0, 'squad': 0, 'deck_target': 0, 'deck_hold': 0, 'deck_stamps': 0, 'deck_last': 0, 'deck_hint': 0, 'deck_bonus': 0, 'crew_cursor': 0, 'squad_draft': 0, 'album_cursor': 0, 'book_page': 0, 'favorite': 0, 'first_photo': 4, 'best_photo': 5, 'outer_runs': 0, 'season': 0, 'weather': 0, 'trail_mode': 0, 'trail_solved': 0, 'trail_marks': 0, 'trip_marks': 0, 'reminder': 0, 'reminder_map': 0, 'seabird_goal': 0, 'goal_passed': 0, 'photo_flags': 0, 'best_rating': 2, 'wish': 0, 'book_region': 0, 'challenge_slot': 0, 'challenge_done': 0, 'encounter_ticks': 56, 'trip_hits': 0, 'record_count': 2, 'behavior_0': 0, 'behavior_1': 0, 'behavior_2': 0, 'behavior_3': 8, 'behavior_4': 1, 'behavior_5': 0, 'behavior_6': 0, 'behavior_7': 0, 'behavior_8': 0, 'behavior_9': 0, 'behavior_10': 0, 'behavior_11': 0, 'behavior_12': 0, 'behavior_13': 0, 'behavior_14': 0, 'behavior_15': 0, 'behavior_16': 0, 'behavior_17': 0, 'behavior_18': 0, 'behavior_19': 0, 'behavior_20': 0, 'behavior_21': 0, 'behavior_22': 0, 'behavior_23': 0, 'behavior_24': 0, 'behavior_25': 0, 'behavior_26': 0, 'behavior_27': 0, 'behavior_28': 0, 'behavior_29': 0, 'behavior_30': 0, 'behavior_31': 0, 'behavior_32': 0, 'behavior_33': 0, 'behavior_34': 0, 'behavior_35': 0, 'behavior_36': 0, 'behavior_37': 0, 'behavior_38': 0, 'photo_0': 0, 'photo_1': 0, 'photo_2': 0, 'photo_3': 14, 'photo_4': 2, 'photo_5': 0, 'photo_6': 0, 'photo_7': 0, 'photo_8': 0, 'photo_9': 0, 'photo_10': 0, 'photo_11': 0, 'photo_12': 0, 'photo_13': 0, 'photo_14': 0, 'photo_15': 0, 'photo_16': 0, 'photo_17': 0, 'photo_18': 0, 'photo_19': 0, 'photo_20': 0, 'photo_21': 0, 'photo_22': 0, 'photo_23': 0, 'photo_24': 0, 'photo_25': 0, 'photo_26': 0, 'photo_27': 0, 'photo_28': 0, 'photo_29': 0, 'photo_30': 0, 'photo_31': 0, 'photo_32': 0, 'photo_33': 0, 'photo_34': 0, 'photo_35': 0, 'photo_36': 0, 'photo_37': 0, 'photo_38': 0, 'origin_0': 0, 'origin_1': 0, 'origin_2': 0, 'origin_3': 1, 'origin_4': 1, 'origin_5': 0, 'origin_6': 0, 'origin_7': 0, 'origin_8': 0, 'origin_9': 0, 'origin_10': 0, 'origin_11': 0, 'origin_12': 0, 'origin_13': 0, 'origin_14': 0, 'origin_15': 0, 'origin_16': 0, 'origin_17': 0, 'origin_18': 0, 'origin_19': 0, 'origin_20': 0, 'origin_21': 0, 'origin_22': 0, 'origin_23': 0, 'origin_24': 0, 'origin_25': 0, 'origin_26': 0, 'origin_27': 0, 'origin_28': 0, 'origin_29': 0, 'origin_30': 0, 'origin_31': 0, 'origin_32': 0, 'origin_33': 0, 'origin_34': 0, 'origin_35': 0, 'origin_36': 0, 'origin_37': 0, 'origin_38': 0, 'friends_0': 0, 'friends_1': 0, 'friends_2': 0, 'friends_3': 0, 'friends_4': 0, 'friends_5': 0, 'friends_6': 0, 'friends_7': 0, 'friends_8': 0, 'friends_9': 0, 'friends_10': 0, 'friends_11': 0, 'visits_0': 1, 'visits_1': 0, 'visits_2': 0, 'visits_3': 0, 'visits_4': 0, 'visits_5': 0, 'visits_6': 0, 'visits_7': 0, 'visits_8': 0, 'visits_9': 0, 'visits_10': 0, 'visits_11': 0, 'seasonal_0': 1, 'seasonal_1': 0, 'seasonal_2': 0, 'seasonal_3': 0, 'deck_origin': 0, 'event_points': 0, 'quit_after_save': 0, 'deck_follow': 0, 'plan_gold': 0, 'walk_held': 0, 'walk_repeat': 0, 'photo_mode': 0, 'photo_detail': 0, 'catalogue': 0, 'last_id': 5, 'improved': 11, 'active_pan': 1, 'tracking': 0, 'track_slot': 0, 'track_ticks': 0, 'track_steps': 0, 'track_pan': 0, 'last_meta': 2, 'last_points': 21418610, 'last_scene': 14760060, 'first_meta': 14, 'first_points': 16398824, 'first_scene': 50409576, 'pinned_meta': 0, 'pinned_points': 0, 'pinned_scene': 0, 'first_context_0': 0, 'first_context_1': 0, 'first_context_2': 0, 'first_context_3': 14, 'first_context_4': 2, 'first_context_5': 0, 'first_context_6': 0, 'first_context_7': 0, 'first_context_8': 0, 'first_context_9': 0, 'first_context_10': 0, 'first_context_11': 0, 'first_context_12': 0, 'first_context_13': 0, 'first_context_14': 0, 'first_context_15': 0, 'first_context_16': 0, 'first_context_17': 0, 'first_context_18': 0, 'first_context_19': 0, 'first_context_20': 0, 'first_context_21': 0, 'first_context_22': 0, 'first_context_23': 0, 'first_context_24': 0, 'first_context_25': 0, 'first_context_26': 0, 'first_context_27': 0, 'first_context_28': 0, 'first_context_29': 0, 'first_context_30': 0, 'first_context_31': 0, 'first_context_32': 0, 'first_context_33': 0, 'first_context_34': 0, 'first_context_35': 0, 'first_context_36': 0, 'first_context_37': 0, 'first_context_38': 0, 'print_0_0_meta': 0, 'print_0_0_points': 0, 'print_0_0_scene': 0, 'print_0_1_meta': 0, 'print_0_1_points': 0, 'print_0_1_scene': 0, 'print_0_2_meta': 0, 'print_0_2_points': 0, 'print_0_2_scene': 0, 'print_0_3_meta': 0, 'print_0_3_points': 0, 'print_0_3_scene': 0, 'print_1_0_meta': 0, 'print_1_0_points': 0, 'print_1_0_scene': 0, 'print_1_1_meta': 0, 'print_1_1_points': 0, 'print_1_1_scene': 0, 'print_1_2_meta': 0, 'print_1_2_points': 0, 'print_1_2_scene': 0, 'print_1_3_meta': 0, 'print_1_3_points': 0, 'print_1_3_scene': 0, 'print_2_0_meta': 0, 'print_2_0_points': 0, 'print_2_0_scene': 0, 'print_2_1_meta': 0, 'print_2_1_points': 0, 'print_2_1_scene': 0, 'print_2_2_meta': 0, 'print_2_2_points': 0, 'print_2_2_scene': 0, 'print_2_3_meta': 0, 'print_2_3_points': 0, 'print_2_3_scene': 0, 'print_3_0_meta': 0, 'print_3_0_points': 0, 'print_3_0_scene': 0, 'print_3_1_meta': 0, 'print_3_1_points': 0, 'print_3_1_scene': 0, 'print_3_2_meta': 0, 'print_3_2_points': 0, 'print_3_2_scene': 0, 'print_3_3_meta': 14, 'print_3_3_points': 16398824, 'print_3_3_scene': 50409576, 'print_4_0_meta': 2, 'print_4_0_points': 21418610, 'print_4_0_scene': 14760060, 'print_4_1_meta': 0, 'print_4_1_points': 0, 'print_4_1_scene': 0, 'print_4_2_meta': 0, 'print_4_2_points': 0, 'print_4_2_scene': 0, 'print_4_3_meta': 0, 'print_4_3_points': 0, 'print_4_3_scene': 0, 'print_5_0_meta': 0, 'print_5_0_points': 0, 'print_5_0_scene': 0, 'print_5_1_meta': 0, 'print_5_1_points': 0, 'print_5_1_scene': 0, 'print_5_2_meta': 0, 'print_5_2_points': 0, 'print_5_2_scene': 0, 'print_5_3_meta': 0, 'print_5_3_points': 0, 'print_5_3_scene': 0, 'print_6_0_meta': 0, 'print_6_0_points': 0, 'print_6_0_scene': 0, 'print_6_1_meta': 0, 'print_6_1_points': 0, 'print_6_1_scene': 0, 'print_6_2_meta': 0, 'print_6_2_points': 0, 'print_6_2_scene': 0, 'print_6_3_meta': 0, 'print_6_3_points': 0, 'print_6_3_scene': 0, 'print_7_0_meta': 0, 'print_7_0_points': 0, 'print_7_0_scene': 0, 'print_7_1_meta': 0, 'print_7_1_points': 0, 'print_7_1_scene': 0, 'print_7_2_meta': 0, 'print_7_2_points': 0, 'print_7_2_scene': 0, 'print_7_3_meta': 0, 'print_7_3_points': 0, 'print_7_3_scene': 0, 'print_8_0_meta': 0, 'print_8_0_points': 0, 'print_8_0_scene': 0, 'print_8_1_meta': 0, 'print_8_1_points': 0, 'print_8_1_scene': 0, 'print_8_2_meta': 0, 'print_8_2_points': 0, 'print_8_2_scene': 0, 'print_8_3_meta': 0, 'print_8_3_points': 0, 'print_8_3_scene': 0, 'print_9_0_meta': 0, 'print_9_0_points': 0, 'print_9_0_scene': 0, 'print_9_1_meta': 0, 'print_9_1_points': 0, 'print_9_1_scene': 0, 'print_9_2_meta': 0, 'print_9_2_points': 0, 'print_9_2_scene': 0, 'print_9_3_meta': 0, 'print_9_3_points': 0, 'print_9_3_scene': 0, 'print_10_0_meta': 0, 'print_10_0_points': 0, 'print_10_0_scene': 0, 'print_10_1_meta': 0, 'print_10_1_points': 0, 'print_10_1_scene': 0, 'print_10_2_meta': 0, 'print_10_2_points': 0, 'print_10_2_scene': 0, 'print_10_3_meta': 0, 'print_10_3_points': 0, 'print_10_3_scene': 0, 'print_11_0_meta': 0, 'print_11_0_points': 0, 'print_11_0_scene': 0, 'print_11_1_meta': 0, 'print_11_1_points': 0, 'print_11_1_scene': 0, 'print_11_2_meta': 0, 'print_11_2_points': 0, 'print_11_2_scene': 0, 'print_11_3_meta': 0, 'print_11_3_points': 0, 'print_11_3_scene': 0, 'print_12_0_meta': 0, 'print_12_0_points': 0, 'print_12_0_scene': 0, 'print_12_1_meta': 0, 'print_12_1_points': 0, 'print_12_1_scene': 0, 'print_12_2_meta': 0, 'print_12_2_points': 0, 'print_12_2_scene': 0, 'print_12_3_meta': 0, 'print_12_3_points': 0, 'print_12_3_scene': 0, 'print_13_0_meta': 0, 'print_13_0_points': 0, 'print_13_0_scene': 0, 'print_13_1_meta': 0, 'print_13_1_points': 0, 'print_13_1_scene': 0, 'print_13_2_meta': 0, 'print_13_2_points': 0, 'print_13_2_scene': 0, 'print_13_3_meta': 0, 'print_13_3_points': 0, 'print_13_3_scene': 0, 'print_14_0_meta': 0, 'print_14_0_points': 0, 'print_14_0_scene': 0, 'print_14_1_meta': 0, 'print_14_1_points': 0, 'print_14_1_scene': 0, 'print_14_2_meta': 0, 'print_14_2_points': 0, 'print_14_2_scene': 0, 'print_14_3_meta': 0, 'print_14_3_points': 0, 'print_14_3_scene': 0, 'print_15_0_meta': 0, 'print_15_0_points': 0, 'print_15_0_scene': 0, 'print_15_1_meta': 0, 'print_15_1_points': 0, 'print_15_1_scene': 0, 'print_15_2_meta': 0, 'print_15_2_points': 0, 'print_15_2_scene': 0, 'print_15_3_meta': 0, 'print_15_3_points': 0, 'print_15_3_scene': 0, 'print_16_0_meta': 0, 'print_16_0_points': 0, 'print_16_0_scene': 0, 'print_16_1_meta': 0, 'print_16_1_points': 0, 'print_16_1_scene': 0, 'print_16_2_meta': 0, 'print_16_2_points': 0, 'print_16_2_scene': 0, 'print_16_3_meta': 0, 'print_16_3_points': 0, 'print_16_3_scene': 0, 'print_17_0_meta': 0, 'print_17_0_points': 0, 'print_17_0_scene': 0, 'print_17_1_meta': 0, 'print_17_1_points': 0, 'print_17_1_scene': 0, 'print_17_2_meta': 0, 'print_17_2_points': 0, 'print_17_2_scene': 0, 'print_17_3_meta': 0, 'print_17_3_points': 0, 'print_17_3_scene': 0, 'print_18_0_meta': 0, 'print_18_0_points': 0, 'print_18_0_scene': 0, 'print_18_1_meta': 0, 'print_18_1_points': 0, 'print_18_1_scene': 0, 'print_18_2_meta': 0, 'print_18_2_points': 0, 'print_18_2_scene': 0, 'print_18_3_meta': 0, 'print_18_3_points': 0, 'print_18_3_scene': 0, 'print_19_0_meta': 0, 'print_19_0_points': 0, 'print_19_0_scene': 0, 'print_19_1_meta': 0, 'print_19_1_points': 0, 'print_19_1_scene': 0, 'print_19_2_meta': 0, 'print_19_2_points': 0, 'print_19_2_scene': 0, 'print_19_3_meta': 0, 'print_19_3_points': 0, 'print_19_3_scene': 0, 'print_20_0_meta': 0, 'print_20_0_points': 0, 'print_20_0_scene': 0, 'print_20_1_meta': 0, 'print_20_1_points': 0, 'print_20_1_scene': 0, 'print_20_2_meta': 0, 'print_20_2_points': 0, 'print_20_2_scene': 0, 'print_20_3_meta': 0, 'print_20_3_points': 0, 'print_20_3_scene': 0, 'print_21_0_meta': 0, 'print_21_0_points': 0, 'print_21_0_scene': 0, 'print_21_1_meta': 0, 'print_21_1_points': 0, 'print_21_1_scene': 0, 'print_21_2_meta': 0, 'print_21_2_points': 0, 'print_21_2_scene': 0, 'print_21_3_meta': 0, 'print_21_3_points': 0, 'print_21_3_scene': 0, 'print_22_0_meta': 0, 'print_22_0_points': 0, 'print_22_0_scene': 0, 'print_22_1_meta': 0, 'print_22_1_points': 0, 'print_22_1_scene': 0, 'print_22_2_meta': 0, 'print_22_2_points': 0, 'print_22_2_scene': 0, 'print_22_3_meta': 0, 'print_22_3_points': 0, 'print_22_3_scene': 0, 'print_23_0_meta': 0, 'print_23_0_points': 0, 'print_23_0_scene': 0, 'print_23_1_meta': 0, 'print_23_1_points': 0, 'print_23_1_scene': 0, 'print_23_2_meta': 0, 'print_23_2_points': 0, 'print_23_2_scene': 0, 'print_23_3_meta': 0, 'print_23_3_points': 0, 'print_23_3_scene': 0, 'print_24_0_meta': 0, 'print_24_0_points': 0, 'print_24_0_scene': 0, 'print_24_1_meta': 0, 'print_24_1_points': 0, 'print_24_1_scene': 0, 'print_24_2_meta': 0, 'print_24_2_points': 0, 'print_24_2_scene': 0, 'print_24_3_meta': 0, 'print_24_3_points': 0, 'print_24_3_scene': 0, 'print_25_0_meta': 0, 'print_25_0_points': 0, 'print_25_0_scene': 0, 'print_25_1_meta': 0, 'print_25_1_points': 0, 'print_25_1_scene': 0, 'print_25_2_meta': 0, 'print_25_2_points': 0, 'print_25_2_scene': 0, 'print_25_3_meta': 0, 'print_25_3_points': 0, 'print_25_3_scene': 0, 'print_26_0_meta': 0, 'print_26_0_points': 0, 'print_26_0_scene': 0, 'print_26_1_meta': 0, 'print_26_1_points': 0, 'print_26_1_scene': 0, 'print_26_2_meta': 0, 'print_26_2_points': 0, 'print_26_2_scene': 0, 'print_26_3_meta': 0, 'print_26_3_points': 0, 'print_26_3_scene': 0, 'print_27_0_meta': 0, 'print_27_0_points': 0, 'print_27_0_scene': 0, 'print_27_1_meta': 0, 'print_27_1_points': 0, 'print_27_1_scene': 0, 'print_27_2_meta': 0, 'print_27_2_points': 0, 'print_27_2_scene': 0, 'print_27_3_meta': 0, 'print_27_3_points': 0, 'print_27_3_scene': 0, 'print_28_0_meta': 0, 'print_28_0_points': 0, 'print_28_0_scene': 0, 'print_28_1_meta': 0, 'print_28_1_points': 0, 'print_28_1_scene': 0, 'print_28_2_meta': 0, 'print_28_2_points': 0, 'print_28_2_scene': 0, 'print_28_3_meta': 0, 'print_28_3_points': 0, 'print_28_3_scene': 0, 'print_29_0_meta': 0, 'print_29_0_points': 0, 'print_29_0_scene': 0, 'print_29_1_meta': 0, 'print_29_1_points': 0, 'print_29_1_scene': 0, 'print_29_2_meta': 0, 'print_29_2_points': 0, 'print_29_2_scene': 0, 'print_29_3_meta': 0, 'print_29_3_points': 0, 'print_29_3_scene': 0, 'print_30_0_meta': 0, 'print_30_0_points': 0, 'print_30_0_scene': 0, 'print_30_1_meta': 0, 'print_30_1_points': 0, 'print_30_1_scene': 0, 'print_30_2_meta': 0, 'print_30_2_points': 0, 'print_30_2_scene': 0, 'print_30_3_meta': 0, 'print_30_3_points': 0, 'print_30_3_scene': 0, 'print_31_0_meta': 0, 'print_31_0_points': 0, 'print_31_0_scene': 0, 'print_31_1_meta': 0, 'print_31_1_points': 0, 'print_31_1_scene': 0, 'print_31_2_meta': 0, 'print_31_2_points': 0, 'print_31_2_scene': 0, 'print_31_3_meta': 0, 'print_31_3_points': 0, 'print_31_3_scene': 0, 'print_32_0_meta': 0, 'print_32_0_points': 0, 'print_32_0_scene': 0, 'print_32_1_meta': 0, 'print_32_1_points': 0, 'print_32_1_scene': 0, 'print_32_2_meta': 0, 'print_32_2_points': 0, 'print_32_2_scene': 0, 'print_32_3_meta': 0, 'print_32_3_points': 0, 'print_32_3_scene': 0, 'print_33_0_meta': 0, 'print_33_0_points': 0, 'print_33_0_scene': 0, 'print_33_1_meta': 0, 'print_33_1_points': 0, 'print_33_1_scene': 0, 'print_33_2_meta': 0, 'print_33_2_points': 0, 'print_33_2_scene': 0, 'print_33_3_meta': 0, 'print_33_3_points': 0, 'print_33_3_scene': 0, 'print_34_0_meta': 0, 'print_34_0_points': 0, 'print_34_0_scene': 0, 'print_34_1_meta': 0, 'print_34_1_points': 0, 'print_34_1_scene': 0, 'print_34_2_meta': 0, 'print_34_2_points': 0, 'print_34_2_scene': 0, 'print_34_3_meta': 0, 'print_34_3_points': 0, 'print_34_3_scene': 0, 'print_35_0_meta': 0, 'print_35_0_points': 0, 'print_35_0_scene': 0, 'print_35_1_meta': 0, 'print_35_1_points': 0, 'print_35_1_scene': 0, 'print_35_2_meta': 0, 'print_35_2_points': 0, 'print_35_2_scene': 0, 'print_35_3_meta': 0, 'print_35_3_points': 0, 'print_35_3_scene': 0, 'print_36_0_meta': 0, 'print_36_0_points': 0, 'print_36_0_scene': 0, 'print_36_1_meta': 0, 'print_36_1_points': 0, 'print_36_1_scene': 0, 'print_36_2_meta': 0, 'print_36_2_points': 0, 'print_36_2_scene': 0, 'print_36_3_meta': 0, 'print_36_3_points': 0, 'print_36_3_scene': 0, 'print_37_0_meta': 0, 'print_37_0_points': 0, 'print_37_0_scene': 0, 'print_37_1_meta': 0, 'print_37_1_points': 0, 'print_37_1_scene': 0, 'print_37_2_meta': 0, 'print_37_2_points': 0, 'print_37_2_scene': 0, 'print_37_3_meta': 0, 'print_37_3_points': 0, 'print_37_3_scene': 0, 'print_38_0_meta': 0, 'print_38_0_points': 0, 'print_38_0_scene': 0, 'print_38_1_meta': 0, 'print_38_1_points': 0, 'print_38_1_scene': 0, 'print_38_2_meta': 0, 'print_38_2_points': 0, 'print_38_2_scene': 0, 'print_38_3_meta': 0, 'print_38_3_points': 0, 'print_38_3_scene': 0}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/strategy/"
+  },
+  {
+    "id": "FOCUS-01",
+    "purpose": "按住 Z 进入对焦，等待动画并采样四帧",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-01",
+    "expected": "光标持续移动，对焦条保持可见；不自动记录或产生失误，体力仍为 9",
+    "actual": "{'magic': 1178943828, 'phase': 4, 'habitat': 0, 'selection': 0, 'energy': 9, 'day': 1, 'time': 0, 'score': 0, 'seen': 0, 'observations': 0, 'message': 7, 'redraws': 8, 'input_count': 12, 'location': 0, 'alert': 0, 'focus_ticks': 30, 'focus_pos': 20, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 689662240, 'airborne': 0, 'flight_ticks': 0, 'bird_x': 4294967224, 'bird_y': 4, 'camera_x': 4294967236, 'camera_y': 0, 'flight_dx': 0, 'flight_dy': 0, 'region': 0, 'unlocked': 0, 'map_x': 2, 'map_y': 4, 'facing': 2, 'atlas_seen': 0, 'atlas_page': 0, 'region_seen_0': 0, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'region_seen_12': 0, 'cleared_mask': 0, 'journal_return': 7, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 0, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 0, 'flight_count': 0, 'earned_badges': 0, 'badge_banner_ticks': 0, 'badge_banner_id': 0, 'sad_ticks': 0, 'flock_ticks': 0, 'world_ticks': 14, 'flush_ticks': 0, 'wild_slot': 0, 'encounter': 0, 'notice': 0, 'start_habitat': 0, 'wardrobe_row': 0, 'gender': 0, 'hair': 0, 'hat': 0, 'shirt': 0, 'pants': 0, 'guide_step': 0, 'reply': 0, 'branch': 0, 'tutorial_page': 0, 'guide_seen': 0, 'tutorial_seen': 1, 'idle_ticks': 140, 'sound_event': 3336, 'audio_off': 0, 'reward_flags': 0, 'filter': 0, 'pin': 0, 'bonus_track': 0, 'pause_return': 0, 'menu_row': 0, 'menu_screen': 0, 'save_request': 0, 'save_result': 0, 'save_slots_0': 0, 'save_slots_1': 0, 'save_slots_2': 0, 'save_slots_3': 0, 'crew': 0, 'game_ticks': 366, 'cheat_ticks': 0, 'scope': 0, 'sea_day': 0, 'sea_clock': 0, 'sea_count': 0, 'sea_best': 0, 'sea_spawn': 0, 'sea_mark_ticks': 0, 'sea_mark_id': 0, 'sea_gift': 0, 'sea_route': 0, 'sea_event': 0, 'sea_event_clock': 0, 'flock_0_x': 0, 'flock_0_y': 0, 'flock_0_size': 0, 'flock_0_speed': 0, 'flock_0_species': 0, 'flock_0_state': 0, 'flock_1_x': 0, 'flock_1_y': 0, 'flock_1_size': 0, 'flock_1_speed': 0, 'flock_1_species': 0, 'flock_1_state': 0, 'flock_2_x': 0, 'flock_2_y': 0, 'flock_2_size': 0, 'flock_2_speed': 0, 'flock_2_species': 0, 'flock_2_state': 0, 'flock_3_x': 0, 'flock_3_y': 0, 'flock_3_size': 0, 'flock_3_speed': 0, 'flock_3_species': 0, 'flock_3_state': 0, 'flock_4_x': 0, 'flock_4_y': 0, 'flock_4_size': 0, 'flock_4_speed': 0, 'flock_4_species': 0, 'flock_4_state': 0, 'flock_5_x': 0, 'flock_5_y': 0, 'flock_5_size': 0, 'flock_5_speed': 0, 'flock_5_species': 0, 'flock_5_state': 0, 'sea_pan': 0, 'about_gift': 0, 'badge_ping': 0, 'gift_ping': 0, 'finale_ticks': 0, 'reward_return': 0, 'finale_played': 0, 'render_busy': 0, 'render_seq': 84, 'host_clock': 484, 'sound_queue_0': 0, 'sound_queue_1': 0, 'sound_queue_2': 0, 'sound_queue_3': 0, 'atlas_high': 0, 'restart_return': 0, 'productive_legs': 0, 'energy_earned': 0, 'squad': 0, 'deck_target': 0, 'deck_hold': 0, 'deck_stamps': 0, 'deck_last': 0, 'deck_hint': 0, 'deck_bonus': 0, 'crew_cursor': 0, 'squad_draft': 0, 'album_cursor': 0, 'book_page': 0, 'favorite': 0, 'first_photo': 0, 'best_photo': 0, 'outer_runs': 0, 'season': 0, 'weather': 0, 'trail_mode': 0, 'trail_solved': 0, 'trail_marks': 0, 'trip_marks': 0, 'reminder': 0, 'reminder_map': 0, 'seabird_goal': 0, 'goal_passed': 0, 'photo_flags': 0, 'best_rating': 0, 'wish': 0, 'book_region': 0, 'challenge_slot': 0, 'challenge_done': 0, 'encounter_ticks': 140, 'trip_hits': 0, 'record_count': 0, 'behavior_0': 0, 'behavior_1': 0, 'behavior_2': 0, 'behavior_3': 0, 'behavior_4': 0, 'behavior_5': 0, 'behavior_6': 0, 'behavior_7': 0, 'behavior_8': 0, 'behavior_9': 0, 'behavior_10': 0, 'behavior_11': 0, 'behavior_12': 0, 'behavior_13': 0, 'behavior_14': 0, 'behavior_15': 0, 'behavior_16': 0, 'behavior_17': 0, 'behavior_18': 0, 'behavior_19': 0, 'behavior_20': 0, 'behavior_21': 0, 'behavior_22': 0, 'behavior_23': 0, 'behavior_24': 0, 'behavior_25': 0, 'behavior_26': 0, 'behavior_27': 0, 'behavior_28': 0, 'behavior_29': 0, 'behavior_30': 0, 'behavior_31': 0, 'behavior_32': 0, 'behavior_33': 0, 'behavior_34': 0, 'behavior_35': 0, 'behavior_36': 0, 'behavior_37': 0, 'behavior_38': 0, 'photo_0': 0, 'photo_1': 0, 'photo_2': 0, 'photo_3': 0, 'photo_4': 0, 'photo_5': 0, 'photo_6': 0, 'photo_7': 0, 'photo_8': 0, 'photo_9': 0, 'photo_10': 0, 'photo_11': 0, 'photo_12': 0, 'photo_13': 0, 'photo_14': 0, 'photo_15': 0, 'photo_16': 0, 'photo_17': 0, 'photo_18': 0, 'photo_19': 0, 'photo_20': 0, 'photo_21': 0, 'photo_22': 0, 'photo_23': 0, 'photo_24': 0, 'photo_25': 0, 'photo_26': 0, 'photo_27': 0, 'photo_28': 0, 'photo_29': 0, 'photo_30': 0, 'photo_31': 0, 'photo_32': 0, 'photo_33': 0, 'photo_34': 0, 'photo_35': 0, 'photo_36': 0, 'photo_37': 0, 'photo_38': 0, 'origin_0': 0, 'origin_1': 0, 'origin_2': 0, 'origin_3': 0, 'origin_4': 0, 'origin_5': 0, 'origin_6': 0, 'origin_7': 0, 'origin_8': 0, 'origin_9': 0, 'origin_10': 0, 'origin_11': 0, 'origin_12': 0, 'origin_13': 0, 'origin_14': 0, 'origin_15': 0, 'origin_16': 0, 'origin_17': 0, 'origin_18': 0, 'origin_19': 0, 'origin_20': 0, 'origin_21': 0, 'origin_22': 0, 'origin_23': 0, 'origin_24': 0, 'origin_25': 0, 'origin_26': 0, 'origin_27': 0, 'origin_28': 0, 'origin_29': 0, 'origin_30': 0, 'origin_31': 0, 'origin_32': 0, 'origin_33': 0, 'origin_34': 0, 'origin_35': 0, 'origin_36': 0, 'origin_37': 0, 'origin_38': 0, 'friends_0': 0, 'friends_1': 0, 'friends_2': 0, 'friends_3': 0, 'friends_4': 0, 'friends_5': 0, 'friends_6': 0, 'friends_7': 0, 'friends_8': 0, 'friends_9': 0, 'friends_10': 0, 'friends_11': 0, 'visits_0': 1, 'visits_1': 0, 'visits_2': 0, 'visits_3': 0, 'visits_4': 0, 'visits_5': 0, 'visits_6': 0, 'visits_7': 0, 'visits_8': 0, 'visits_9': 0, 'visits_10': 0, 'visits_11': 0, 'seasonal_0': 0, 'seasonal_1': 0, 'seasonal_2': 0, 'seasonal_3': 0, 'deck_origin': 0, 'event_points': 0, 'quit_after_save': 0, 'deck_follow': 0, 'plan_gold': 0, 'walk_held': 0, 'walk_repeat': 0, 'photo_mode': 0, 'photo_detail': 0, 'catalogue': 0, 'last_id': 0, 'improved': 0, 'active_pan': 1, 'tracking': 0, 'track_slot': 0, 'track_ticks': 0, 'track_steps': 0, 'track_pan': 0, 'last_meta': 0, 'last_points': 0, 'last_scene': 0, 'first_meta': 0, 'first_points': 0, 'first_scene': 0, 'pinned_meta': 0, 'pinned_points': 0, 'pinned_scene': 0, 'first_context_0': 0, 'first_context_1': 0, 'first_context_2': 0, 'first_context_3': 0, 'first_context_4': 0, 'first_context_5': 0, 'first_context_6': 0, 'first_context_7': 0, 'first_context_8': 0, 'first_context_9': 0, 'first_context_10': 0, 'first_context_11': 0, 'first_context_12': 0, 'first_context_13': 0, 'first_context_14': 0, 'first_context_15': 0, 'first_context_16': 0, 'first_context_17': 0, 'first_context_18': 0, 'first_context_19': 0, 'first_context_20': 0, 'first_context_21': 0, 'first_context_22': 0, 'first_context_23': 0, 'first_context_24': 0, 'first_context_25': 0, 'first_context_26': 0, 'first_context_27': 0, 'first_context_28': 0, 'first_context_29': 0, 'first_context_30': 0, 'first_context_31': 0, 'first_context_32': 0, 'first_context_33': 0, 'first_context_34': 0, 'first_context_35': 0, 'first_context_36': 0, 'first_context_37': 0, 'first_context_38': 0, 'print_0_0_meta': 0, 'print_0_0_points': 0, 'print_0_0_scene': 0, 'print_0_1_meta': 0, 'print_0_1_points': 0, 'print_0_1_scene': 0, 'print_0_2_meta': 0, 'print_0_2_points': 0, 'print_0_2_scene': 0, 'print_0_3_meta': 0, 'print_0_3_points': 0, 'print_0_3_scene': 0, 'print_1_0_meta': 0, 'print_1_0_points': 0, 'print_1_0_scene': 0, 'print_1_1_meta': 0, 'print_1_1_points': 0, 'print_1_1_scene': 0, 'print_1_2_meta': 0, 'print_1_2_points': 0, 'print_1_2_scene': 0, 'print_1_3_meta': 0, 'print_1_3_points': 0, 'print_1_3_scene': 0, 'print_2_0_meta': 0, 'print_2_0_points': 0, 'print_2_0_scene': 0, 'print_2_1_meta': 0, 'print_2_1_points': 0, 'print_2_1_scene': 0, 'print_2_2_meta': 0, 'print_2_2_points': 0, 'print_2_2_scene': 0, 'print_2_3_meta': 0, 'print_2_3_points': 0, 'print_2_3_scene': 0, 'print_3_0_meta': 0, 'print_3_0_points': 0, 'print_3_0_scene': 0, 'print_3_1_meta': 0, 'print_3_1_points': 0, 'print_3_1_scene': 0, 'print_3_2_meta': 0, 'print_3_2_points': 0, 'print_3_2_scene': 0, 'print_3_3_meta': 0, 'print_3_3_points': 0, 'print_3_3_scene': 0, 'print_4_0_meta': 0, 'print_4_0_points': 0, 'print_4_0_scene': 0, 'print_4_1_meta': 0, 'print_4_1_points': 0, 'print_4_1_scene': 0, 'print_4_2_meta': 0, 'print_4_2_points': 0, 'print_4_2_scene': 0, 'print_4_3_meta': 0, 'print_4_3_points': 0, 'print_4_3_scene': 0, 'print_5_0_meta': 0, 'print_5_0_points': 0, 'print_5_0_scene': 0, 'print_5_1_meta': 0, 'print_5_1_points': 0, 'print_5_1_scene': 0, 'print_5_2_meta': 0, 'print_5_2_points': 0, 'print_5_2_scene': 0, 'print_5_3_meta': 0, 'print_5_3_points': 0, 'print_5_3_scene': 0, 'print_6_0_meta': 0, 'print_6_0_points': 0, 'print_6_0_scene': 0, 'print_6_1_meta': 0, 'print_6_1_points': 0, 'print_6_1_scene': 0, 'print_6_2_meta': 0, 'print_6_2_points': 0, 'print_6_2_scene': 0, 'print_6_3_meta': 0, 'print_6_3_points': 0, 'print_6_3_scene': 0, 'print_7_0_meta': 0, 'print_7_0_points': 0, 'print_7_0_scene': 0, 'print_7_1_meta': 0, 'print_7_1_points': 0, 'print_7_1_scene': 0, 'print_7_2_meta': 0, 'print_7_2_points': 0, 'print_7_2_scene': 0, 'print_7_3_meta': 0, 'print_7_3_points': 0, 'print_7_3_scene': 0, 'print_8_0_meta': 0, 'print_8_0_points': 0, 'print_8_0_scene': 0, 'print_8_1_meta': 0, 'print_8_1_points': 0, 'print_8_1_scene': 0, 'print_8_2_meta': 0, 'print_8_2_points': 0, 'print_8_2_scene': 0, 'print_8_3_meta': 0, 'print_8_3_points': 0, 'print_8_3_scene': 0, 'print_9_0_meta': 0, 'print_9_0_points': 0, 'print_9_0_scene': 0, 'print_9_1_meta': 0, 'print_9_1_points': 0, 'print_9_1_scene': 0, 'print_9_2_meta': 0, 'print_9_2_points': 0, 'print_9_2_scene': 0, 'print_9_3_meta': 0, 'print_9_3_points': 0, 'print_9_3_scene': 0, 'print_10_0_meta': 0, 'print_10_0_points': 0, 'print_10_0_scene': 0, 'print_10_1_meta': 0, 'print_10_1_points': 0, 'print_10_1_scene': 0, 'print_10_2_meta': 0, 'print_10_2_points': 0, 'print_10_2_scene': 0, 'print_10_3_meta': 0, 'print_10_3_points': 0, 'print_10_3_scene': 0, 'print_11_0_meta': 0, 'print_11_0_points': 0, 'print_11_0_scene': 0, 'print_11_1_meta': 0, 'print_11_1_points': 0, 'print_11_1_scene': 0, 'print_11_2_meta': 0, 'print_11_2_points': 0, 'print_11_2_scene': 0, 'print_11_3_meta': 0, 'print_11_3_points': 0, 'print_11_3_scene': 0, 'print_12_0_meta': 0, 'print_12_0_points': 0, 'print_12_0_scene': 0, 'print_12_1_meta': 0, 'print_12_1_points': 0, 'print_12_1_scene': 0, 'print_12_2_meta': 0, 'print_12_2_points': 0, 'print_12_2_scene': 0, 'print_12_3_meta': 0, 'print_12_3_points': 0, 'print_12_3_scene': 0, 'print_13_0_meta': 0, 'print_13_0_points': 0, 'print_13_0_scene': 0, 'print_13_1_meta': 0, 'print_13_1_points': 0, 'print_13_1_scene': 0, 'print_13_2_meta': 0, 'print_13_2_points': 0, 'print_13_2_scene': 0, 'print_13_3_meta': 0, 'print_13_3_points': 0, 'print_13_3_scene': 0, 'print_14_0_meta': 0, 'print_14_0_points': 0, 'print_14_0_scene': 0, 'print_14_1_meta': 0, 'print_14_1_points': 0, 'print_14_1_scene': 0, 'print_14_2_meta': 0, 'print_14_2_points': 0, 'print_14_2_scene': 0, 'print_14_3_meta': 0, 'print_14_3_points': 0, 'print_14_3_scene': 0, 'print_15_0_meta': 0, 'print_15_0_points': 0, 'print_15_0_scene': 0, 'print_15_1_meta': 0, 'print_15_1_points': 0, 'print_15_1_scene': 0, 'print_15_2_meta': 0, 'print_15_2_points': 0, 'print_15_2_scene': 0, 'print_15_3_meta': 0, 'print_15_3_points': 0, 'print_15_3_scene': 0, 'print_16_0_meta': 0, 'print_16_0_points': 0, 'print_16_0_scene': 0, 'print_16_1_meta': 0, 'print_16_1_points': 0, 'print_16_1_scene': 0, 'print_16_2_meta': 0, 'print_16_2_points': 0, 'print_16_2_scene': 0, 'print_16_3_meta': 0, 'print_16_3_points': 0, 'print_16_3_scene': 0, 'print_17_0_meta': 0, 'print_17_0_points': 0, 'print_17_0_scene': 0, 'print_17_1_meta': 0, 'print_17_1_points': 0, 'print_17_1_scene': 0, 'print_17_2_meta': 0, 'print_17_2_points': 0, 'print_17_2_scene': 0, 'print_17_3_meta': 0, 'print_17_3_points': 0, 'print_17_3_scene': 0, 'print_18_0_meta': 0, 'print_18_0_points': 0, 'print_18_0_scene': 0, 'print_18_1_meta': 0, 'print_18_1_points': 0, 'print_18_1_scene': 0, 'print_18_2_meta': 0, 'print_18_2_points': 0, 'print_18_2_scene': 0, 'print_18_3_meta': 0, 'print_18_3_points': 0, 'print_18_3_scene': 0, 'print_19_0_meta': 0, 'print_19_0_points': 0, 'print_19_0_scene': 0, 'print_19_1_meta': 0, 'print_19_1_points': 0, 'print_19_1_scene': 0, 'print_19_2_meta': 0, 'print_19_2_points': 0, 'print_19_2_scene': 0, 'print_19_3_meta': 0, 'print_19_3_points': 0, 'print_19_3_scene': 0, 'print_20_0_meta': 0, 'print_20_0_points': 0, 'print_20_0_scene': 0, 'print_20_1_meta': 0, 'print_20_1_points': 0, 'print_20_1_scene': 0, 'print_20_2_meta': 0, 'print_20_2_points': 0, 'print_20_2_scene': 0, 'print_20_3_meta': 0, 'print_20_3_points': 0, 'print_20_3_scene': 0, 'print_21_0_meta': 0, 'print_21_0_points': 0, 'print_21_0_scene': 0, 'print_21_1_meta': 0, 'print_21_1_points': 0, 'print_21_1_scene': 0, 'print_21_2_meta': 0, 'print_21_2_points': 0, 'print_21_2_scene': 0, 'print_21_3_meta': 0, 'print_21_3_points': 0, 'print_21_3_scene': 0, 'print_22_0_meta': 0, 'print_22_0_points': 0, 'print_22_0_scene': 0, 'print_22_1_meta': 0, 'print_22_1_points': 0, 'print_22_1_scene': 0, 'print_22_2_meta': 0, 'print_22_2_points': 0, 'print_22_2_scene': 0, 'print_22_3_meta': 0, 'print_22_3_points': 0, 'print_22_3_scene': 0, 'print_23_0_meta': 0, 'print_23_0_points': 0, 'print_23_0_scene': 0, 'print_23_1_meta': 0, 'print_23_1_points': 0, 'print_23_1_scene': 0, 'print_23_2_meta': 0, 'print_23_2_points': 0, 'print_23_2_scene': 0, 'print_23_3_meta': 0, 'print_23_3_points': 0, 'print_23_3_scene': 0, 'print_24_0_meta': 0, 'print_24_0_points': 0, 'print_24_0_scene': 0, 'print_24_1_meta': 0, 'print_24_1_points': 0, 'print_24_1_scene': 0, 'print_24_2_meta': 0, 'print_24_2_points': 0, 'print_24_2_scene': 0, 'print_24_3_meta': 0, 'print_24_3_points': 0, 'print_24_3_scene': 0, 'print_25_0_meta': 0, 'print_25_0_points': 0, 'print_25_0_scene': 0, 'print_25_1_meta': 0, 'print_25_1_points': 0, 'print_25_1_scene': 0, 'print_25_2_meta': 0, 'print_25_2_points': 0, 'print_25_2_scene': 0, 'print_25_3_meta': 0, 'print_25_3_points': 0, 'print_25_3_scene': 0, 'print_26_0_meta': 0, 'print_26_0_points': 0, 'print_26_0_scene': 0, 'print_26_1_meta': 0, 'print_26_1_points': 0, 'print_26_1_scene': 0, 'print_26_2_meta': 0, 'print_26_2_points': 0, 'print_26_2_scene': 0, 'print_26_3_meta': 0, 'print_26_3_points': 0, 'print_26_3_scene': 0, 'print_27_0_meta': 0, 'print_27_0_points': 0, 'print_27_0_scene': 0, 'print_27_1_meta': 0, 'print_27_1_points': 0, 'print_27_1_scene': 0, 'print_27_2_meta': 0, 'print_27_2_points': 0, 'print_27_2_scene': 0, 'print_27_3_meta': 0, 'print_27_3_points': 0, 'print_27_3_scene': 0, 'print_28_0_meta': 0, 'print_28_0_points': 0, 'print_28_0_scene': 0, 'print_28_1_meta': 0, 'print_28_1_points': 0, 'print_28_1_scene': 0, 'print_28_2_meta': 0, 'print_28_2_points': 0, 'print_28_2_scene': 0, 'print_28_3_meta': 0, 'print_28_3_points': 0, 'print_28_3_scene': 0, 'print_29_0_meta': 0, 'print_29_0_points': 0, 'print_29_0_scene': 0, 'print_29_1_meta': 0, 'print_29_1_points': 0, 'print_29_1_scene': 0, 'print_29_2_meta': 0, 'print_29_2_points': 0, 'print_29_2_scene': 0, 'print_29_3_meta': 0, 'print_29_3_points': 0, 'print_29_3_scene': 0, 'print_30_0_meta': 0, 'print_30_0_points': 0, 'print_30_0_scene': 0, 'print_30_1_meta': 0, 'print_30_1_points': 0, 'print_30_1_scene': 0, 'print_30_2_meta': 0, 'print_30_2_points': 0, 'print_30_2_scene': 0, 'print_30_3_meta': 0, 'print_30_3_points': 0, 'print_30_3_scene': 0, 'print_31_0_meta': 0, 'print_31_0_points': 0, 'print_31_0_scene': 0, 'print_31_1_meta': 0, 'print_31_1_points': 0, 'print_31_1_scene': 0, 'print_31_2_meta': 0, 'print_31_2_points': 0, 'print_31_2_scene': 0, 'print_31_3_meta': 0, 'print_31_3_points': 0, 'print_31_3_scene': 0, 'print_32_0_meta': 0, 'print_32_0_points': 0, 'print_32_0_scene': 0, 'print_32_1_meta': 0, 'print_32_1_points': 0, 'print_32_1_scene': 0, 'print_32_2_meta': 0, 'print_32_2_points': 0, 'print_32_2_scene': 0, 'print_32_3_meta': 0, 'print_32_3_points': 0, 'print_32_3_scene': 0, 'print_33_0_meta': 0, 'print_33_0_points': 0, 'print_33_0_scene': 0, 'print_33_1_meta': 0, 'print_33_1_points': 0, 'print_33_1_scene': 0, 'print_33_2_meta': 0, 'print_33_2_points': 0, 'print_33_2_scene': 0, 'print_33_3_meta': 0, 'print_33_3_points': 0, 'print_33_3_scene': 0, 'print_34_0_meta': 0, 'print_34_0_points': 0, 'print_34_0_scene': 0, 'print_34_1_meta': 0, 'print_34_1_points': 0, 'print_34_1_scene': 0, 'print_34_2_meta': 0, 'print_34_2_points': 0, 'print_34_2_scene': 0, 'print_34_3_meta': 0, 'print_34_3_points': 0, 'print_34_3_scene': 0, 'print_35_0_meta': 0, 'print_35_0_points': 0, 'print_35_0_scene': 0, 'print_35_1_meta': 0, 'print_35_1_points': 0, 'print_35_1_scene': 0, 'print_35_2_meta': 0, 'print_35_2_points': 0, 'print_35_2_scene': 0, 'print_35_3_meta': 0, 'print_35_3_points': 0, 'print_35_3_scene': 0, 'print_36_0_meta': 0, 'print_36_0_points': 0, 'print_36_0_scene': 0, 'print_36_1_meta': 0, 'print_36_1_points': 0, 'print_36_1_scene': 0, 'print_36_2_meta': 0, 'print_36_2_points': 0, 'print_36_2_scene': 0, 'print_36_3_meta': 0, 'print_36_3_points': 0, 'print_36_3_scene': 0, 'print_37_0_meta': 0, 'print_37_0_points': 0, 'print_37_0_scene': 0, 'print_37_1_meta': 0, 'print_37_1_points': 0, 'print_37_1_scene': 0, 'print_37_2_meta': 0, 'print_37_2_points': 0, 'print_37_2_scene': 0, 'print_37_3_meta': 0, 'print_37_3_points': 0, 'print_37_3_scene': 0, 'print_38_0_meta': 0, 'print_38_0_points': 0, 'print_38_0_scene': 0, 'print_38_1_meta': 0, 'print_38_1_points': 0, 'print_38_1_scene': 0, 'print_38_2_meta': 0, 'print_38_2_points': 0, 'print_38_2_scene': 0, 'print_38_3_meta': 0, 'print_38_3_points': 0, 'print_38_3_scene': 0}; dark_bar_pixels=[12075, 12075, 12200, 12200]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/focus/"
+  },
+  {
+    "id": "FOCUS-02",
+    "purpose": "无失误取消、三次故意失误、一次失误后取消",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-02",
+    "expected": "分别扣 0、1、1 点体力；没有新记录、移动或警觉变化",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 0, 'selection': 0, 'energy': 7, 'day': 1, 'time': 0, 'score': 0, 'seen': 0, 'observations': 0, 'message': 9, 'redraws': 18, 'input_count': 33, 'location': 0, 'alert': 0, 'focus_ticks': 8, 'focus_pos': 15, 'focus_dir': 0, 'focus_misses': 1, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 632251361, 'airborne': 0, 'flight_ticks': 0, 'bird_x': 84, 'bird_y': 22, 'camera_x': 72, 'camera_y': 16, 'flight_dx': 0, 'flight_dy': 0, 'region': 0, 'unlocked': 0, 'map_x': 2, 'map_y': 4, 'facing': 2, 'atlas_seen': 0, 'atlas_page': 0, 'region_seen_0': 0, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'region_seen_12': 0, 'cleared_mask': 0, 'journal_return': 7, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 0, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 0, 'flight_count': 0, 'earned_badges': 0, 'badge_banner_ticks': 0, 'badge_banner_id': 0, 'sad_ticks': 89, 'flock_ticks': 0, 'world_ticks': 14, 'flush_ticks': 0, 'wild_slot': 0, 'encounter': 0, 'notice': 0, 'start_habitat': 0, 'wardrobe_row': 0, 'gender': 0, 'hair': 0, 'hat': 0, 'shirt': 0, 'pants': 0, 'guide_step': 0, 'reply': 0, 'branch': 0, 'tutorial_page': 0, 'guide_seen': 0, 'tutorial_seen': 1, 'idle_ticks': 108, 'sound_event': 8716, 'audio_off': 0, 'reward_flags': 0, 'filter': 0, 'pin': 0, 'bonus_track': 0, 'pause_return': 0, 'menu_row': 0, 'menu_screen': 0, 'save_request': 0, 'save_result': 0, 'save_slots_0': 0, 'save_slots_1': 0, 'save_slots_2': 0, 'save_slots_3': 0, 'crew': 0, 'game_ticks': 1073, 'cheat_ticks': 0, 'scope': 0, 'sea_day': 0, 'sea_clock': 0, 'sea_count': 0, 'sea_best': 0, 'sea_spawn': 0, 'sea_mark_ticks': 0, 'sea_mark_id': 0, 'sea_gift': 0, 'sea_route': 0, 'sea_event': 0, 'sea_event_clock': 0, 'flock_0_x': 0, 'flock_0_y': 0, 'flock_0_size': 0, 'flock_0_speed': 0, 'flock_0_species': 0, 'flock_0_state': 0, 'flock_1_x': 0, 'flock_1_y': 0, 'flock_1_size': 0, 'flock_1_speed': 0, 'flock_1_species': 0, 'flock_1_state': 0, 'flock_2_x': 0, 'flock_2_y': 0, 'flock_2_size': 0, 'flock_2_speed': 0, 'flock_2_species': 0, 'flock_2_state': 0, 'flock_3_x': 0, 'flock_3_y': 0, 'flock_3_size': 0, 'flock_3_speed': 0, 'flock_3_species': 0, 'flock_3_state': 0, 'flock_4_x': 0, 'flock_4_y': 0, 'flock_4_size': 0, 'flock_4_speed': 0, 'flock_4_species': 0, 'flock_4_state': 0, 'flock_5_x': 0, 'flock_5_y': 0, 'flock_5_size': 0, 'flock_5_speed': 0, 'flock_5_species': 0, 'flock_5_state': 0, 'sea_pan': 0, 'about_gift': 0, 'badge_ping': 0, 'gift_ping': 0, 'finale_ticks': 0, 'reward_return': 0, 'finale_played': 0, 'render_busy': 0, 'render_seq': 279, 'host_clock': 1332, 'sound_queue_0': 0, 'sound_queue_1': 0, 'sound_queue_2': 0, 'sound_queue_3': 0, 'atlas_high': 0, 'restart_return': 0, 'productive_legs': 0, 'energy_earned': 0, 'squad': 0, 'deck_target': 0, 'deck_hold': 0, 'deck_stamps': 0, 'deck_last': 0, 'deck_hint': 0, 'deck_bonus': 0, 'crew_cursor': 0, 'squad_draft': 0, 'album_cursor': 0, 'book_page': 0, 'favorite': 0, 'first_photo': 0, 'best_photo': 0, 'outer_runs': 0, 'season': 0, 'weather': 0, 'trail_mode': 0, 'trail_solved': 0, 'trail_marks': 0, 'trip_marks': 0, 'reminder': 0, 'reminder_map': 0, 'seabird_goal': 0, 'goal_passed': 0, 'photo_flags': 0, 'best_rating': 0, 'wish': 0, 'book_region': 0, 'challenge_slot': 0, 'challenge_done': 0, 'encounter_ticks': 107, 'trip_hits': 0, 'record_count': 0, 'behavior_0': 0, 'behavior_1': 0, 'behavior_2': 0, 'behavior_3': 0, 'behavior_4': 0, 'behavior_5': 0, 'behavior_6': 0, 'behavior_7': 0, 'behavior_8': 0, 'behavior_9': 0, 'behavior_10': 0, 'behavior_11': 0, 'behavior_12': 0, 'behavior_13': 0, 'behavior_14': 0, 'behavior_15': 0, 'behavior_16': 0, 'behavior_17': 0, 'behavior_18': 0, 'behavior_19': 0, 'behavior_20': 0, 'behavior_21': 0, 'behavior_22': 0, 'behavior_23': 0, 'behavior_24': 0, 'behavior_25': 0, 'behavior_26': 0, 'behavior_27': 0, 'behavior_28': 0, 'behavior_29': 0, 'behavior_30': 0, 'behavior_31': 0, 'behavior_32': 0, 'behavior_33': 0, 'behavior_34': 0, 'behavior_35': 0, 'behavior_36': 0, 'behavior_37': 0, 'behavior_38': 0, 'photo_0': 0, 'photo_1': 0, 'photo_2': 0, 'photo_3': 0, 'photo_4': 0, 'photo_5': 0, 'photo_6': 0, 'photo_7': 0, 'photo_8': 0, 'photo_9': 0, 'photo_10': 0, 'photo_11': 0, 'photo_12': 0, 'photo_13': 0, 'photo_14': 0, 'photo_15': 0, 'photo_16': 0, 'photo_17': 0, 'photo_18': 0, 'photo_19': 0, 'photo_20': 0, 'photo_21': 0, 'photo_22': 0, 'photo_23': 0, 'photo_24': 0, 'photo_25': 0, 'photo_26': 0, 'photo_27': 0, 'photo_28': 0, 'photo_29': 0, 'photo_30': 0, 'photo_31': 0, 'photo_32': 0, 'photo_33': 0, 'photo_34': 0, 'photo_35': 0, 'photo_36': 0, 'photo_37': 0, 'photo_38': 0, 'origin_0': 0, 'origin_1': 0, 'origin_2': 0, 'origin_3': 0, 'origin_4': 0, 'origin_5': 0, 'origin_6': 0, 'origin_7': 0, 'origin_8': 0, 'origin_9': 0, 'origin_10': 0, 'origin_11': 0, 'origin_12': 0, 'origin_13': 0, 'origin_14': 0, 'origin_15': 0, 'origin_16': 0, 'origin_17': 0, 'origin_18': 0, 'origin_19': 0, 'origin_20': 0, 'origin_21': 0, 'origin_22': 0, 'origin_23': 0, 'origin_24': 0, 'origin_25': 0, 'origin_26': 0, 'origin_27': 0, 'origin_28': 0, 'origin_29': 0, 'origin_30': 0, 'origin_31': 0, 'origin_32': 0, 'origin_33': 0, 'origin_34': 0, 'origin_35': 0, 'origin_36': 0, 'origin_37': 0, 'origin_38': 0, 'friends_0': 0, 'friends_1': 0, 'friends_2': 0, 'friends_3': 0, 'friends_4': 0, 'friends_5': 0, 'friends_6': 0, 'friends_7': 0, 'friends_8': 0, 'friends_9': 0, 'friends_10': 0, 'friends_11': 0, 'visits_0': 1, 'visits_1': 0, 'visits_2': 0, 'visits_3': 0, 'visits_4': 0, 'visits_5': 0, 'visits_6': 0, 'visits_7': 0, 'visits_8': 0, 'visits_9': 0, 'visits_10': 0, 'visits_11': 0, 'seasonal_0': 0, 'seasonal_1': 0, 'seasonal_2': 0, 'seasonal_3': 0, 'deck_origin': 0, 'event_points': 0, 'quit_after_save': 0, 'deck_follow': 0, 'plan_gold': 0, 'walk_held': 0, 'walk_repeat': 0, 'photo_mode': 0, 'photo_detail': 0, 'catalogue': 0, 'last_id': 0, 'improved': 0, 'active_pan': 1, 'tracking': 0, 'track_slot': 0, 'track_ticks': 0, 'track_steps': 0, 'track_pan': 0, 'last_meta': 0, 'last_points': 0, 'last_scene': 0, 'first_meta': 0, 'first_points': 0, 'first_scene': 0, 'pinned_meta': 0, 'pinned_points': 0, 'pinned_scene': 0, 'first_context_0': 0, 'first_context_1': 0, 'first_context_2': 0, 'first_context_3': 0, 'first_context_4': 0, 'first_context_5': 0, 'first_context_6': 0, 'first_context_7': 0, 'first_context_8': 0, 'first_context_9': 0, 'first_context_10': 0, 'first_context_11': 0, 'first_context_12': 0, 'first_context_13': 0, 'first_context_14': 0, 'first_context_15': 0, 'first_context_16': 0, 'first_context_17': 0, 'first_context_18': 0, 'first_context_19': 0, 'first_context_20': 0, 'first_context_21': 0, 'first_context_22': 0, 'first_context_23': 0, 'first_context_24': 0, 'first_context_25': 0, 'first_context_26': 0, 'first_context_27': 0, 'first_context_28': 0, 'first_context_29': 0, 'first_context_30': 0, 'first_context_31': 0, 'first_context_32': 0, 'first_context_33': 0, 'first_context_34': 0, 'first_context_35': 0, 'first_context_36': 0, 'first_context_37': 0, 'first_context_38': 0, 'print_0_0_meta': 0, 'print_0_0_points': 0, 'print_0_0_scene': 0, 'print_0_1_meta': 0, 'print_0_1_points': 0, 'print_0_1_scene': 0, 'print_0_2_meta': 0, 'print_0_2_points': 0, 'print_0_2_scene': 0, 'print_0_3_meta': 0, 'print_0_3_points': 0, 'print_0_3_scene': 0, 'print_1_0_meta': 0, 'print_1_0_points': 0, 'print_1_0_scene': 0, 'print_1_1_meta': 0, 'print_1_1_points': 0, 'print_1_1_scene': 0, 'print_1_2_meta': 0, 'print_1_2_points': 0, 'print_1_2_scene': 0, 'print_1_3_meta': 0, 'print_1_3_points': 0, 'print_1_3_scene': 0, 'print_2_0_meta': 0, 'print_2_0_points': 0, 'print_2_0_scene': 0, 'print_2_1_meta': 0, 'print_2_1_points': 0, 'print_2_1_scene': 0, 'print_2_2_meta': 0, 'print_2_2_points': 0, 'print_2_2_scene': 0, 'print_2_3_meta': 0, 'print_2_3_points': 0, 'print_2_3_scene': 0, 'print_3_0_meta': 0, 'print_3_0_points': 0, 'print_3_0_scene': 0, 'print_3_1_meta': 0, 'print_3_1_points': 0, 'print_3_1_scene': 0, 'print_3_2_meta': 0, 'print_3_2_points': 0, 'print_3_2_scene': 0, 'print_3_3_meta': 0, 'print_3_3_points': 0, 'print_3_3_scene': 0, 'print_4_0_meta': 0, 'print_4_0_points': 0, 'print_4_0_scene': 0, 'print_4_1_meta': 0, 'print_4_1_points': 0, 'print_4_1_scene': 0, 'print_4_2_meta': 0, 'print_4_2_points': 0, 'print_4_2_scene': 0, 'print_4_3_meta': 0, 'print_4_3_points': 0, 'print_4_3_scene': 0, 'print_5_0_meta': 0, 'print_5_0_points': 0, 'print_5_0_scene': 0, 'print_5_1_meta': 0, 'print_5_1_points': 0, 'print_5_1_scene': 0, 'print_5_2_meta': 0, 'print_5_2_points': 0, 'print_5_2_scene': 0, 'print_5_3_meta': 0, 'print_5_3_points': 0, 'print_5_3_scene': 0, 'print_6_0_meta': 0, 'print_6_0_points': 0, 'print_6_0_scene': 0, 'print_6_1_meta': 0, 'print_6_1_points': 0, 'print_6_1_scene': 0, 'print_6_2_meta': 0, 'print_6_2_points': 0, 'print_6_2_scene': 0, 'print_6_3_meta': 0, 'print_6_3_points': 0, 'print_6_3_scene': 0, 'print_7_0_meta': 0, 'print_7_0_points': 0, 'print_7_0_scene': 0, 'print_7_1_meta': 0, 'print_7_1_points': 0, 'print_7_1_scene': 0, 'print_7_2_meta': 0, 'print_7_2_points': 0, 'print_7_2_scene': 0, 'print_7_3_meta': 0, 'print_7_3_points': 0, 'print_7_3_scene': 0, 'print_8_0_meta': 0, 'print_8_0_points': 0, 'print_8_0_scene': 0, 'print_8_1_meta': 0, 'print_8_1_points': 0, 'print_8_1_scene': 0, 'print_8_2_meta': 0, 'print_8_2_points': 0, 'print_8_2_scene': 0, 'print_8_3_meta': 0, 'print_8_3_points': 0, 'print_8_3_scene': 0, 'print_9_0_meta': 0, 'print_9_0_points': 0, 'print_9_0_scene': 0, 'print_9_1_meta': 0, 'print_9_1_points': 0, 'print_9_1_scene': 0, 'print_9_2_meta': 0, 'print_9_2_points': 0, 'print_9_2_scene': 0, 'print_9_3_meta': 0, 'print_9_3_points': 0, 'print_9_3_scene': 0, 'print_10_0_meta': 0, 'print_10_0_points': 0, 'print_10_0_scene': 0, 'print_10_1_meta': 0, 'print_10_1_points': 0, 'print_10_1_scene': 0, 'print_10_2_meta': 0, 'print_10_2_points': 0, 'print_10_2_scene': 0, 'print_10_3_meta': 0, 'print_10_3_points': 0, 'print_10_3_scene': 0, 'print_11_0_meta': 0, 'print_11_0_points': 0, 'print_11_0_scene': 0, 'print_11_1_meta': 0, 'print_11_1_points': 0, 'print_11_1_scene': 0, 'print_11_2_meta': 0, 'print_11_2_points': 0, 'print_11_2_scene': 0, 'print_11_3_meta': 0, 'print_11_3_points': 0, 'print_11_3_scene': 0, 'print_12_0_meta': 0, 'print_12_0_points': 0, 'print_12_0_scene': 0, 'print_12_1_meta': 0, 'print_12_1_points': 0, 'print_12_1_scene': 0, 'print_12_2_meta': 0, 'print_12_2_points': 0, 'print_12_2_scene': 0, 'print_12_3_meta': 0, 'print_12_3_points': 0, 'print_12_3_scene': 0, 'print_13_0_meta': 0, 'print_13_0_points': 0, 'print_13_0_scene': 0, 'print_13_1_meta': 0, 'print_13_1_points': 0, 'print_13_1_scene': 0, 'print_13_2_meta': 0, 'print_13_2_points': 0, 'print_13_2_scene': 0, 'print_13_3_meta': 0, 'print_13_3_points': 0, 'print_13_3_scene': 0, 'print_14_0_meta': 0, 'print_14_0_points': 0, 'print_14_0_scene': 0, 'print_14_1_meta': 0, 'print_14_1_points': 0, 'print_14_1_scene': 0, 'print_14_2_meta': 0, 'print_14_2_points': 0, 'print_14_2_scene': 0, 'print_14_3_meta': 0, 'print_14_3_points': 0, 'print_14_3_scene': 0, 'print_15_0_meta': 0, 'print_15_0_points': 0, 'print_15_0_scene': 0, 'print_15_1_meta': 0, 'print_15_1_points': 0, 'print_15_1_scene': 0, 'print_15_2_meta': 0, 'print_15_2_points': 0, 'print_15_2_scene': 0, 'print_15_3_meta': 0, 'print_15_3_points': 0, 'print_15_3_scene': 0, 'print_16_0_meta': 0, 'print_16_0_points': 0, 'print_16_0_scene': 0, 'print_16_1_meta': 0, 'print_16_1_points': 0, 'print_16_1_scene': 0, 'print_16_2_meta': 0, 'print_16_2_points': 0, 'print_16_2_scene': 0, 'print_16_3_meta': 0, 'print_16_3_points': 0, 'print_16_3_scene': 0, 'print_17_0_meta': 0, 'print_17_0_points': 0, 'print_17_0_scene': 0, 'print_17_1_meta': 0, 'print_17_1_points': 0, 'print_17_1_scene': 0, 'print_17_2_meta': 0, 'print_17_2_points': 0, 'print_17_2_scene': 0, 'print_17_3_meta': 0, 'print_17_3_points': 0, 'print_17_3_scene': 0, 'print_18_0_meta': 0, 'print_18_0_points': 0, 'print_18_0_scene': 0, 'print_18_1_meta': 0, 'print_18_1_points': 0, 'print_18_1_scene': 0, 'print_18_2_meta': 0, 'print_18_2_points': 0, 'print_18_2_scene': 0, 'print_18_3_meta': 0, 'print_18_3_points': 0, 'print_18_3_scene': 0, 'print_19_0_meta': 0, 'print_19_0_points': 0, 'print_19_0_scene': 0, 'print_19_1_meta': 0, 'print_19_1_points': 0, 'print_19_1_scene': 0, 'print_19_2_meta': 0, 'print_19_2_points': 0, 'print_19_2_scene': 0, 'print_19_3_meta': 0, 'print_19_3_points': 0, 'print_19_3_scene': 0, 'print_20_0_meta': 0, 'print_20_0_points': 0, 'print_20_0_scene': 0, 'print_20_1_meta': 0, 'print_20_1_points': 0, 'print_20_1_scene': 0, 'print_20_2_meta': 0, 'print_20_2_points': 0, 'print_20_2_scene': 0, 'print_20_3_meta': 0, 'print_20_3_points': 0, 'print_20_3_scene': 0, 'print_21_0_meta': 0, 'print_21_0_points': 0, 'print_21_0_scene': 0, 'print_21_1_meta': 0, 'print_21_1_points': 0, 'print_21_1_scene': 0, 'print_21_2_meta': 0, 'print_21_2_points': 0, 'print_21_2_scene': 0, 'print_21_3_meta': 0, 'print_21_3_points': 0, 'print_21_3_scene': 0, 'print_22_0_meta': 0, 'print_22_0_points': 0, 'print_22_0_scene': 0, 'print_22_1_meta': 0, 'print_22_1_points': 0, 'print_22_1_scene': 0, 'print_22_2_meta': 0, 'print_22_2_points': 0, 'print_22_2_scene': 0, 'print_22_3_meta': 0, 'print_22_3_points': 0, 'print_22_3_scene': 0, 'print_23_0_meta': 0, 'print_23_0_points': 0, 'print_23_0_scene': 0, 'print_23_1_meta': 0, 'print_23_1_points': 0, 'print_23_1_scene': 0, 'print_23_2_meta': 0, 'print_23_2_points': 0, 'print_23_2_scene': 0, 'print_23_3_meta': 0, 'print_23_3_points': 0, 'print_23_3_scene': 0, 'print_24_0_meta': 0, 'print_24_0_points': 0, 'print_24_0_scene': 0, 'print_24_1_meta': 0, 'print_24_1_points': 0, 'print_24_1_scene': 0, 'print_24_2_meta': 0, 'print_24_2_points': 0, 'print_24_2_scene': 0, 'print_24_3_meta': 0, 'print_24_3_points': 0, 'print_24_3_scene': 0, 'print_25_0_meta': 0, 'print_25_0_points': 0, 'print_25_0_scene': 0, 'print_25_1_meta': 0, 'print_25_1_points': 0, 'print_25_1_scene': 0, 'print_25_2_meta': 0, 'print_25_2_points': 0, 'print_25_2_scene': 0, 'print_25_3_meta': 0, 'print_25_3_points': 0, 'print_25_3_scene': 0, 'print_26_0_meta': 0, 'print_26_0_points': 0, 'print_26_0_scene': 0, 'print_26_1_meta': 0, 'print_26_1_points': 0, 'print_26_1_scene': 0, 'print_26_2_meta': 0, 'print_26_2_points': 0, 'print_26_2_scene': 0, 'print_26_3_meta': 0, 'print_26_3_points': 0, 'print_26_3_scene': 0, 'print_27_0_meta': 0, 'print_27_0_points': 0, 'print_27_0_scene': 0, 'print_27_1_meta': 0, 'print_27_1_points': 0, 'print_27_1_scene': 0, 'print_27_2_meta': 0, 'print_27_2_points': 0, 'print_27_2_scene': 0, 'print_27_3_meta': 0, 'print_27_3_points': 0, 'print_27_3_scene': 0, 'print_28_0_meta': 0, 'print_28_0_points': 0, 'print_28_0_scene': 0, 'print_28_1_meta': 0, 'print_28_1_points': 0, 'print_28_1_scene': 0, 'print_28_2_meta': 0, 'print_28_2_points': 0, 'print_28_2_scene': 0, 'print_28_3_meta': 0, 'print_28_3_points': 0, 'print_28_3_scene': 0, 'print_29_0_meta': 0, 'print_29_0_points': 0, 'print_29_0_scene': 0, 'print_29_1_meta': 0, 'print_29_1_points': 0, 'print_29_1_scene': 0, 'print_29_2_meta': 0, 'print_29_2_points': 0, 'print_29_2_scene': 0, 'print_29_3_meta': 0, 'print_29_3_points': 0, 'print_29_3_scene': 0, 'print_30_0_meta': 0, 'print_30_0_points': 0, 'print_30_0_scene': 0, 'print_30_1_meta': 0, 'print_30_1_points': 0, 'print_30_1_scene': 0, 'print_30_2_meta': 0, 'print_30_2_points': 0, 'print_30_2_scene': 0, 'print_30_3_meta': 0, 'print_30_3_points': 0, 'print_30_3_scene': 0, 'print_31_0_meta': 0, 'print_31_0_points': 0, 'print_31_0_scene': 0, 'print_31_1_meta': 0, 'print_31_1_points': 0, 'print_31_1_scene': 0, 'print_31_2_meta': 0, 'print_31_2_points': 0, 'print_31_2_scene': 0, 'print_31_3_meta': 0, 'print_31_3_points': 0, 'print_31_3_scene': 0, 'print_32_0_meta': 0, 'print_32_0_points': 0, 'print_32_0_scene': 0, 'print_32_1_meta': 0, 'print_32_1_points': 0, 'print_32_1_scene': 0, 'print_32_2_meta': 0, 'print_32_2_points': 0, 'print_32_2_scene': 0, 'print_32_3_meta': 0, 'print_32_3_points': 0, 'print_32_3_scene': 0, 'print_33_0_meta': 0, 'print_33_0_points': 0, 'print_33_0_scene': 0, 'print_33_1_meta': 0, 'print_33_1_points': 0, 'print_33_1_scene': 0, 'print_33_2_meta': 0, 'print_33_2_points': 0, 'print_33_2_scene': 0, 'print_33_3_meta': 0, 'print_33_3_points': 0, 'print_33_3_scene': 0, 'print_34_0_meta': 0, 'print_34_0_points': 0, 'print_34_0_scene': 0, 'print_34_1_meta': 0, 'print_34_1_points': 0, 'print_34_1_scene': 0, 'print_34_2_meta': 0, 'print_34_2_points': 0, 'print_34_2_scene': 0, 'print_34_3_meta': 0, 'print_34_3_points': 0, 'print_34_3_scene': 0, 'print_35_0_meta': 0, 'print_35_0_points': 0, 'print_35_0_scene': 0, 'print_35_1_meta': 0, 'print_35_1_points': 0, 'print_35_1_scene': 0, 'print_35_2_meta': 0, 'print_35_2_points': 0, 'print_35_2_scene': 0, 'print_35_3_meta': 0, 'print_35_3_points': 0, 'print_35_3_scene': 0, 'print_36_0_meta': 0, 'print_36_0_points': 0, 'print_36_0_scene': 0, 'print_36_1_meta': 0, 'print_36_1_points': 0, 'print_36_1_scene': 0, 'print_36_2_meta': 0, 'print_36_2_points': 0, 'print_36_2_scene': 0, 'print_36_3_meta': 0, 'print_36_3_points': 0, 'print_36_3_scene': 0, 'print_37_0_meta': 0, 'print_37_0_points': 0, 'print_37_0_scene': 0, 'print_37_1_meta': 0, 'print_37_1_points': 0, 'print_37_1_scene': 0, 'print_37_2_meta': 0, 'print_37_2_points': 0, 'print_37_2_scene': 0, 'print_37_3_meta': 0, 'print_37_3_points': 0, 'print_37_3_scene': 0, 'print_38_0_meta': 0, 'print_38_0_points': 0, 'print_38_0_scene': 0, 'print_38_1_meta': 0, 'print_38_1_points': 0, 'print_38_1_scene': 0, 'print_38_2_meta': 0, 'print_38_2_points': 0, 'print_38_2_scene': 0, 'print_38_3_meta': 0, 'print_38_3_points': 0, 'print_38_3_scene': 0}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/focus/"
+  },
+  {
+    "id": "FOCUS-03",
+    "purpose": "对焦中 F5，失误后 F9，再在绿区锁定",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-03",
+    "expected": "恢复失误前进度并可完成观察，体力为 8、seen=1",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 0, 'selection': 0, 'energy': 8, 'day': 1, 'time': 0, 'score': 6, 'seen': 1, 'observations': 1, 'message': 1, 'redraws': 39, 'input_count': 89, 'location': 0, 'alert': 1, 'focus_ticks': 72, 'focus_pos': 23, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 671795434, 'airborne': 0, 'flight_ticks': 8, 'bird_x': 4294967279, 'bird_y': 4294967292, 'camera_x': 4294967284, 'camera_y': 0, 'flight_dx': 2, 'flight_dy': 4294967295, 'region': 0, 'unlocked': 0, 'map_x': 2, 'map_y': 4, 'facing': 2, 'atlas_seen': 1, 'atlas_page': 0, 'region_seen_0': 1, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'region_seen_12': 0, 'cleared_mask': 0, 'journal_return': 7, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 1, 'flight_count': 0, 'earned_badges': 1, 'badge_banner_ticks': 108, 'badge_banner_id': 0, 'sad_ticks': 0, 'flock_ticks': 0, 'world_ticks': 14, 'flush_ticks': 0, 'wild_slot': 0, 'encounter': 0, 'notice': 0, 'start_habitat': 0, 'wardrobe_row': 0, 'gender': 0, 'hair': 0, 'hat': 0, 'shirt': 0, 'pants': 0, 'guide_step': 0, 'reply': 0, 'branch': 0, 'tutorial_page': 0, 'guide_seen': 0, 'tutorial_seen': 1, 'idle_ticks': 11, 'sound_event': 23051, 'audio_off': 0, 'reward_flags': 0, 'filter': 0, 'pin': 0, 'bonus_track': 0, 'pause_return': 0, 'menu_row': 0, 'menu_screen': 0, 'save_request': 0, 'save_result': 0, 'save_slots_0': 0, 'save_slots_1': 0, 'save_slots_2': 0, 'save_slots_3': 0, 'crew': 0, 'game_ticks': 1828, 'cheat_ticks': 0, 'scope': 0, 'sea_day': 0, 'sea_clock': 0, 'sea_count': 0, 'sea_best': 0, 'sea_spawn': 0, 'sea_mark_ticks': 0, 'sea_mark_id': 0, 'sea_gift': 0, 'sea_route': 0, 'sea_event': 0, 'sea_event_clock': 0, 'flock_0_x': 0, 'flock_0_y': 0, 'flock_0_size': 0, 'flock_0_speed': 0, 'flock_0_species': 0, 'flock_0_state': 0, 'flock_1_x': 0, 'flock_1_y': 0, 'flock_1_size': 0, 'flock_1_speed': 0, 'flock_1_species': 0, 'flock_1_state': 0, 'flock_2_x': 0, 'flock_2_y': 0, 'flock_2_size': 0, 'flock_2_speed': 0, 'flock_2_species': 0, 'flock_2_state': 0, 'flock_3_x': 0, 'flock_3_y': 0, 'flock_3_size': 0, 'flock_3_speed': 0, 'flock_3_species': 0, 'flock_3_state': 0, 'flock_4_x': 0, 'flock_4_y': 0, 'flock_4_size': 0, 'flock_4_speed': 0, 'flock_4_species': 0, 'flock_4_state': 0, 'flock_5_x': 0, 'flock_5_y': 0, 'flock_5_size': 0, 'flock_5_speed': 0, 'flock_5_species': 0, 'flock_5_state': 0, 'sea_pan': 0, 'about_gift': 0, 'badge_ping': 1, 'gift_ping': 0, 'finale_ticks': 0, 'reward_return': 0, 'finale_played': 0, 'render_busy': 0, 'render_seq': 489, 'host_clock': 2340, 'sound_queue_0': 0, 'sound_queue_1': 0, 'sound_queue_2': 0, 'sound_queue_3': 0, 'atlas_high': 0, 'restart_return': 0, 'productive_legs': 0, 'energy_earned': 0, 'squad': 0, 'deck_target': 0, 'deck_hold': 0, 'deck_stamps': 0, 'deck_last': 0, 'deck_hint': 0, 'deck_bonus': 0, 'crew_cursor': 0, 'squad_draft': 0, 'album_cursor': 0, 'book_page': 0, 'favorite': 0, 'first_photo': 1, 'best_photo': 1, 'outer_runs': 0, 'season': 1, 'weather': 1, 'trail_mode': 0, 'trail_solved': 0, 'trail_marks': 0, 'trip_marks': 0, 'reminder': 0, 'reminder_map': 0, 'seabird_goal': 0, 'goal_passed': 0, 'photo_flags': 0, 'best_rating': 2, 'wish': 0, 'book_region': 0, 'challenge_slot': 0, 'challenge_done': 0, 'encounter_ticks': 11, 'trip_hits': 0, 'record_count': 1, 'behavior_0': 2, 'behavior_1': 0, 'behavior_2': 0, 'behavior_3': 0, 'behavior_4': 0, 'behavior_5': 0, 'behavior_6': 0, 'behavior_7': 0, 'behavior_8': 0, 'behavior_9': 0, 'behavior_10': 0, 'behavior_11': 0, 'behavior_12': 0, 'behavior_13': 0, 'behavior_14': 0, 'behavior_15': 0, 'behavior_16': 0, 'behavior_17': 0, 'behavior_18': 0, 'behavior_19': 0, 'behavior_20': 0, 'behavior_21': 0, 'behavior_22': 0, 'behavior_23': 0, 'behavior_24': 0, 'behavior_25': 0, 'behavior_26': 0, 'behavior_27': 0, 'behavior_28': 0, 'behavior_29': 0, 'behavior_30': 0, 'behavior_31': 0, 'behavior_32': 0, 'behavior_33': 0, 'behavior_34': 0, 'behavior_35': 0, 'behavior_36': 0, 'behavior_37': 0, 'behavior_38': 0, 'photo_0': 5126, 'photo_1': 0, 'photo_2': 0, 'photo_3': 0, 'photo_4': 0, 'photo_5': 0, 'photo_6': 0, 'photo_7': 0, 'photo_8': 0, 'photo_9': 0, 'photo_10': 0, 'photo_11': 0, 'photo_12': 0, 'photo_13': 0, 'photo_14': 0, 'photo_15': 0, 'photo_16': 0, 'photo_17': 0, 'photo_18': 0, 'photo_19': 0, 'photo_20': 0, 'photo_21': 0, 'photo_22': 0, 'photo_23': 0, 'photo_24': 0, 'photo_25': 0, 'photo_26': 0, 'photo_27': 0, 'photo_28': 0, 'photo_29': 0, 'photo_30': 0, 'photo_31': 0, 'photo_32': 0, 'photo_33': 0, 'photo_34': 0, 'photo_35': 0, 'photo_36': 0, 'photo_37': 0, 'photo_38': 0, 'origin_0': 1, 'origin_1': 0, 'origin_2': 0, 'origin_3': 0, 'origin_4': 0, 'origin_5': 0, 'origin_6': 0, 'origin_7': 0, 'origin_8': 0, 'origin_9': 0, 'origin_10': 0, 'origin_11': 0, 'origin_12': 0, 'origin_13': 0, 'origin_14': 0, 'origin_15': 0, 'origin_16': 0, 'origin_17': 0, 'origin_18': 0, 'origin_19': 0, 'origin_20': 0, 'origin_21': 0, 'origin_22': 0, 'origin_23': 0, 'origin_24': 0, 'origin_25': 0, 'origin_26': 0, 'origin_27': 0, 'origin_28': 0, 'origin_29': 0, 'origin_30': 0, 'origin_31': 0, 'origin_32': 0, 'origin_33': 0, 'origin_34': 0, 'origin_35': 0, 'origin_36': 0, 'origin_37': 0, 'origin_38': 0, 'friends_0': 0, 'friends_1': 0, 'friends_2': 0, 'friends_3': 0, 'friends_4': 0, 'friends_5': 0, 'friends_6': 0, 'friends_7': 0, 'friends_8': 0, 'friends_9': 0, 'friends_10': 0, 'friends_11': 0, 'visits_0': 2, 'visits_1': 0, 'visits_2': 0, 'visits_3': 0, 'visits_4': 0, 'visits_5': 0, 'visits_6': 0, 'visits_7': 0, 'visits_8': 0, 'visits_9': 0, 'visits_10': 0, 'visits_11': 0, 'seasonal_0': 0, 'seasonal_1': 0, 'seasonal_2': 0, 'seasonal_3': 0, 'deck_origin': 0, 'event_points': 0, 'quit_after_save': 0, 'deck_follow': 0, 'plan_gold': 0, 'walk_held': 0, 'walk_repeat': 0, 'photo_mode': 0, 'photo_detail': 0, 'catalogue': 0, 'last_id': 1, 'improved': 15, 'active_pan': 1, 'tracking': 0, 'track_slot': 0, 'track_ticks': 0, 'track_steps': 0, 'track_pan': 0, 'last_meta': 5126, 'last_points': 21647976, 'last_scene': 13427, 'first_meta': 5126, 'first_points': 21647976, 'first_scene': 13427, 'pinned_meta': 0, 'pinned_points': 0, 'pinned_scene': 0, 'first_context_0': 5126, 'first_context_1': 0, 'first_context_2': 0, 'first_context_3': 0, 'first_context_4': 0, 'first_context_5': 0, 'first_context_6': 0, 'first_context_7': 0, 'first_context_8': 0, 'first_context_9': 0, 'first_context_10': 0, 'first_context_11': 0, 'first_context_12': 0, 'first_context_13': 0, 'first_context_14': 0, 'first_context_15': 0, 'first_context_16': 0, 'first_context_17': 0, 'first_context_18': 0, 'first_context_19': 0, 'first_context_20': 0, 'first_context_21': 0, 'first_context_22': 0, 'first_context_23': 0, 'first_context_24': 0, 'first_context_25': 0, 'first_context_26': 0, 'first_context_27': 0, 'first_context_28': 0, 'first_context_29': 0, 'first_context_30': 0, 'first_context_31': 0, 'first_context_32': 0, 'first_context_33': 0, 'first_context_34': 0, 'first_context_35': 0, 'first_context_36': 0, 'first_context_37': 0, 'first_context_38': 0, 'print_0_0_meta': 0, 'print_0_0_points': 0, 'print_0_0_scene': 0, 'print_0_1_meta': 5126, 'print_0_1_points': 21647976, 'print_0_1_scene': 13427, 'print_0_2_meta': 0, 'print_0_2_points': 0, 'print_0_2_scene': 0, 'print_0_3_meta': 0, 'print_0_3_points': 0, 'print_0_3_scene': 0, 'print_1_0_meta': 0, 'print_1_0_points': 0, 'print_1_0_scene': 0, 'print_1_1_meta': 0, 'print_1_1_points': 0, 'print_1_1_scene': 0, 'print_1_2_meta': 0, 'print_1_2_points': 0, 'print_1_2_scene': 0, 'print_1_3_meta': 0, 'print_1_3_points': 0, 'print_1_3_scene': 0, 'print_2_0_meta': 0, 'print_2_0_points': 0, 'print_2_0_scene': 0, 'print_2_1_meta': 0, 'print_2_1_points': 0, 'print_2_1_scene': 0, 'print_2_2_meta': 0, 'print_2_2_points': 0, 'print_2_2_scene': 0, 'print_2_3_meta': 0, 'print_2_3_points': 0, 'print_2_3_scene': 0, 'print_3_0_meta': 0, 'print_3_0_points': 0, 'print_3_0_scene': 0, 'print_3_1_meta': 0, 'print_3_1_points': 0, 'print_3_1_scene': 0, 'print_3_2_meta': 0, 'print_3_2_points': 0, 'print_3_2_scene': 0, 'print_3_3_meta': 0, 'print_3_3_points': 0, 'print_3_3_scene': 0, 'print_4_0_meta': 0, 'print_4_0_points': 0, 'print_4_0_scene': 0, 'print_4_1_meta': 0, 'print_4_1_points': 0, 'print_4_1_scene': 0, 'print_4_2_meta': 0, 'print_4_2_points': 0, 'print_4_2_scene': 0, 'print_4_3_meta': 0, 'print_4_3_points': 0, 'print_4_3_scene': 0, 'print_5_0_meta': 0, 'print_5_0_points': 0, 'print_5_0_scene': 0, 'print_5_1_meta': 0, 'print_5_1_points': 0, 'print_5_1_scene': 0, 'print_5_2_meta': 0, 'print_5_2_points': 0, 'print_5_2_scene': 0, 'print_5_3_meta': 0, 'print_5_3_points': 0, 'print_5_3_scene': 0, 'print_6_0_meta': 0, 'print_6_0_points': 0, 'print_6_0_scene': 0, 'print_6_1_meta': 0, 'print_6_1_points': 0, 'print_6_1_scene': 0, 'print_6_2_meta': 0, 'print_6_2_points': 0, 'print_6_2_scene': 0, 'print_6_3_meta': 0, 'print_6_3_points': 0, 'print_6_3_scene': 0, 'print_7_0_meta': 0, 'print_7_0_points': 0, 'print_7_0_scene': 0, 'print_7_1_meta': 0, 'print_7_1_points': 0, 'print_7_1_scene': 0, 'print_7_2_meta': 0, 'print_7_2_points': 0, 'print_7_2_scene': 0, 'print_7_3_meta': 0, 'print_7_3_points': 0, 'print_7_3_scene': 0, 'print_8_0_meta': 0, 'print_8_0_points': 0, 'print_8_0_scene': 0, 'print_8_1_meta': 0, 'print_8_1_points': 0, 'print_8_1_scene': 0, 'print_8_2_meta': 0, 'print_8_2_points': 0, 'print_8_2_scene': 0, 'print_8_3_meta': 0, 'print_8_3_points': 0, 'print_8_3_scene': 0, 'print_9_0_meta': 0, 'print_9_0_points': 0, 'print_9_0_scene': 0, 'print_9_1_meta': 0, 'print_9_1_points': 0, 'print_9_1_scene': 0, 'print_9_2_meta': 0, 'print_9_2_points': 0, 'print_9_2_scene': 0, 'print_9_3_meta': 0, 'print_9_3_points': 0, 'print_9_3_scene': 0, 'print_10_0_meta': 0, 'print_10_0_points': 0, 'print_10_0_scene': 0, 'print_10_1_meta': 0, 'print_10_1_points': 0, 'print_10_1_scene': 0, 'print_10_2_meta': 0, 'print_10_2_points': 0, 'print_10_2_scene': 0, 'print_10_3_meta': 0, 'print_10_3_points': 0, 'print_10_3_scene': 0, 'print_11_0_meta': 0, 'print_11_0_points': 0, 'print_11_0_scene': 0, 'print_11_1_meta': 0, 'print_11_1_points': 0, 'print_11_1_scene': 0, 'print_11_2_meta': 0, 'print_11_2_points': 0, 'print_11_2_scene': 0, 'print_11_3_meta': 0, 'print_11_3_points': 0, 'print_11_3_scene': 0, 'print_12_0_meta': 0, 'print_12_0_points': 0, 'print_12_0_scene': 0, 'print_12_1_meta': 0, 'print_12_1_points': 0, 'print_12_1_scene': 0, 'print_12_2_meta': 0, 'print_12_2_points': 0, 'print_12_2_scene': 0, 'print_12_3_meta': 0, 'print_12_3_points': 0, 'print_12_3_scene': 0, 'print_13_0_meta': 0, 'print_13_0_points': 0, 'print_13_0_scene': 0, 'print_13_1_meta': 0, 'print_13_1_points': 0, 'print_13_1_scene': 0, 'print_13_2_meta': 0, 'print_13_2_points': 0, 'print_13_2_scene': 0, 'print_13_3_meta': 0, 'print_13_3_points': 0, 'print_13_3_scene': 0, 'print_14_0_meta': 0, 'print_14_0_points': 0, 'print_14_0_scene': 0, 'print_14_1_meta': 0, 'print_14_1_points': 0, 'print_14_1_scene': 0, 'print_14_2_meta': 0, 'print_14_2_points': 0, 'print_14_2_scene': 0, 'print_14_3_meta': 0, 'print_14_3_points': 0, 'print_14_3_scene': 0, 'print_15_0_meta': 0, 'print_15_0_points': 0, 'print_15_0_scene': 0, 'print_15_1_meta': 0, 'print_15_1_points': 0, 'print_15_1_scene': 0, 'print_15_2_meta': 0, 'print_15_2_points': 0, 'print_15_2_scene': 0, 'print_15_3_meta': 0, 'print_15_3_points': 0, 'print_15_3_scene': 0, 'print_16_0_meta': 0, 'print_16_0_points': 0, 'print_16_0_scene': 0, 'print_16_1_meta': 0, 'print_16_1_points': 0, 'print_16_1_scene': 0, 'print_16_2_meta': 0, 'print_16_2_points': 0, 'print_16_2_scene': 0, 'print_16_3_meta': 0, 'print_16_3_points': 0, 'print_16_3_scene': 0, 'print_17_0_meta': 0, 'print_17_0_points': 0, 'print_17_0_scene': 0, 'print_17_1_meta': 0, 'print_17_1_points': 0, 'print_17_1_scene': 0, 'print_17_2_meta': 0, 'print_17_2_points': 0, 'print_17_2_scene': 0, 'print_17_3_meta': 0, 'print_17_3_points': 0, 'print_17_3_scene': 0, 'print_18_0_meta': 0, 'print_18_0_points': 0, 'print_18_0_scene': 0, 'print_18_1_meta': 0, 'print_18_1_points': 0, 'print_18_1_scene': 0, 'print_18_2_meta': 0, 'print_18_2_points': 0, 'print_18_2_scene': 0, 'print_18_3_meta': 0, 'print_18_3_points': 0, 'print_18_3_scene': 0, 'print_19_0_meta': 0, 'print_19_0_points': 0, 'print_19_0_scene': 0, 'print_19_1_meta': 0, 'print_19_1_points': 0, 'print_19_1_scene': 0, 'print_19_2_meta': 0, 'print_19_2_points': 0, 'print_19_2_scene': 0, 'print_19_3_meta': 0, 'print_19_3_points': 0, 'print_19_3_scene': 0, 'print_20_0_meta': 0, 'print_20_0_points': 0, 'print_20_0_scene': 0, 'print_20_1_meta': 0, 'print_20_1_points': 0, 'print_20_1_scene': 0, 'print_20_2_meta': 0, 'print_20_2_points': 0, 'print_20_2_scene': 0, 'print_20_3_meta': 0, 'print_20_3_points': 0, 'print_20_3_scene': 0, 'print_21_0_meta': 0, 'print_21_0_points': 0, 'print_21_0_scene': 0, 'print_21_1_meta': 0, 'print_21_1_points': 0, 'print_21_1_scene': 0, 'print_21_2_meta': 0, 'print_21_2_points': 0, 'print_21_2_scene': 0, 'print_21_3_meta': 0, 'print_21_3_points': 0, 'print_21_3_scene': 0, 'print_22_0_meta': 0, 'print_22_0_points': 0, 'print_22_0_scene': 0, 'print_22_1_meta': 0, 'print_22_1_points': 0, 'print_22_1_scene': 0, 'print_22_2_meta': 0, 'print_22_2_points': 0, 'print_22_2_scene': 0, 'print_22_3_meta': 0, 'print_22_3_points': 0, 'print_22_3_scene': 0, 'print_23_0_meta': 0, 'print_23_0_points': 0, 'print_23_0_scene': 0, 'print_23_1_meta': 0, 'print_23_1_points': 0, 'print_23_1_scene': 0, 'print_23_2_meta': 0, 'print_23_2_points': 0, 'print_23_2_scene': 0, 'print_23_3_meta': 0, 'print_23_3_points': 0, 'print_23_3_scene': 0, 'print_24_0_meta': 0, 'print_24_0_points': 0, 'print_24_0_scene': 0, 'print_24_1_meta': 0, 'print_24_1_points': 0, 'print_24_1_scene': 0, 'print_24_2_meta': 0, 'print_24_2_points': 0, 'print_24_2_scene': 0, 'print_24_3_meta': 0, 'print_24_3_points': 0, 'print_24_3_scene': 0, 'print_25_0_meta': 0, 'print_25_0_points': 0, 'print_25_0_scene': 0, 'print_25_1_meta': 0, 'print_25_1_points': 0, 'print_25_1_scene': 0, 'print_25_2_meta': 0, 'print_25_2_points': 0, 'print_25_2_scene': 0, 'print_25_3_meta': 0, 'print_25_3_points': 0, 'print_25_3_scene': 0, 'print_26_0_meta': 0, 'print_26_0_points': 0, 'print_26_0_scene': 0, 'print_26_1_meta': 0, 'print_26_1_points': 0, 'print_26_1_scene': 0, 'print_26_2_meta': 0, 'print_26_2_points': 0, 'print_26_2_scene': 0, 'print_26_3_meta': 0, 'print_26_3_points': 0, 'print_26_3_scene': 0, 'print_27_0_meta': 0, 'print_27_0_points': 0, 'print_27_0_scene': 0, 'print_27_1_meta': 0, 'print_27_1_points': 0, 'print_27_1_scene': 0, 'print_27_2_meta': 0, 'print_27_2_points': 0, 'print_27_2_scene': 0, 'print_27_3_meta': 0, 'print_27_3_points': 0, 'print_27_3_scene': 0, 'print_28_0_meta': 0, 'print_28_0_points': 0, 'print_28_0_scene': 0, 'print_28_1_meta': 0, 'print_28_1_points': 0, 'print_28_1_scene': 0, 'print_28_2_meta': 0, 'print_28_2_points': 0, 'print_28_2_scene': 0, 'print_28_3_meta': 0, 'print_28_3_points': 0, 'print_28_3_scene': 0, 'print_29_0_meta': 0, 'print_29_0_points': 0, 'print_29_0_scene': 0, 'print_29_1_meta': 0, 'print_29_1_points': 0, 'print_29_1_scene': 0, 'print_29_2_meta': 0, 'print_29_2_points': 0, 'print_29_2_scene': 0, 'print_29_3_meta': 0, 'print_29_3_points': 0, 'print_29_3_scene': 0, 'print_30_0_meta': 0, 'print_30_0_points': 0, 'print_30_0_scene': 0, 'print_30_1_meta': 0, 'print_30_1_points': 0, 'print_30_1_scene': 0, 'print_30_2_meta': 0, 'print_30_2_points': 0, 'print_30_2_scene': 0, 'print_30_3_meta': 0, 'print_30_3_points': 0, 'print_30_3_scene': 0, 'print_31_0_meta': 0, 'print_31_0_points': 0, 'print_31_0_scene': 0, 'print_31_1_meta': 0, 'print_31_1_points': 0, 'print_31_1_scene': 0, 'print_31_2_meta': 0, 'print_31_2_points': 0, 'print_31_2_scene': 0, 'print_31_3_meta': 0, 'print_31_3_points': 0, 'print_31_3_scene': 0, 'print_32_0_meta': 0, 'print_32_0_points': 0, 'print_32_0_scene': 0, 'print_32_1_meta': 0, 'print_32_1_points': 0, 'print_32_1_scene': 0, 'print_32_2_meta': 0, 'print_32_2_points': 0, 'print_32_2_scene': 0, 'print_32_3_meta': 0, 'print_32_3_points': 0, 'print_32_3_scene': 0, 'print_33_0_meta': 0, 'print_33_0_points': 0, 'print_33_0_scene': 0, 'print_33_1_meta': 0, 'print_33_1_points': 0, 'print_33_1_scene': 0, 'print_33_2_meta': 0, 'print_33_2_points': 0, 'print_33_2_scene': 0, 'print_33_3_meta': 0, 'print_33_3_points': 0, 'print_33_3_scene': 0, 'print_34_0_meta': 0, 'print_34_0_points': 0, 'print_34_0_scene': 0, 'print_34_1_meta': 0, 'print_34_1_points': 0, 'print_34_1_scene': 0, 'print_34_2_meta': 0, 'print_34_2_points': 0, 'print_34_2_scene': 0, 'print_34_3_meta': 0, 'print_34_3_points': 0, 'print_34_3_scene': 0, 'print_35_0_meta': 0, 'print_35_0_points': 0, 'print_35_0_scene': 0, 'print_35_1_meta': 0, 'print_35_1_points': 0, 'print_35_1_scene': 0, 'print_35_2_meta': 0, 'print_35_2_points': 0, 'print_35_2_scene': 0, 'print_35_3_meta': 0, 'print_35_3_points': 0, 'print_35_3_scene': 0, 'print_36_0_meta': 0, 'print_36_0_points': 0, 'print_36_0_scene': 0, 'print_36_1_meta': 0, 'print_36_1_points': 0, 'print_36_1_scene': 0, 'print_36_2_meta': 0, 'print_36_2_points': 0, 'print_36_2_scene': 0, 'print_36_3_meta': 0, 'print_36_3_points': 0, 'print_36_3_scene': 0, 'print_37_0_meta': 0, 'print_37_0_points': 0, 'print_37_0_scene': 0, 'print_37_1_meta': 0, 'print_37_1_points': 0, 'print_37_1_scene': 0, 'print_37_2_meta': 0, 'print_37_2_points': 0, 'print_37_2_scene': 0, 'print_37_3_meta': 0, 'print_37_3_points': 0, 'print_37_3_scene': 0, 'print_38_0_meta': 0, 'print_38_0_points': 0, 'print_38_0_scene': 0, 'print_38_1_meta': 0, 'print_38_1_points': 0, 'print_38_1_scene': 0, 'print_38_2_meta': 0, 'print_38_2_points': 0, 'print_38_2_scene': 0, 'print_38_3_meta': 0, 'print_38_3_points': 0, 'print_38_3_scene': 0}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/focus/"
+  },
+  {
+    "id": "FOCUS-04",
+    "purpose": "对焦条从远处移入绿区，比较实际 PL110 截图",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-04",
+    "expected": "鸟的像素显著变化，费用面板不变，不自动记录",
+    "actual": "bird_pixel_difference=1540424.0, panel_unchanged=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/focus/"
+  },
+  {
+    "id": "HAPPY-01",
+    "purpose": "成功后按其他键、保存开心动画、等待结束后恢复",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case HAPPY-01",
+    "expected": "分数和体力只结算一次，不跳天，快照恢复开心动画并正常结束",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 0, 'selection': 0, 'energy': 8, 'day': 1, 'time': 0, 'score': 6, 'seen': 1, 'observations': 1, 'message': 1, 'redraws': 50, 'input_count': 105, 'location': 0, 'alert': 1, 'focus_ticks': 72, 'focus_pos': 26, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 888746748, 'airborne': 0, 'flight_ticks': 8, 'bird_x': 6, 'bird_y': 4294967290, 'camera_x': 1, 'camera_y': 4294967291, 'flight_dx': 4294967294, 'flight_dy': 4294967295, 'region': 0, 'unlocked': 0, 'map_x': 2, 'map_y': 4, 'facing': 2, 'atlas_seen': 1, 'atlas_page': 0, 'region_seen_0': 1, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'region_seen_12': 0, 'cleared_mask': 0, 'journal_return': 7, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 2, 'flight_count': 0, 'earned_badges': 0, 'badge_banner_ticks': 0, 'badge_banner_id': 0, 'sad_ticks': 0, 'flock_ticks': 0, 'world_ticks': 14, 'flush_ticks': 0, 'wild_slot': 0, 'encounter': 0, 'notice': 0, 'start_habitat': 0, 'wardrobe_row': 0, 'gender': 0, 'hair': 0, 'hat': 0, 'shirt': 0, 'pants': 0, 'guide_step': 0, 'reply': 0, 'branch': 0, 'tutorial_page': 0, 'guide_seen': 0, 'tutorial_seen': 1, 'idle_ticks': 31, 'sound_event': 27145, 'audio_off': 0, 'reward_flags': 0, 'filter': 0, 'pin': 0, 'bonus_track': 0, 'pause_return': 0, 'menu_row': 0, 'menu_screen': 0, 'save_request': 0, 'save_result': 0, 'save_slots_0': 0, 'save_slots_1': 0, 'save_slots_2': 0, 'save_slots_3': 0, 'crew': 0, 'game_ticks': 2650, 'cheat_ticks': 0, 'scope': 0, 'sea_day': 0, 'sea_clock': 0, 'sea_count': 0, 'sea_best': 0, 'sea_spawn': 0, 'sea_mark_ticks': 0, 'sea_mark_id': 0, 'sea_gift': 0, 'sea_route': 0, 'sea_event': 0, 'sea_event_clock': 0, 'flock_0_x': 0, 'flock_0_y': 0, 'flock_0_size': 0, 'flock_0_speed': 0, 'flock_0_species': 0, 'flock_0_state': 0, 'flock_1_x': 0, 'flock_1_y': 0, 'flock_1_size': 0, 'flock_1_speed': 0, 'flock_1_species': 0, 'flock_1_state': 0, 'flock_2_x': 0, 'flock_2_y': 0, 'flock_2_size': 0, 'flock_2_speed': 0, 'flock_2_species': 0, 'flock_2_state': 0, 'flock_3_x': 0, 'flock_3_y': 0, 'flock_3_size': 0, 'flock_3_speed': 0, 'flock_3_species': 0, 'flock_3_state': 0, 'flock_4_x': 0, 'flock_4_y': 0, 'flock_4_size': 0, 'flock_4_speed': 0, 'flock_4_species': 0, 'flock_4_state': 0, 'flock_5_x': 0, 'flock_5_y': 0, 'flock_5_size': 0, 'flock_5_speed': 0, 'flock_5_species': 0, 'flock_5_state': 0, 'sea_pan': 0, 'about_gift': 0, 'badge_ping': 1, 'gift_ping': 0, 'finale_ticks': 0, 'reward_return': 0, 'finale_played': 0, 'render_busy': 1, 'render_seq': 674, 'host_clock': 3309, 'sound_queue_0': 0, 'sound_queue_1': 0, 'sound_queue_2': 0, 'sound_queue_3': 0, 'atlas_high': 0, 'restart_return': 0, 'productive_legs': 0, 'energy_earned': 0, 'squad': 0, 'deck_target': 0, 'deck_hold': 0, 'deck_stamps': 0, 'deck_last': 0, 'deck_hint': 0, 'deck_bonus': 0, 'crew_cursor': 0, 'squad_draft': 0, 'album_cursor': 0, 'book_page': 0, 'favorite': 0, 'first_photo': 1, 'best_photo': 1, 'outer_runs': 0, 'season': 2, 'weather': 2, 'trail_mode': 0, 'trail_solved': 0, 'trail_marks': 0, 'trip_marks': 0, 'reminder': 0, 'reminder_map': 0, 'seabird_goal': 0, 'goal_passed': 0, 'photo_flags': 0, 'best_rating': 2, 'wish': 0, 'book_region': 0, 'challenge_slot': 0, 'challenge_done': 0, 'encounter_ticks': 31, 'trip_hits': 0, 'record_count': 2, 'behavior_0': 2, 'behavior_1': 0, 'behavior_2': 0, 'behavior_3': 0, 'behavior_4': 0, 'behavior_5': 0, 'behavior_6': 0, 'behavior_7': 0, 'behavior_8': 0, 'behavior_9': 0, 'behavior_10': 0, 'behavior_11': 0, 'behavior_12': 0, 'behavior_13': 0, 'behavior_14': 0, 'behavior_15': 0, 'behavior_16': 0, 'behavior_17': 0, 'behavior_18': 0, 'behavior_19': 0, 'behavior_20': 0, 'behavior_21': 0, 'behavior_22': 0, 'behavior_23': 0, 'behavior_24': 0, 'behavior_25': 0, 'behavior_26': 0, 'behavior_27': 0, 'behavior_28': 0, 'behavior_29': 0, 'behavior_30': 0, 'behavior_31': 0, 'behavior_32': 0, 'behavior_33': 0, 'behavior_34': 0, 'behavior_35': 0, 'behavior_36': 0, 'behavior_37': 0, 'behavior_38': 0, 'photo_0': 10246, 'photo_1': 0, 'photo_2': 0, 'photo_3': 0, 'photo_4': 0, 'photo_5': 0, 'photo_6': 0, 'photo_7': 0, 'photo_8': 0, 'photo_9': 0, 'photo_10': 0, 'photo_11': 0, 'photo_12': 0, 'photo_13': 0, 'photo_14': 0, 'photo_15': 0, 'photo_16': 0, 'photo_17': 0, 'photo_18': 0, 'photo_19': 0, 'photo_20': 0, 'photo_21': 0, 'photo_22': 0, 'photo_23': 0, 'photo_24': 0, 'photo_25': 0, 'photo_26': 0, 'photo_27': 0, 'photo_28': 0, 'photo_29': 0, 'photo_30': 0, 'photo_31': 0, 'photo_32': 0, 'photo_33': 0, 'photo_34': 0, 'photo_35': 0, 'photo_36': 0, 'photo_37': 0, 'photo_38': 0, 'origin_0': 1, 'origin_1': 0, 'origin_2': 0, 'origin_3': 0, 'origin_4': 0, 'origin_5': 0, 'origin_6': 0, 'origin_7': 0, 'origin_8': 0, 'origin_9': 0, 'origin_10': 0, 'origin_11': 0, 'origin_12': 0, 'origin_13': 0, 'origin_14': 0, 'origin_15': 0, 'origin_16': 0, 'origin_17': 0, 'origin_18': 0, 'origin_19': 0, 'origin_20': 0, 'origin_21': 0, 'origin_22': 0, 'origin_23': 0, 'origin_24': 0, 'origin_25': 0, 'origin_26': 0, 'origin_27': 0, 'origin_28': 0, 'origin_29': 0, 'origin_30': 0, 'origin_31': 0, 'origin_32': 0, 'origin_33': 0, 'origin_34': 0, 'origin_35': 0, 'origin_36': 0, 'origin_37': 0, 'origin_38': 0, 'friends_0': 0, 'friends_1': 0, 'friends_2': 0, 'friends_3': 0, 'friends_4': 0, 'friends_5': 0, 'friends_6': 0, 'friends_7': 0, 'friends_8': 0, 'friends_9': 0, 'friends_10': 0, 'friends_11': 0, 'visits_0': 3, 'visits_1': 0, 'visits_2': 0, 'visits_3': 0, 'visits_4': 0, 'visits_5': 0, 'visits_6': 0, 'visits_7': 0, 'visits_8': 0, 'visits_9': 0, 'visits_10': 0, 'visits_11': 0, 'seasonal_0': 0, 'seasonal_1': 0, 'seasonal_2': 0, 'seasonal_3': 0, 'deck_origin': 0, 'event_points': 0, 'quit_after_save': 0, 'deck_follow': 0, 'plan_gold': 0, 'walk_held': 0, 'walk_repeat': 0, 'photo_mode': 0, 'photo_detail': 0, 'catalogue': 0, 'last_id': 1, 'improved': 3, 'active_pan': 1, 'tracking': 0, 'track_slot': 0, 'track_ticks': 0, 'track_steps': 0, 'track_pan': 0, 'last_meta': 10246, 'last_points': 21647982, 'last_scene': 2111357, 'first_meta': 5126, 'first_points': 21647976, 'first_scene': 13427, 'pinned_meta': 0, 'pinned_points': 0, 'pinned_scene': 0, 'first_context_0': 5126, 'first_context_1': 0, 'first_context_2': 0, 'first_context_3': 0, 'first_context_4': 0, 'first_context_5': 0, 'first_context_6': 0, 'first_context_7': 0, 'first_context_8': 0, 'first_context_9': 0, 'first_context_10': 0, 'first_context_11': 0, 'first_context_12': 0, 'first_context_13': 0, 'first_context_14': 0, 'first_context_15': 0, 'first_context_16': 0, 'first_context_17': 0, 'first_context_18': 0, 'first_context_19': 0, 'first_context_20': 0, 'first_context_21': 0, 'first_context_22': 0, 'first_context_23': 0, 'first_context_24': 0, 'first_context_25': 0, 'first_context_26': 0, 'first_context_27': 0, 'first_context_28': 0, 'first_context_29': 0, 'first_context_30': 0, 'first_context_31': 0, 'first_context_32': 0, 'first_context_33': 0, 'first_context_34': 0, 'first_context_35': 0, 'first_context_36': 0, 'first_context_37': 0, 'first_context_38': 0, 'print_0_0_meta': 0, 'print_0_0_points': 0, 'print_0_0_scene': 0, 'print_0_1_meta': 10246, 'print_0_1_points': 21647982, 'print_0_1_scene': 2111357, 'print_0_2_meta': 0, 'print_0_2_points': 0, 'print_0_2_scene': 0, 'print_0_3_meta': 0, 'print_0_3_points': 0, 'print_0_3_scene': 0, 'print_1_0_meta': 0, 'print_1_0_points': 0, 'print_1_0_scene': 0, 'print_1_1_meta': 0, 'print_1_1_points': 0, 'print_1_1_scene': 0, 'print_1_2_meta': 0, 'print_1_2_points': 0, 'print_1_2_scene': 0, 'print_1_3_meta': 0, 'print_1_3_points': 0, 'print_1_3_scene': 0, 'print_2_0_meta': 0, 'print_2_0_points': 0, 'print_2_0_scene': 0, 'print_2_1_meta': 0, 'print_2_1_points': 0, 'print_2_1_scene': 0, 'print_2_2_meta': 0, 'print_2_2_points': 0, 'print_2_2_scene': 0, 'print_2_3_meta': 0, 'print_2_3_points': 0, 'print_2_3_scene': 0, 'print_3_0_meta': 0, 'print_3_0_points': 0, 'print_3_0_scene': 0, 'print_3_1_meta': 0, 'print_3_1_points': 0, 'print_3_1_scene': 0, 'print_3_2_meta': 0, 'print_3_2_points': 0, 'print_3_2_scene': 0, 'print_3_3_meta': 0, 'print_3_3_points': 0, 'print_3_3_scene': 0, 'print_4_0_meta': 0, 'print_4_0_points': 0, 'print_4_0_scene': 0, 'print_4_1_meta': 0, 'print_4_1_points': 0, 'print_4_1_scene': 0, 'print_4_2_meta': 0, 'print_4_2_points': 0, 'print_4_2_scene': 0, 'print_4_3_meta': 0, 'print_4_3_points': 0, 'print_4_3_scene': 0, 'print_5_0_meta': 0, 'print_5_0_points': 0, 'print_5_0_scene': 0, 'print_5_1_meta': 0, 'print_5_1_points': 0, 'print_5_1_scene': 0, 'print_5_2_meta': 0, 'print_5_2_points': 0, 'print_5_2_scene': 0, 'print_5_3_meta': 0, 'print_5_3_points': 0, 'print_5_3_scene': 0, 'print_6_0_meta': 0, 'print_6_0_points': 0, 'print_6_0_scene': 0, 'print_6_1_meta': 0, 'print_6_1_points': 0, 'print_6_1_scene': 0, 'print_6_2_meta': 0, 'print_6_2_points': 0, 'print_6_2_scene': 0, 'print_6_3_meta': 0, 'print_6_3_points': 0, 'print_6_3_scene': 0, 'print_7_0_meta': 0, 'print_7_0_points': 0, 'print_7_0_scene': 0, 'print_7_1_meta': 0, 'print_7_1_points': 0, 'print_7_1_scene': 0, 'print_7_2_meta': 0, 'print_7_2_points': 0, 'print_7_2_scene': 0, 'print_7_3_meta': 0, 'print_7_3_points': 0, 'print_7_3_scene': 0, 'print_8_0_meta': 0, 'print_8_0_points': 0, 'print_8_0_scene': 0, 'print_8_1_meta': 0, 'print_8_1_points': 0, 'print_8_1_scene': 0, 'print_8_2_meta': 0, 'print_8_2_points': 0, 'print_8_2_scene': 0, 'print_8_3_meta': 0, 'print_8_3_points': 0, 'print_8_3_scene': 0, 'print_9_0_meta': 0, 'print_9_0_points': 0, 'print_9_0_scene': 0, 'print_9_1_meta': 0, 'print_9_1_points': 0, 'print_9_1_scene': 0, 'print_9_2_meta': 0, 'print_9_2_points': 0, 'print_9_2_scene': 0, 'print_9_3_meta': 0, 'print_9_3_points': 0, 'print_9_3_scene': 0, 'print_10_0_meta': 0, 'print_10_0_points': 0, 'print_10_0_scene': 0, 'print_10_1_meta': 0, 'print_10_1_points': 0, 'print_10_1_scene': 0, 'print_10_2_meta': 0, 'print_10_2_points': 0, 'print_10_2_scene': 0, 'print_10_3_meta': 0, 'print_10_3_points': 0, 'print_10_3_scene': 0, 'print_11_0_meta': 0, 'print_11_0_points': 0, 'print_11_0_scene': 0, 'print_11_1_meta': 0, 'print_11_1_points': 0, 'print_11_1_scene': 0, 'print_11_2_meta': 0, 'print_11_2_points': 0, 'print_11_2_scene': 0, 'print_11_3_meta': 0, 'print_11_3_points': 0, 'print_11_3_scene': 0, 'print_12_0_meta': 0, 'print_12_0_points': 0, 'print_12_0_scene': 0, 'print_12_1_meta': 0, 'print_12_1_points': 0, 'print_12_1_scene': 0, 'print_12_2_meta': 0, 'print_12_2_points': 0, 'print_12_2_scene': 0, 'print_12_3_meta': 0, 'print_12_3_points': 0, 'print_12_3_scene': 0, 'print_13_0_meta': 0, 'print_13_0_points': 0, 'print_13_0_scene': 0, 'print_13_1_meta': 0, 'print_13_1_points': 0, 'print_13_1_scene': 0, 'print_13_2_meta': 0, 'print_13_2_points': 0, 'print_13_2_scene': 0, 'print_13_3_meta': 0, 'print_13_3_points': 0, 'print_13_3_scene': 0, 'print_14_0_meta': 0, 'print_14_0_points': 0, 'print_14_0_scene': 0, 'print_14_1_meta': 0, 'print_14_1_points': 0, 'print_14_1_scene': 0, 'print_14_2_meta': 0, 'print_14_2_points': 0, 'print_14_2_scene': 0, 'print_14_3_meta': 0, 'print_14_3_points': 0, 'print_14_3_scene': 0, 'print_15_0_meta': 0, 'print_15_0_points': 0, 'print_15_0_scene': 0, 'print_15_1_meta': 0, 'print_15_1_points': 0, 'print_15_1_scene': 0, 'print_15_2_meta': 0, 'print_15_2_points': 0, 'print_15_2_scene': 0, 'print_15_3_meta': 0, 'print_15_3_points': 0, 'print_15_3_scene': 0, 'print_16_0_meta': 0, 'print_16_0_points': 0, 'print_16_0_scene': 0, 'print_16_1_meta': 0, 'print_16_1_points': 0, 'print_16_1_scene': 0, 'print_16_2_meta': 0, 'print_16_2_points': 0, 'print_16_2_scene': 0, 'print_16_3_meta': 0, 'print_16_3_points': 0, 'print_16_3_scene': 0, 'print_17_0_meta': 0, 'print_17_0_points': 0, 'print_17_0_scene': 0, 'print_17_1_meta': 0, 'print_17_1_points': 0, 'print_17_1_scene': 0, 'print_17_2_meta': 0, 'print_17_2_points': 0, 'print_17_2_scene': 0, 'print_17_3_meta': 0, 'print_17_3_points': 0, 'print_17_3_scene': 0, 'print_18_0_meta': 0, 'print_18_0_points': 0, 'print_18_0_scene': 0, 'print_18_1_meta': 0, 'print_18_1_points': 0, 'print_18_1_scene': 0, 'print_18_2_meta': 0, 'print_18_2_points': 0, 'print_18_2_scene': 0, 'print_18_3_meta': 0, 'print_18_3_points': 0, 'print_18_3_scene': 0, 'print_19_0_meta': 0, 'print_19_0_points': 0, 'print_19_0_scene': 0, 'print_19_1_meta': 0, 'print_19_1_points': 0, 'print_19_1_scene': 0, 'print_19_2_meta': 0, 'print_19_2_points': 0, 'print_19_2_scene': 0, 'print_19_3_meta': 0, 'print_19_3_points': 0, 'print_19_3_scene': 0, 'print_20_0_meta': 0, 'print_20_0_points': 0, 'print_20_0_scene': 0, 'print_20_1_meta': 0, 'print_20_1_points': 0, 'print_20_1_scene': 0, 'print_20_2_meta': 0, 'print_20_2_points': 0, 'print_20_2_scene': 0, 'print_20_3_meta': 0, 'print_20_3_points': 0, 'print_20_3_scene': 0, 'print_21_0_meta': 0, 'print_21_0_points': 0, 'print_21_0_scene': 0, 'print_21_1_meta': 0, 'print_21_1_points': 0, 'print_21_1_scene': 0, 'print_21_2_meta': 0, 'print_21_2_points': 0, 'print_21_2_scene': 0, 'print_21_3_meta': 0, 'print_21_3_points': 0, 'print_21_3_scene': 0, 'print_22_0_meta': 0, 'print_22_0_points': 0, 'print_22_0_scene': 0, 'print_22_1_meta': 0, 'print_22_1_points': 0, 'print_22_1_scene': 0, 'print_22_2_meta': 0, 'print_22_2_points': 0, 'print_22_2_scene': 0, 'print_22_3_meta': 0, 'print_22_3_points': 0, 'print_22_3_scene': 0, 'print_23_0_meta': 0, 'print_23_0_points': 0, 'print_23_0_scene': 0, 'print_23_1_meta': 0, 'print_23_1_points': 0, 'print_23_1_scene': 0, 'print_23_2_meta': 0, 'print_23_2_points': 0, 'print_23_2_scene': 0, 'print_23_3_meta': 0, 'print_23_3_points': 0, 'print_23_3_scene': 0, 'print_24_0_meta': 0, 'print_24_0_points': 0, 'print_24_0_scene': 0, 'print_24_1_meta': 0, 'print_24_1_points': 0, 'print_24_1_scene': 0, 'print_24_2_meta': 0, 'print_24_2_points': 0, 'print_24_2_scene': 0, 'print_24_3_meta': 0, 'print_24_3_points': 0, 'print_24_3_scene': 0, 'print_25_0_meta': 0, 'print_25_0_points': 0, 'print_25_0_scene': 0, 'print_25_1_meta': 0, 'print_25_1_points': 0, 'print_25_1_scene': 0, 'print_25_2_meta': 0, 'print_25_2_points': 0, 'print_25_2_scene': 0, 'print_25_3_meta': 0, 'print_25_3_points': 0, 'print_25_3_scene': 0, 'print_26_0_meta': 0, 'print_26_0_points': 0, 'print_26_0_scene': 0, 'print_26_1_meta': 0, 'print_26_1_points': 0, 'print_26_1_scene': 0, 'print_26_2_meta': 0, 'print_26_2_points': 0, 'print_26_2_scene': 0, 'print_26_3_meta': 0, 'print_26_3_points': 0, 'print_26_3_scene': 0, 'print_27_0_meta': 0, 'print_27_0_points': 0, 'print_27_0_scene': 0, 'print_27_1_meta': 0, 'print_27_1_points': 0, 'print_27_1_scene': 0, 'print_27_2_meta': 0, 'print_27_2_points': 0, 'print_27_2_scene': 0, 'print_27_3_meta': 0, 'print_27_3_points': 0, 'print_27_3_scene': 0, 'print_28_0_meta': 0, 'print_28_0_points': 0, 'print_28_0_scene': 0, 'print_28_1_meta': 0, 'print_28_1_points': 0, 'print_28_1_scene': 0, 'print_28_2_meta': 0, 'print_28_2_points': 0, 'print_28_2_scene': 0, 'print_28_3_meta': 0, 'print_28_3_points': 0, 'print_28_3_scene': 0, 'print_29_0_meta': 0, 'print_29_0_points': 0, 'print_29_0_scene': 0, 'print_29_1_meta': 0, 'print_29_1_points': 0, 'print_29_1_scene': 0, 'print_29_2_meta': 0, 'print_29_2_points': 0, 'print_29_2_scene': 0, 'print_29_3_meta': 0, 'print_29_3_points': 0, 'print_29_3_scene': 0, 'print_30_0_meta': 0, 'print_30_0_points': 0, 'print_30_0_scene': 0, 'print_30_1_meta': 0, 'print_30_1_points': 0, 'print_30_1_scene': 0, 'print_30_2_meta': 0, 'print_30_2_points': 0, 'print_30_2_scene': 0, 'print_30_3_meta': 0, 'print_30_3_points': 0, 'print_30_3_scene': 0, 'print_31_0_meta': 0, 'print_31_0_points': 0, 'print_31_0_scene': 0, 'print_31_1_meta': 0, 'print_31_1_points': 0, 'print_31_1_scene': 0, 'print_31_2_meta': 0, 'print_31_2_points': 0, 'print_31_2_scene': 0, 'print_31_3_meta': 0, 'print_31_3_points': 0, 'print_31_3_scene': 0, 'print_32_0_meta': 0, 'print_32_0_points': 0, 'print_32_0_scene': 0, 'print_32_1_meta': 0, 'print_32_1_points': 0, 'print_32_1_scene': 0, 'print_32_2_meta': 0, 'print_32_2_points': 0, 'print_32_2_scene': 0, 'print_32_3_meta': 0, 'print_32_3_points': 0, 'print_32_3_scene': 0, 'print_33_0_meta': 0, 'print_33_0_points': 0, 'print_33_0_scene': 0, 'print_33_1_meta': 0, 'print_33_1_points': 0, 'print_33_1_scene': 0, 'print_33_2_meta': 0, 'print_33_2_points': 0, 'print_33_2_scene': 0, 'print_33_3_meta': 0, 'print_33_3_points': 0, 'print_33_3_scene': 0, 'print_34_0_meta': 0, 'print_34_0_points': 0, 'print_34_0_scene': 0, 'print_34_1_meta': 0, 'print_34_1_points': 0, 'print_34_1_scene': 0, 'print_34_2_meta': 0, 'print_34_2_points': 0, 'print_34_2_scene': 0, 'print_34_3_meta': 0, 'print_34_3_points': 0, 'print_34_3_scene': 0, 'print_35_0_meta': 0, 'print_35_0_points': 0, 'print_35_0_scene': 0, 'print_35_1_meta': 0, 'print_35_1_points': 0, 'print_35_1_scene': 0, 'print_35_2_meta': 0, 'print_35_2_points': 0, 'print_35_2_scene': 0, 'print_35_3_meta': 0, 'print_35_3_points': 0, 'print_35_3_scene': 0, 'print_36_0_meta': 0, 'print_36_0_points': 0, 'print_36_0_scene': 0, 'print_36_1_meta': 0, 'print_36_1_points': 0, 'print_36_1_scene': 0, 'print_36_2_meta': 0, 'print_36_2_points': 0, 'print_36_2_scene': 0, 'print_36_3_meta': 0, 'print_36_3_points': 0, 'print_36_3_scene': 0, 'print_37_0_meta': 0, 'print_37_0_points': 0, 'print_37_0_scene': 0, 'print_37_1_meta': 0, 'print_37_1_points': 0, 'print_37_1_scene': 0, 'print_37_2_meta': 0, 'print_37_2_points': 0, 'print_37_2_scene': 0, 'print_37_3_meta': 0, 'print_37_3_points': 0, 'print_37_3_scene': 0, 'print_38_0_meta': 0, 'print_38_0_points': 0, 'print_38_0_scene': 0, 'print_38_1_meta': 0, 'print_38_1_points': 0, 'print_38_1_scene': 0, 'print_38_2_meta': 0, 'print_38_2_points': 0, 'print_38_2_scene': 0, 'print_38_3_meta': 0, 'print_38_3_points': 0, 'print_38_3_scene': 0}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/focus/"
+  },
+  {
+    "id": "MAP-01",
+    "purpose": "从标题走到南汇观鸟人身旁，交谈，翻图鉴，再返回地图",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MAP-01",
+    "expected": "人物位置、对话、页码和返回地点正确",
+    "actual": "player 2,4 -> 3,4; region 0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/map/"
+  },
+  {
+    "id": "GUIDE-01",
+    "purpose": "标题进入换装，逐行更换发型、遮阳帽、上衣和裤子；看完手册两页；走到向导旁完成六回合对话，方向键选择第二个回复，谈完进入调查",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GUIDE-01",
+    "expected": "换装选择生效，手册页码前进后退，对话从第 1 回合走到第 6 回合，回复与分支记录正确，调查页自动定位到白鹭；整个流程音效计数持续增长",
+    "actual": "outfit=1,1,2,1; talk=0; field=1,1; effects=0->20",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/onboarding/"
+  },
+  {
+    "id": "SAVE-01",
+    "purpose": "Esc 打开暂停菜单，存到第 3 个存档位，再读取并继续",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-01",
+    "expected": "存档位标记为已用，读档后分数、体力和记录与保存前一致",
+    "actual": "score=0->0; slot2=0x80010000",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/save_menu/"
+  },
+  {
+    "id": "SAVE-02",
+    "purpose": "暂停菜单选择回到标题并按 Enter 放弃本次进度",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-02",
+    "expected": "ROM 重启到标题，分数与记录清零",
+    "actual": "0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/save_menu/"
+  },
+  {
+    "id": "FLIGHT-01",
+    "purpose": "在飞鸟尚未入框时试拍，再用方向键追鸟，框绿后锁定并命中快门",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FLIGHT-01",
+    "expected": "入框前无法拍成，锁定后鸟继续移动，最终只结算一次",
+    "actual": "framed at 168,42; score=6, energy=8",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/flight/"
+  },
+  {
+    "id": "TRACK-01",
+    "purpose": "第一天锁定白鹭，F5 保存，等待超时，再用 F9 恢复并拍成",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRACK-01",
+    "expected": "锁定免费，超时扣 1，恢复原追焦进度后按正常费用拍成",
+    "actual": "track_left=83, escaped_energy=8, restored_left=82, success_energy=6",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/field_assignment/"
+  },
+  {
+    "id": "ASSIGN-01",
+    "purpose": "拍当天指定白鹭，整次零失误，最终快门命中两格金区，随后再次尝试记录",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ASSIGN-01",
+    "expected": "第一天印章只记一次，8 分，余 6 体力",
+    "actual": "stamps=1, score=8, seen=16",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/field_assignment/"
+  },
+  {
+    "id": "ASSIST-01",
+    "purpose": "在成就册逐个输入十二键秘籍，旅行后再输入一次",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ASSIST-01",
+    "expected": "自由旅行开启后可越过进度，关闭后回到已开放范围，过程中不凭空增加成就或通关记录",
+    "actual": "0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/exploration/"
+  },
+  {
+    "id": "REGION-AUDIO-01",
+    "purpose": "同区换站，跨其余三区，静音后恢复快照",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case REGION-AUDIO-01",
+    "expected": "依次为 1/2/3/4，区内不重启，恢复到曲目 2 且静音进度冻结",
+    "actual": "[1, 2, 3, 4]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/exploration/"
+  },
+  {
+    "id": "AUDIO-08",
+    "purpose": "关闭音效，依次访问标题、辽宁及其收音机、南汇、福建、四川和码头，比对 PL041 录音与七首原曲",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-08",
+    "expected": "左右通道相同，每首 16 个不同时间的 512 采样块至少 12 个与对应曲目匹配，指令和音频持续推进",
+    "actual": "512-sample matches per track (16 blocks each)={0: 16, 4: 16, 6: 16, 1: 16, 2: 16, 3: 16, 5: 16}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/score_identity/"
+  },
+  {
+    "id": "SNAP-07",
+    "purpose": "在向导第二种回复上快照，改选并静音后读取，再完成对话",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-07",
+    "expected": "恢复选择页和第二种回复，音乐与音效仍关闭，推荐白鹭且尚未拍摄",
+    "actual": "page=2, reply=1, mute=3, target=4",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/bookmarks/"
+  },
+  {
+    "id": "SNAP-08",
+    "purpose": "从调查暂停进入换装，改发型并快照，再换发型及音效开关，读回后逐层退出",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-08",
+    "expected": "恢复发型与换装行，保留当前音效开关，退出后调查仍有 9 点体力且没有多记照片",
+    "actual": "row=1, hair=1->2->1, mute=1, phase=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/bookmarks/"
+  },
+  {
+    "id": "RES-02",
+    "purpose": "同一临时 RAM 重复启动、短文件、目录及缺失路径，再模拟 QEMU 启动失败",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case RES-02",
+    "expected": "六次拒绝，短文件不变，原实例继续接收按键和播放音乐，释放锁后正常重启",
+    "actual": "rejected=6, short file intact=True, owner audio=23054->44975, reopened=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/launch/"
+  },
+  {
+    "id": "IMPORT-07",
+    "purpose": "在临时旧档中制造跨槽覆盖、请求字截断和槽号不符，从封面逐个读档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-07",
+    "expected": "仅首槽可导入，后三槽拒绝，旧档四槽字节和正常进度保持正确",
+    "actual": "slots=[1, 3, 3, 3], recovered atlas=1690, original bank unchanged=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/legacy_edges/"
+  },
+  {
+    "id": "PERSIST-02",
+    "purpose": "用游戏菜单存满四槽，在覆盖确认前、写入中点及提交后分别关闭并重启 QEMU",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PERSIST-02",
+    "expected": "确认前四槽不变，半写槽被拒绝，其余三槽逐字节不变，修复后重启可恢复新生境",
+    "actual": "watchpoint=0x10c0000, stop=debug, interrupted=[2147549184, 3, 2147549184, 2147549184], unaffected=3/3, reloaded habitat=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/interrupted_save/"
+  },
+  {
+    "id": "IMPORT-06",
+    "purpose": "分别导入两版手记存档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-06",
+    "expected": "继承照片、收藏、队伍、四季和赴约，补回交谈和礼物，清除临时操作状态",
+    "actual": "{'friends_0': 7, 'friends_1': 2, 'squad': 30, 'favorite': 1, 'first_photo': 1, 'best_photo': 1, 'photo_0': 15, 'behavior_0': 8, 'origin_0': 1, 'visits_0': 2, 'seasonal_0': 1, 'record_count': 1, 'trail_mode': 1}, second controls=[0, 0, 0]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/menu/"
+  },
+  {
+    "id": "TRACK-03",
+    "purpose": "标题读档和码头组队的临时页面音乐",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRACK-03",
+    "expected": "打开和返回曲号保持 0 或 5，切换数不增加",
+    "actual": "title=[(0, 0), (0, 0), (0, 0)] port=[(5, 2), (5, 2), (5, 2)]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/menu/"
+  },
+  {
+    "id": "INPUT-06",
+    "purpose": "P、M、F5、F9、F10 连续按下再释放",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-06",
+    "expected": "每次长按只执行一次，松开再按可再次执行",
+    "actual": "{'p': (1, 2), 'm': (1, 2), 'f5': (1, 2), 'f9': (1, 2), 'f10': (1, 2)}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/menu/"
+  },
+  {
+    "id": "GUIDE-05",
+    "purpose": "南汇拍过欧亚鸲后找向导约拍，提前拍摄",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GUIDE-05",
+    "expected": "候补为白头鹎，黎明拍摄不会冒领奖励，可重新预约",
+    "actual": "slot=2 seen=3 friends=1 flags=4",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/quit/"
+  },
+  {
+    "id": "SAFE-05",
+    "purpose": "拍摄后取消退出，再保存退出并重启读档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAFE-05",
+    "expected": "取消保留两次拍摄，重启后恢复分数、相片和调查进度",
+    "actual": "{'score': (10, 10), 'seen': (3, 3), 'energy': (5, 5), 'photo_0': (6, 6), 'record_count': (2, 2)}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/quit/"
+  },
+  {
+    "id": "BOOK-03",
+    "purpose": "首拍后在手记置顶，逐页浏览，开启循声，保存并重启加载。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOOK-03",
+    "expected": "五页画面不同，照片、置顶和模式持久化。",
+    "actual": "pages=5, print=6, favorite=1, trail=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/prints/"
+  },
+  {
+    "id": "SAFE-03",
+    "purpose": "从封面取消读档，再读有效槽，尝试重复 A、B 取消和 Enter 覆盖。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAFE-03",
+    "expected": "整槽取消前后字节一致，只有确认后能写入。",
+    "actual": "title returned, A twice blocked, unchanged=True, Enter accepted",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/prints/"
+  },
+  {
+    "id": "TRAIL-02",
+    "purpose": "读回循声存档，选择未拍鸟，尝试直接按 A，再校准方向。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRAIL-02",
+    "expected": "初始不能跳过，移动后可观察。",
+    "actual": "phase=4, solved=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/prints/"
+  },
+  {
+    "id": "CREW-02",
+    "purpose": "导入前版 ROM 的 12 名签约者样本，三页名册，替换首位后登船。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CREW-02",
+    "expected": "12 人保留，四人掩码 30，无伪造照片。",
+    "actual": "pages=3, crew=4095, squad=30, prints=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/team/"
+  },
+  {
+    "id": "PERCH-03",
+    "purpose": "南汇码头向右走到 10,1，等待惊飞后逐像素比对标题。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PERCH-03",
+    "expected": "前 16 行一致，惊飞计时已启动。",
+    "actual": "same=True, flight timer=1678",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/clocks/"
+  },
+  {
+    "id": "CLOCK-01",
+    "purpose": "第一航段三次 F5，等 2.1 秒后 F9，按恢复实际耗时校正。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CLOCK-01",
+    "expected": "无旧时钟追赶，每次偏差小于 24 步。",
+    "actual": "saved, later, restored, excess=[(84, 211, 92, -4.1), (96, 222, 104, -4.1), (108, 234, 115, -5.2)]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/clocks/"
+  },
+  {
+    "id": "VOYAGE-05",
+    "purpose": "跳至第三航段保存，结算另存，读取第三航段。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-05",
+    "expected": "摘要为第三段与已结算，读回仍为第三段。",
+    "actual": "day=3, report=15, loaded=3",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/clocks/"
+  },
+  {
+    "id": "INPUT-03",
+    "purpose": "注入未映射键（f13/sysrq/kp_comma/f24）",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-03",
+    "expected": "`input_count` 不变、phase 不变、fault=0",
+    "actual": "input_count 5->5",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/input_edges/"
+  },
+  {
+    "id": "INPUT-04",
+    "purpose": "25 个按键快速交替后等待释放",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-04",
+    "expected": "虚拟机继续执行，队列清空、无残留按键或故障",
+    "actual": "phase=10 ins_delta=9662157",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/input_edges/"
+  },
+  {
+    "id": "PAUSE-01",
+    "purpose": "Esc 连续 8 次往返暂停",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PAUSE-01",
+    "expected": "phase 13↔1，trackpos 单调不减，fault=0",
+    "actual": "trackpos=[42787, 42787, 64723, 64723, 86905, 86905, 108838, 108838]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/pause_edges/"
+  },
+  {
+    "id": "AUDIO-05",
+    "purpose": "P 静音 1.2 s 后恢复，各录 1.2 s",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-05",
+    "expected": "静音窗口录音 RMS<5；恢复后 RMS>200，playing 回到 1",
+    "actual": "rms muted=0.0 loud=2201.0; playing back at 1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/audio_edges/"
+  },
+  {
+    "id": "TRACK-02",
+    "purpose": "测试模式远行 3/6/0 号省",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRACK-02",
+    "expected": "track 依次为 2/3/1",
+    "actual": "tracks={3: 2, 6: 3, 0: 1}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/track_edges/"
+  },
+  {
+    "id": "SAVE-03",
+    "purpose": "空槽读档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-03",
+    "expected": "拒绝载入，分数、体力和记录不变，返回暂停菜单后清除读档错误",
+    "actual": "error=1->0 screen=2 score=0->0 energy=9->9",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/save_edges/"
+  },
+  {
+    "id": "GUIDE-02",
+    "purpose": "首次走图自动读手册，之后用 Enter 开关成就页 5 次",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GUIDE-02",
+    "expected": "每次 B 都回地图，fault=0",
+    "actual": "cycles=5 phase=7",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/guide_edges/"
+  },
+  {
+    "id": "RESET-01",
+    "purpose": "连续两次退回标题再开新档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case RESET-01",
+    "expected": "分数归零、phase=0、无 fault",
+    "actual": "phase=0 score=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/reset_edges/"
+  },
+  {
+    "id": "RES-01",
+    "purpose": "边连按键边远行两次",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case RES-01",
+    "expected": "loops 增长、kq=0、iq=0、fault=0",
+    "actual": "loops 3735->24148 kq=0 iq=0 phase=7",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/resource_storm/"
+  },
+  {
+    "id": "AUDIO-03",
+    "purpose": "暂停菜单反复切换 MUSIC 并核对驱动",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-03",
+    "expected": "静音位依次为 1/0/1/0，实际播放开关同步且无故障",
+    "actual": "audio_off=[1, 0, 1] settle=[0.0, 0.55, 0.75]s fault=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/audio_toggle/"
+  },
+  {
+    "id": "SAVE-04",
+    "purpose": "同一存档连续读两次（真实读档路径）",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-04",
+    "expected": "两次状态完全一致，槽位仍标记已用，无故障",
+    "actual": "slot2=0x80010000 score=0/0 energy=9/9 seen=0/0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/save_repeat/"
+  },
+  {
+    "id": "SOAK-01",
+    "purpose": "240 次伪随机按键后回图（含反复进出页面）",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SOAK-01",
+    "expected": "内核不卡死、按键/中断队列清零、指令持续增长",
+    "actual": "elapsed=60.9s phase=7 ins=3657948->124804457 kq=0 iq=0 fault=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/soak/"
+  },
+  {
+    "id": "MIX-01",
+    "purpose": "在暂停页交替按 P、M、P、M",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MIX-01",
+    "expected": "菜单静音位依次为 1/3/2/0，音乐最终开启",
+    "actual": "audio_off=[1, 3, 2, 0], playing=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/switches/"
+  },
+  {
+    "id": "MIX-02",
+    "purpose": "只关闭音效后移动三行，再打开并反向移动",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MIX-02",
+    "expected": "关闭时音效计数冻结，开启后增长，音乐采样持续增长",
+    "actual": "effects=[5, 5, 8], audio=[111270, 133251, 155335]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/switches/"
+  },
+  {
+    "id": "SNAP-05",
+    "purpose": "冷启动时按 F9",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-05",
+    "expected": "串口报告 EMPTY，仍处标题，无快照或故障",
+    "actual": "phase=0, snapshot=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/utilities/"
+  },
+  {
+    "id": "HUD-01",
+    "purpose": "在场景中按两次 F10，截取 PL110 下方监视栏",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case HUD-01",
+    "expected": "监视栏出现再完全消失，游戏仍在调查阶段",
+    "actual": "changed_bbox=(2, 3, 541, 10), restored=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/utilities/"
+  },
+  {
+    "id": "INPUT-05",
+    "purpose": "同时按 A/Z、B/X、Tab/右 Shift、两种 Enter，逐个释放",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-05",
+    "expected": "松开第一个键后的掩码为 1/2/4/8，全部松开后归零",
+    "actual": "held masks=[1, 2, 4, 8], released=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/utilities/"
+  },
+  {
+    "id": "PERSIST-01",
+    "purpose": "四个不同调查状态依次写入四槽，关闭 QEMU，重启后逆序读取",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PERSIST-01",
+    "expected": "空白启动无伪存档，四组状态与摘要持久且互不覆盖，临时快照消失",
+    "actual": "saved={0: (0, 0, 1, 6, 1, 8, 1, 1), 1: (1, 0, 1, 6, 1, 8, 1, 1), 2: (1, 0, 2, 6, 1, 9, 1, 1), 3: (1, 1, 2, 6, 1, 9, 1, 1)}, loaded={3: (1, 1, 2, 6, 1, 9, 1, 1), 2: (1, 0, 2, 6, 1, 9, 1, 1), 1: (1, 0, 1, 6, 1, 8, 1, 1), 0: (0, 0, 1, 6, 1, 8, 1, 1)}, summary=[2153840641, 2153840641, 2153906177, 2153906177], snapshot=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/persistence/"
+  },
+  {
+    "id": "PAGES-01",
+    "purpose": "从封面领取火尾绿鹛，重复打开 ABOUT，再由暂停菜单查看收藏",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PAGES-01",
+    "expected": "仅首次弹出奖励卡，重复查看保留唯一礼物，退出返回暂停菜单",
+    "actual": "gift=1, slot=12, return=13",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/pages/"
+  },
+  {
+    "id": "PAGES-02",
+    "purpose": "路线册连续上下各翻 8 次，逐帧检查标题和光标",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PAGES-02",
+    "expected": "16 个目标行正确且标题区域稳定，光标区域有变化",
+    "actual": "[1, 2, 3, 4, 5, 6, 7, 8, 7, 6, 5, 4, 3, 2, 1, 0]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/routes/"
+  },
+  {
+    "id": "VOYAGE-01",
+    "purpose": "经南汇码头登船，采样 3 秒并向左右平移",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-01",
+    "expected": "曲目 5，计时约 60 tick/s，左右方向改变镜筒位置",
+    "actual": "180 ticks / 3.000s, pan=[42, 0], track=5",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/sea/"
+  },
+  {
+    "id": "VOYAGE-02",
+    "purpose": "海面暂停后继续，跳过前两场，让夜场自然结束",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-02",
+    "expected": "暂停时计时冻结，第三场自动进入结算，零记录无船铃和航程成就，无虚拟机故障",
+    "actual": "paused=257, night=14.75s, phase=2, badges=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/sea/"
+  },
+  {
+    "id": "LOOP-01",
+    "purpose": "使用实际 PL041 录音，等待同一首曲目自然经过循环点",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LOOP-01",
+    "expected": "曲目不切换、播放位置回绕，跨界声音有效且游戏响应按键",
+    "actual": "pos=373326->14463, RMS=1993.6, switches=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/loop/"
+  },
+  {
+    "id": "PICK-01",
+    "purpose": "选中上海访客，再浏览湿地和返回，截取同一鸟像区域",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PICK-01",
+    "expected": "选到斑嘴鸭时鸟像改变，返回访客时恢复且分数未变",
+    "actual": "changed pixels=47916/47916, score=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/pick/"
+  },
+  {
+    "id": "CASE-01",
+    "purpose": "正常拍成南汇三种鸟、完成八轮告别、关闭礼物卡，从暂停页和图鉴找回赠礼并试戴",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CASE-01",
+    "expected": "潮汐胸针只授予一次，无需移动即可返回地图，胸针可以摘戴",
+    "actual": "{'flags': 1, 'pin': 1, 'restored_pixels': 0.99}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/reward/"
+  },
+  {
+    "id": "MIX-03",
+    "purpose": "暂停页关闭音乐，测静音、三次移动选项、同时关闭音效并重复移动的声卡输出",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MIX-03",
+    "expected": "两段安静窗口 RMS 小于 5，独立音效 RMS 大于 40，背景曲位置不动",
+    "actual": "RMS=0.00, 943.21, 0.00, trackpos=42967->42967",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/fx_wave/"
+  },
+  {
+    "id": "PAGES-03",
+    "purpose": "从南汇按 Tab 打开图鉴，翻至第七页并回绕，再用 Enter 打开成就翻至第五页并回绕",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PAGES-03",
+    "expected": "画面区分图鉴七页、成就五页，正反向回绕时页号与起始画面一致",
+    "actual": "frame hashes={'atlas_page': ['ce5052289', 'bf5d4261d', 'bd8a04939', 'd0f712f49', 'c8024ba17', '17da094c8', '7354fc61f'], 'badge_page': ['7f34bcffa', '314726e3e', 'beef86a04', 'afc4edb80', '7debc2fbe']}, both wraps identical",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/last_pages/"
+  },
+  {
+    "id": "IMPORT-01",
+    "purpose": "用合成 v2、损坏 v2、未知版本和空槽启动，进入读档页",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-01",
+    "expected": "四行分别显示可导入、损坏、其他版本和空白",
+    "actual": "v2/damaged/foreign/empty=[1, 3, 4, 0]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/import/"
+  },
+  {
+    "id": "IMPORT-02",
+    "purpose": "取消旧档导入再确认，检查应用状态",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-02",
+    "expected": "收藏、衣服、解锁保留，旧鸟位按身份过滤，恢复到地图且单程清零",
+    "actual": "{'phase': 7, 'region': 1, 'unlocked': 2, 'reward_flags': 3, 'pin': 1, 'atlas_seen': 1690, 'clean_count': 8, 'flight_count': 4, 'day': 1, 'score': 0, 'seen': 0, 'assist': 0, 'gender': 1, 'shirt': 3, 'region_seen_0': 146}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/import/"
+  },
+  {
+    "id": "IMPORT-03",
+    "purpose": "取消覆盖旧槽，另存第四槽并在第二次启动读取",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-03",
+    "expected": "新档可用，旧槽字节不变",
+    "actual": "atlas=1690, map=1, original slot unchanged=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/import/"
+  },
+  {
+    "id": "IMPORT-05",
+    "purpose": "导入含两份礼物和两站交谈的 v2 日志",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-05",
+    "expected": "两个地区均恢复 TALK 和 GIFT，不补发 MEET UP",
+    "actual": "[3, 3, 0]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/import/"
+  },
+  {
+    "id": "REPLAY-01",
+    "purpose": "拍摄欧亚鸲后按 Enter，测试重复、取消与确认",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case REPLAY-01",
+    "expected": "取消保留 6 分，确认后本轮归零、本站和图鉴仍为 1",
+    "actual": "score=6->6->0, trip=0, site=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/restart/"
+  },
+  {
+    "id": "VOYAGE-03",
+    "purpose": "码头第 3 页切换内港和外海后出发，航行中 Enter 确认并取消。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-03",
+    "expected": "航线选择有画面差异，发船才提交选项，确认中时钟冻结，取消保留外海。",
+    "actual": "route=0->1, clock=8->8, phase=15",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/marks/"
+  },
+  {
+    "id": "VOYAGE-04",
+    "purpose": "外海三段逐段等鸟进入镜心，按 A 记录后 B 换段。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-04",
+    "expected": "分段累计 1/2/3，第二段只发一次船铃，第三段点亮通关位和成就。",
+    "actual": "legs/gift/pings/clear=[(1, 0, 0, 0), (2, 1, 1, 0), (3, 1, 1, 1)], badges=0x10001",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/marks/"
+  },
+  {
+    "id": "VOYAGE-06",
+    "purpose": "选择外航后回看并再次出发",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-06",
+    "expected": "第六页与实际航线均保持外航",
+    "actual": "page=5 reply=1 route=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/marks/"
+  },
+  {
+    "id": "IMPORT-04",
+    "purpose": "读取上一版校验正确、校验损坏、未知 ROM、空白四种 v3 槽并导入第一个。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-04",
+    "expected": "槽状态依次为 2/3/4/0，导回辽宁和十二站通关，不附送音乐和辅助模式。",
+    "actual": "status=[2, 3, 4, 0], map=11, cleared=4095",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/radio/"
+  },
+  {
+    "id": "RADIO-01",
+    "purpose": "在辽宁领收音机，关闭音效采样音乐，再往返吉林和辽宁。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case RADIO-01",
+    "expected": "曲号按 4→6→4→6 切换，PL041 新曲进度递增，末秒 RMS 大于 100。",
+    "actual": "tracks=4->6->4->6, position=43428->87505, rms=1930.9",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/radio/"
+  },
+  {
+    "id": "COLLECT-01",
+    "purpose": "无辅助键盘走完南汇三天，依次拍摄鸟位 0、4、8 / 6、1、3、7 / 2、5，每天完成委托并核对体力",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case COLLECT-01",
+    "expected": "体力依次剩 1、0、1，三枚印章，九种均收录，76 分，进入结算且无故障",
+    "actual": "days=3, energy=1/0/1, stamps=7, seen=511, score=76, phase=2, fault=0",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/collection/"
+  },
+  {
+    "id": "LOOP-02",
+    "purpose": "从测试路线到福建，关闭音效并连续记录曲目 2 的整个循环与衔接",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case LOOP-02",
+    "expected": "保持同一曲目、计数前进、播放位置回绕，实际 WAV 各完整 200 毫秒窗口 RMS 均高于 100",
+    "actual": "track=2, wraps=1, min RMS=170.35, windows=155, frames=705793",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-195011-234252/mountain/"
+  }
+]

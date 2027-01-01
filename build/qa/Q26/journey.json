@@ -1,0 +1,134 @@
+[
+  {
+    "map_book": 0,
+    "crew": 1,
+    "reward_flags": 1,
+    "boss_mask": 0,
+    "unlocked": 1,
+    "cleared_mask": 1,
+    "assist": 0,
+    "record_count": 3,
+    "track": 1
+  },
+  {
+    "map_book": 1,
+    "crew": 3,
+    "reward_flags": 3,
+    "boss_mask": 0,
+    "unlocked": 2,
+    "cleared_mask": 3,
+    "assist": 0,
+    "record_count": 7,
+    "track": 1
+  },
+  {
+    "map_book": 2,
+    "crew": 7,
+    "reward_flags": 7,
+    "boss_mask": 4,
+    "unlocked": 3,
+    "cleared_mask": 7,
+    "assist": 0,
+    "record_count": 12,
+    "track": 1
+  },
+  {
+    "map_book": 3,
+    "crew": 15,
+    "reward_flags": 15,
+    "boss_mask": 4,
+    "unlocked": 4,
+    "cleared_mask": 15,
+    "assist": 0,
+    "record_count": 15,
+    "track": 2
+  },
+  {
+    "map_book": 4,
+    "crew": 31,
+    "reward_flags": 31,
+    "boss_mask": 4,
+    "unlocked": 5,
+    "cleared_mask": 31,
+    "assist": 0,
+    "record_count": 19,
+    "track": 2
+  },
+  {
+    "map_book": 5,
+    "crew": 63,
+    "reward_flags": 63,
+    "boss_mask": 36,
+    "unlocked": 6,
+    "cleared_mask": 63,
+    "assist": 0,
+    "record_count": 24,
+    "track": 2
+  },
+  {
+    "map_book": 6,
+    "crew": 127,
+    "reward_flags": 127,
+    "boss_mask": 36,
+    "unlocked": 7,
+    "cleared_mask": 127,
+    "assist": 0,
+    "record_count": 28,
+    "track": 4
+  },
+  {
+    "map_book": 7,
+    "crew": 255,
+    "reward_flags": 255,
+    "boss_mask": 36,
+    "unlocked": 8,
+    "cleared_mask": 255,
+    "assist": 0,
+    "record_count": 33,
+    "track": 3
+  },
+  {
+    "map_book": 8,
+    "crew": 511,
+    "reward_flags": 511,
+    "boss_mask": 292,
+    "unlocked": 9,
+    "cleared_mask": 511,
+    "assist": 0,
+    "record_count": 39,
+    "track": 3
+  },
+  {
+    "map_book": 9,
+    "crew": 1023,
+    "reward_flags": 1023,
+    "boss_mask": 292,
+    "unlocked": 10,
+    "cleared_mask": 1023,
+    "assist": 0,
+    "record_count": 43,
+    "track": 4
+  },
+  {
+    "map_book": 10,
+    "crew": 2047,
+    "reward_flags": 2047,
+    "boss_mask": 292,
+    "unlocked": 11,
+    "cleared_mask": 2047,
+    "assist": 0,
+    "record_count": 48,
+    "track": 4
+  },
+  {
+    "map_book": 11,
+    "crew": 4095,
+    "reward_flags": 4095,
+    "boss_mask": 2340,
+    "unlocked": 11,
+    "cleared_mask": 4095,
+    "assist": 0,
+    "record_count": 54,
+    "track": 6
+  }
+]

@@ -1,0 +1,1 @@
+Q40 PARTIAL {'summary': '开发包清单、重建和全量测试通过，缺视频时严格提交被拒绝。未录制或核验新版演示。', 'rebuild': {'status': 'PASS', 'method': 'fresh temporary directory; prebuilt build/ removed before build', 'commands': [['python3', 'sc

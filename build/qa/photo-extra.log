@@ -1,0 +1,13 @@
+CAM-10 PASS {'result': '330 frames, 3960702 pixel matches, 324 exhibits'}
+qemu-system-arm: terminating on signal 15 from pid 2999 (/usr/bin/python3)
+CAM-01 PASS {'result': 'EXTRA CAM-01 PASS checks=3919 observed=74 failed_line=0'}
+CAM-02 PASS {'result': 'EXTRA CAM-02 PASS checks=388 observed=5 failed_line=0'}
+CAM-03 PASS {'result': 'EXTRA CAM-03 PASS checks=19 observed=13 failed_line=0'}
+CAM-04 PASS {'result': 'EXTRA CAM-04 PASS checks=5 observed=96 failed_line=0'}
+CAM-05 PASS {'result': 'EXTRA CAM-05 PASS checks=193 observed=39 failed_line=0'}
+CAM-06 PASS {'components': [8, 17, 20, 20, 17], 'total': 82, 'frame': '2583c43de6f1761e7c34da9ba0b45c9ad53af3c377659f39c83ce9cd89471b0b'}
+CAM-07 PASS {'components': [8, 17, 20, 20, 12], 'scene': 33568137, 'frame': '4cd378cad6c1f110b8da9ad26011af9f0b23456d7223336b7f956fa5fd0551ba'}
+CAM-08 PASS {'components': [20, 16, 11, 20, 2], 'scene': 120, 'frame': 'f9644c99ea2bfc2cc5136558622151dc3f7bb1d2967accbca367a39f3210dc39'}
+CAM-09 PASS {'photo': 15, 'behavior': 8, 'score': None}
+CAM-10 PASS {'result': '330 frames, 3960702 pixel matches, 324 exhibits'}
+PASS G09 mGBA cartridge entry, ABI state, DMA3 and all 38400 Mode 3 pixels

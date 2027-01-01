@@ -1,0 +1,185 @@
+[
+  {
+    "t": 1.182,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.322,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.474,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.615,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.766,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.907,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.06,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.201,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.354,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.495,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.647,
+    "key": "z",
+    "hold_ms": 180
+  },
+  {
+    "t": 2.7,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.821,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.994,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.114,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.286,
+    "key": "z",
+    "hold_ms": 180
+  },
+  {
+    "t": 4.75,
+    "key": "z",
+    "hold_ms": 80
+  },
+  {
+    "t": 5.853,
+    "keys": [
+      "esc"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.973,
+    "keys": [
+      "esc"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.097,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.218,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.342,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.462,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.678,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.799,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.922,
+    "keys": [
+      "esc"
+    ],
+    "down": true
+  },
+  {
+    "t": 7.043,
+    "keys": [
+      "esc"
+    ],
+    "down": false
+  }
+]

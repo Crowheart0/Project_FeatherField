@@ -1,0 +1,8 @@
+Q05 PASS {'summary': '全部资源异常按预期处理', 'checks': {'RES-02': 'rejected=6, short file intact=True, owner audio=22995->44963, reopened=True', 'with space': True, 'with,comma': True, 'read_only': True, 'moc
+Q07 PASS {'summary': "预约、准时、提前、取消、跨站、读档及过期检查 {'early': [0, 1, 0, 0], 'noon': [0, 5, 1, 0], 'late': [0, 1, 2, 0], 'cancel': [0, 1, 0, 0], 'travel': [2, 1, 0, 1]}", 'observations': {'early': [0, 1, 0, 
+Q01 PASS {'summary': '两种 v2 布局和六种 v3 卡带，空、部分、全量共 288 站核对', 'versions': [2, 20, 1725333272, 2523202231, 1665750985, 1406666237, 3050832104, 2026636809]}
+Q02 PASS {'summary': '导入后另存、重启、重载与再次导入，关系 3→7，重复开关手记未重复发奖', 'badges': 4097}
+Q03 PASS {'summary': '四种取消退出均保持记录与槽位不变', 'cases': {'outfit': [0, 9, 0, 0, 0, 0, 1], 'two': [10, 5, 0, 0, 2, 0, 1], 'saved': [10, 5, 0, 0, 2, 0, 1], 'pin': [10, 5, 0, 0, 2, 1, 1]}}
+Q04 PASS {'summary': '标记失效、复制中、写完三次重启，其他三槽字节完全一致', 'slots': [3, 3, 2147549184]}
+Q06 PASS {'summary': '南汇补位白头鹎，预约槽 2，正午自动选中。空名单保护由同次启动 GUIDE-04 检查'}
+Q12 FAIL {'exception': '((\'scripts/verify_results.py\', \'--challenge\'), 1, \'ine 33, in validate\\n    check(meta[\\\'total\\\']==meta[\\\'passed\\\']==len(wanted) and not meta[\\\'failed\\\'],\\\

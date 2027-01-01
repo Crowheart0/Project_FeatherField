@@ -1,0 +1,31 @@
+{
+  "id": "Q04",
+  "purpose": "在临时盘用四份不同存档覆盖其中一槽，分别在标记失效、复制中、提交后中断测试进程，重启读取",
+  "expected": "不接受残缺镜像，其他三槽不变。若实现双副本，再要求回退至最后一次完整保存",
+  "command": "python3 scripts/test.py --case Q04",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "4508bee3d882aacb1e7f90e8bfe82244af4cc909f388891fe5c7294d7d475f3f"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "标记失效、复制中、写完三次重启，其他三槽字节完全一致",
+    "slots": [
+      3,
+      3,
+      2147549184
+    ]
+  },
+  "seconds": 35.6
+}

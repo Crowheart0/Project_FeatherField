@@ -1,0 +1,7 @@
+245 IDs verified, 48 evidence groups, 57 serial logs, 4 build hashes match
+Manifest, current inputs, documentation and bundled evidence verified
+python3 scripts/build.py 0
+python3 scripts/test.py --jobs 3 0
+python3 src/game/check_mgba.py 0
+python3 scripts/verify_results.py 0
+PASS: clean source rebuild, 245 QEMU cases, 245 documented IDs, mGBA, byte-identical kernel/ROM/PCM

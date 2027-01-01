@@ -1,0 +1,12 @@
+[
+  {
+    "id": "UPGRADE-05",
+    "purpose": "在黑龙江按正常体力分两程拍到八种和第九种，再跨程重复拍第九种。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case UPGRADE-05",
+    "expected": "本站从 8/9 变为 9/9，本程为 1/9，当地专家仅触发一次，第十张零失误照片仍独立发奖。",
+    "actual": "TEST UPGRADE-05 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261221-023214-907608/boot/"
+  }
+]

@@ -1,0 +1,12 @@
+species check PASS: 39 species, 13 regions, matches province-bird-catalog.json, costs 1/2/3 per land habitat, no in-province repeats
+Built /tmp/feather-matrix-pvn183nf/current-3/build/feather.gba (524288 bytes); ARM-only, BIOS-free, original assets
+Music 0: nature-loop.wav, 505827 frames, 8-bit
+Music 1: lake-reeds.wav, 381024 frames, 8-bit
+Music 2: mountain-echo.wav, 659736 frames, 8-bit
+Music 3: snow-bells.wav, 476280 frames, 8-bit
+Music 4: homeward.wav, 730296 frames, 8-bit
+Music 5: seawatch.wav, 606816 frames, 8-bit
+Music 6: red-tide.wav, 391608 frames, 8-bit
+   text	   data	    bss	    dec	    hex	filename
+ 132388	4483839	4016500	8632727	 83b997	build/kernel.elf
+Built build/kernel.elf and build/feather.gba

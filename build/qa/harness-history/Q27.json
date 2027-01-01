@@ -1,0 +1,32 @@
+{
+  "id": "Q27",
+  "purpose": "庆祝时分别自然播完、A/B 跳过、Enter 询问后取消或出发。覆盖无照片、置顶、旧档、只通辽宁",
+  "expected": "展示真实数据，空相册可退出，展览不重复奖励，单站辅助通关不误报全旅程完成",
+  "command": "python3 scripts/test.py --case Q27",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "guest.py": "59f74d88b534c7f66a432efd95f720217263286e11d547523fefee030033a2df",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+      "camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574",
+      "layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+      "layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402"
+    },
+    "base": "4508bee3d882aacb1e7f90e8bfe82244af4cc909f388891fe5c7294d7d475f3f"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "EXTRA Q27 PASS checks=36 observed=15 failed_line=0 / UI PASS",
+    "source": "scripts/qa/guest.c",
+    "log": "build/qa/Q27/serial.log"
+  },
+  "seconds": 0.23
+}

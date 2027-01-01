@@ -1,0 +1,82 @@
+{
+  "id": "Q15",
+  "purpose": "循声静音，在 0、6、48、300 步分别找鸟，再比较单声和双声及好感加速",
+  "expected": "声音和文字方向不矛盾。等待自己入镜与手动寻鸟奖励符合设计",
+  "command": "python3 scripts/test.py --case Q15",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "device.py": "4de234d108e20d1563f6eb12df3a9ca4ea56c30de88ee39dc4ab807c6e3c550f",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b"
+    },
+    "base": "4508bee3d882aacb1e7f90e8bfe82244af4cc909f388891fe5c7294d7d475f3f"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "循声在四个等待区间举镜，长等待有声与静音 RMS [532.31, 0.0, 0.0]",
+    "trials": [
+      [
+        0,
+        4294967188,
+        10,
+        4.806281179138322,
+        4.806281179138322,
+        0
+      ],
+      [
+        6,
+        4294967188,
+        9,
+        5.41,
+        5.41,
+        0
+      ],
+      [
+        48,
+        -108,
+        50,
+        5.967278911564626,
+        7.151496598639456,
+        5
+      ],
+      [
+        300,
+        -4294967188,
+        303,
+        7.708775510204082,
+        16.34659863945578,
+        12
+      ],
+      [
+        300,
+        -108,
+        303,
+        17.13607709750567,
+        24.984421768707485,
+        0
+      ],
+      [
+        300,
+        -4294967188,
+        303,
+        25.541700680272108,
+        33.87766439909297,
+        0
+      ]
+    ],
+    "rms": [
+      532.31,
+      0.0,
+      0.0
+    ]
+  },
+  "seconds": 35.5
+}

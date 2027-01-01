@@ -1,0 +1,45 @@
+BOOT FeatherOS ARM926 versatilepb
+TEST CPU-01 PASS
+TEST CPU-02 PASS
+TEST CPU-03 PASS
+TEST CPU-04 PASS
+TEST BUS-01 PASS
+TEST BUS-02 PASS
+TEST BUS-03 PASS
+TEST DMA-01 PASS
+TEST CPU-06 PASS
+TEST CPU-07 PASS
+TEST CPU-08 PASS
+TEST DMA-02 PASS
+TEST DMA-03 PASS
+TEST CPU-05 PASS
+TEST SCHED-01 PASS
+TEST SCHED-02 PASS
+TEST QUEUE-01 PASS
+TEST SNAP-01 PASS
+TEST SNAP-02 PASS
+TEST GAME-01 PASS
+SELFTEST failures=0
+READY ROM=524288
+STAT us=1049101 ins=5588817 audio=22934 loops=2853 frames=30 playing=1 track=0 trackpos=22934 effects=0 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=2049032 ins=11118661 audio=45048 loops=5597 frames=33 playing=1 track=1 trackpos=21222 effects=1 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=11 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=3049289 ins=17419804 audio=67205 loops=8701 frames=34 playing=1 track=1 trackpos=43379 effects=2 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=12 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=4049300 ins=23345332 audio=89083 loops=11652 frames=46 playing=1 track=1 trackpos=65257 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=5049552 ins=29622425 audio=111223 loops=14745 frames=48 playing=1 track=1 trackpos=87397 effects=4 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=9 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=6049830 ins=35733400 audio=133306 loops=17832 frames=52 playing=1 track=1 trackpos=109480 effects=8 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=9 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=7050088 ins=41737882 audio=155245 loops=20867 frames=56 playing=1 track=1 trackpos=131419 effects=12 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=9 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=8050280 ins=47586750 audio=177374 loops=23827 frames=60 playing=1 track=1 trackpos=153548 effects=16 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=9 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=9050363 ins=53935477 audio=199442 loops=26997 frames=68 playing=1 track=1 trackpos=175616 effects=21 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=10 habitat=0 energy=9 day=1 score=0 seen=0
+EVENT SNAPSHOT SAVED
+STAT us=10050556 ins=60414107 audio=221463 loops=30227 frames=78 playing=1 track=2 trackpos=14017 effects=23 switches=2 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+EVENT MUSIC
+STAT us=11050805 ins=67115181 audio=243450 loops=33527 frames=92 playing=0 track=2 trackpos=32857 effects=24 switches=2 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=12050999 ins=73371811 audio=265529 loops=36610 frames=106 playing=0 track=2 trackpos=32857 effects=25 switches=2 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+EVENT SNAPSHOT RESTORED
+STAT us=13051195 ins=64114812 audio=287556 loops=39733 frames=120 playing=0 track=2 trackpos=32857 effects=26 switches=2 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=14051401 ins=69322911 audio=309624 loops=42298 frames=131 playing=0 track=2 trackpos=32857 effects=26 switches=2 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=15051478 ins=74758237 audio=331684 loops=45001 frames=136 playing=0 track=2 trackpos=32857 effects=31 switches=2 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=10 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=16051530 ins=80248147 audio=353730 loops=47741 frames=141 playing=0 track=4 trackpos=0 effects=35 switches=3 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+EVENT SNAPSHOT RESTORED
+STAT us=17051593 ins=63203466 audio=375815 loops=50525 frames=154 playing=0 track=2 trackpos=0 effects=35 switches=4 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=18051651 ins=68536549 audio=397892 loops=53151 frames=165 playing=0 track=2 trackpos=0 effects=36 switches=4 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=7 habitat=0 energy=9 day=1 score=0 seen=0

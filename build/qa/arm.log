@@ -1,0 +1,19 @@
+qemu-system-arm: terminating on signal 15 from pid 1159 (/usr/bin/python3)
+Q08 PASS {'summary': 'EXTRA Q08 PASS checks=5 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q08/serial.log'}
+Q09 PASS {'summary': 'EXTRA Q09 PASS checks=4468 observed=30960 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q09/serial.log'}
+Q10 PASS {'summary': 'EXTRA Q10 PASS checks=24 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q10/serial.log'}
+Q11 PASS {'summary': 'EXTRA Q11 PASS checks=40 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q11/serial.log'}
+Q13 PASS {'summary': 'EXTRA Q13 PASS checks=544 observed=74 failed_line=0 / UI PASS', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q13/serial.log'}
+Q14 PASS {'summary': 'EXTRA Q14 PASS checks=8 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q14/serial.log'}
+Q16 PASS {'summary': 'EXTRA Q16 PASS checks=134401 observed=64512 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q16/serial.log'}
+Q17 PASS {'summary': 'EXTRA Q17 PASS checks=72 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q17/serial.log'}
+Q18 PASS {'summary': 'EXTRA Q18 PASS checks=12 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q18/serial.log'}
+Q19 PASS {'summary': 'EXTRA Q19 PASS checks=24 observed=0 failed_line=0 / UI PASS', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q19/serial.log'}
+Q20 PASS {'summary': 'EXTRA Q20 PASS checks=1015 observed=990 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q20/serial.log'}
+Q21 PASS {'summary': 'EXTRA Q21 PASS checks=25 observed=16 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q21/serial.log'}
+Q22 PASS {'summary': 'EXTRA Q22 PASS checks=12 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q22/serial.log'}
+Q23 PASS {'summary': 'EXTRA Q23 PASS checks=40 observed=20 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q23/serial.log'}
+Q24 PASS {'summary': 'EXTRA Q24 PASS checks=2798 observed=2616 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q24/serial.log'}
+Q25 PASS {'summary': 'EXTRA Q25 PASS checks=32 observed=16 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q25/serial.log'}
+Q27 PASS {'summary': 'EXTRA Q27 PASS checks=36 observed=15 failed_line=0 / UI PASS', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q27/serial.log'}
+Q31 PASS {'summary': 'EXTRA Q31 PASS checks=26 observed=0 failed_line=0', 'source': 'scripts/qa/guest.c', 'log': 'build/qa/Q31/serial.log'}

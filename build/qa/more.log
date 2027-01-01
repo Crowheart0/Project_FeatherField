@@ -1,0 +1,2 @@
+Q30 PASS {'summary': 'GTK 焦点移出、移入，别名交叉、相反方向、暂停及快照释放均归零', 'masks': [1, 1, 0, 2, 0, 16, 0], 'focus': [32, 0]}
+Q37 PASS {'summary': '六场景逐帧核对 PL110 提交前的 600×400 像素与 GBA 快照，另取 GTK 客户区实图。范围限于虚拟显示设备。', 'samples': {'route': {'distinct': 2, 'before': 13, 'after': 17, 'gtk_colours': 20, 'publications': 17}, 'badges'

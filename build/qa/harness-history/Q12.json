@@ -1,0 +1,27 @@
+{
+  "id": "Q12",
+  "purpose": "对结果副本逐项清空音频、事件、图片，删除一条串口断言，再试替换同尺寸文件",
+  "expected": "每个依赖该证据的用例能定位缺失或损坏。缺少无关截图不能使纯规则用例失败",
+  "command": "python3 scripts/test.py --case Q12",
+  "stamp": {
+    "build": {
+      "kernel.elf": "dd0a615eff857a54cd4264981c8556c5764a23b01e19149b981bbffe2485c696",
+      "feather.gba": "daacdcc1ee93cb49a1fee6c4de38a64f5f0da4bbefdff8e14ed8179a4e5cb90e",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "release.py": "c595610024272018771f1e785f224e2e239e5b9419617563dcb6a43610808f7d",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574"
+    },
+    "base": "4508bee3d882aacb1e7f90e8bfe82244af4cc909f388891fe5c7294d7d475f3f"
+  },
+  "environment": "Linux / release",
+  "status": "FAIL",
+  "actual": {
+    "exception": "(('scripts/verify_results.py', '--challenge'), 1, 'ine 33, in validate\\n    check(meta[\\'total\\']==meta[\\'passed\\']==len(wanted) and not meta[\\'failed\\'],\\'incomplete totals\\')\\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \"/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/verify_results.py\", line 18, in check\\n    raise ValueError(message)\\nValueError: incomplete totals\\n')",
+    "trace": "Traceback (most recent call last):\n  File \"/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qa/runner.py\", line 47, in run\n    result=m.check(n,folder) if module(n)=='guest' else getattr(m,'q'+str(n))(folder)\n                                                        ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qa/release.py\", line 14, in q12\n    data=invoke(ROOT,os.environ,out/'challenge.log','scripts/verify_results.py','--challenge')\n  File \"/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qa/release.py\", line 10, in invoke\n    assert bool(result.returncode)==fail,(args,result.returncode,result.stdout[-400:])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: (('scripts/verify_results.py', '--challenge'), 1, 'ine 33, in validate\\n    check(meta[\\'total\\']==meta[\\'passed\\']==len(wanted) and not meta[\\'failed\\'],\\'incomplete totals\\')\\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \"/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/verify_results.py\", line 18, in check\\n    raise ValueError(message)\\nValueError: incomplete totals\\n')\n"
+  },
+  "seconds": 0.63
+}

@@ -1,0 +1,11 @@
+qemu-system-arm: terminating on signal 15 from pid 1257 (/usr/bin/python3)
+CAM-01 PASS {'result': 'EXTRA CAM-01 PASS checks=3919 observed=74 failed_line=0'}
+CAM-02 PASS {'result': 'EXTRA CAM-02 PASS checks=388 observed=5 failed_line=0'}
+CAM-03 PASS {'result': 'EXTRA CAM-03 PASS checks=19 observed=13 failed_line=0'}
+CAM-04 PASS {'result': 'EXTRA CAM-04 PASS checks=5 observed=96 failed_line=0'}
+CAM-05 PASS {'result': 'EXTRA CAM-05 PASS checks=193 observed=39 failed_line=0'}
+CAM-06 PASS {'components': [8, 18, 20, 20, 20], 'total': 86, 'frame': '8560ca94528de7fb0d24c01e0d23fe11fad558c84118a77b138831bebb9b59d0'}
+CAM-07 PASS {'components': [8, 12, 20, 20, 15], 'scene': 33565318, 'frame': '0fb092f9fb0d2a743b8259ebc82244731154dee4d55cd8f0c9734d7240b23370'}
+CAM-08 PASS {'components': [20, 13, 8, 20, 0], 'scene': 120, 'frame': 'a25854520896c823eb15c696c12c79b97e22c72610ea30ee7eed23296e077c23'}
+CAM-09 PASS {'photo': 15, 'behavior': 8, 'score': None}
+CAM-10 PASS {'result': '330 frames, 3960702 pixel matches, 324 exhibits'}
