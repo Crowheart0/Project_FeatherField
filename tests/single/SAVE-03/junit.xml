@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="0"><testcase name="SAVE-03" classname="QEMU ARM926 / PL050 + QMP"><system-out>error=1-&gt;0 screen=2 score=0-&gt;0 energy=9-&gt;9</system-out></testcase></testsuite>

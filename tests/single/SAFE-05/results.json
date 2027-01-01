@@ -1,0 +1,12 @@
+[
+  {
+    "id": "SAFE-05",
+    "purpose": "拍摄后取消退出，再保存退出并重启读档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAFE-05",
+    "expected": "取消保留两次拍摄，重启后恢复分数、相片和调查进度",
+    "actual": "{'score': (10, 10), 'seen': (3, 3), 'energy': (5, 5), 'photo_0': (6, 6), 'record_count': (2, 2)}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-083640-255717/quit/"
+  }
+]

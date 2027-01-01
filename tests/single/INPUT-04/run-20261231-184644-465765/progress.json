@@ -1,0 +1,12 @@
+{
+  "INPUT-04": {
+    "id": "INPUT-04",
+    "purpose": "25 个按键快速交替后等待释放",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-04",
+    "expected": "虚拟机继续执行，队列清空、无残留按键或故障",
+    "actual": "phase=2 ins_delta=8061900",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-184644-465765/input_edges/"
+  }
+}

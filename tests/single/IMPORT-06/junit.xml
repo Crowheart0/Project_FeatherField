@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="0"><testcase name="IMPORT-06" classname="QEMU ARM926 / PL050 + QMP"><system-out>{'friends_0': 7, 'friends_1': 2, 'squad': 30, 'favorite': 1, 'first_photo': 1, 'best_photo': 1, 'photo_0': 15, 'behavior_0': 8, 'origin_0': 1, 'visits_0': 2, 'seasonal_0': 1, 'record_count': 1, 'trail_mode': 1}, second controls=[0, 0, 0]</system-out></testcase></testsuite>

@@ -1,0 +1,29 @@
+BOOT FeatherOS ARM926 versatilepb
+TEST CPU-01 PASS
+TEST CPU-02 PASS
+TEST CPU-03 PASS
+TEST CPU-04 PASS
+TEST BUS-01 PASS
+TEST BUS-02 PASS
+TEST BUS-03 PASS
+TEST DMA-01 PASS
+TEST CPU-06 PASS
+TEST CPU-07 PASS
+TEST CPU-08 PASS
+TEST DMA-02 PASS
+TEST DMA-03 PASS
+TEST CPU-05 PASS
+TEST SCHED-01 PASS
+TEST QUEUE-01 PASS
+TEST SNAP-01 PASS
+TEST SNAP-02 PASS
+TEST GAME-01 PASS
+SELFTEST failures=0
+READY ROM=524288
+STAT us=1041587 ins=3539800 audio=23003 loops=1799 frames=89 playing=1 track=0 trackpos=23003 effects=0 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=2041892 ins=6906483 audio=44967 loops=3587 frames=179 playing=1 track=0 trackpos=44967 effects=4 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=1 phase=8 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=3042294 ins=10343541 audio=67158 loops=5375 frames=268 playing=1 track=0 trackpos=67158 effects=5 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=4042681 ins=13586149 audio=89116 loops=7121 frames=356 playing=1 track=0 trackpos=89116 effects=9 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=5043101 ins=16962821 audio=111281 loops=8965 frames=448 playing=1 track=0 trackpos=111281 effects=13 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=6043503 ins=15395021 audio=133214 loops=10772 frames=538 playing=1 track=0 trackpos=133214 effects=17 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=7044053 ins=18723658 audio=155404 loops=12566 frames=628 playing=1 track=0 trackpos=155404 effects=20 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0

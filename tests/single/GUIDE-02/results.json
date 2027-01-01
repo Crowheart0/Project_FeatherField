@@ -1,0 +1,9 @@
+[
+  {
+    "id": "GUIDE-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GUIDE-02",
+    "expected": "the badge page opens and closes five times in a row without a fault",
+    "actual": "cycles=5 phase=7"
+  }
+]

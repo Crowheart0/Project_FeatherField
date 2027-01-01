@@ -1,0 +1,9 @@
+[
+  {
+    "id": "TRACK-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRACK-02",
+    "expected": "each province selects its own track (3->2, 6->3, 0->1)",
+    "actual": "tracks={3: 2, 6: 3, 0: 1}"
+  }
+]

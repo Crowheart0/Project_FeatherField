@@ -1,0 +1,9 @@
+[
+  {
+    "id": "RES-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case RES-01",
+    "expected": "travelling twice with a key storm leaves no fault and drains both queues",
+    "actual": "loops 6344->38964 kq=0 iq=0 phase=7"
+  }
+]

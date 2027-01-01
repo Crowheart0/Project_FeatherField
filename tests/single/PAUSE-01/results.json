@@ -1,0 +1,9 @@
+[
+  {
+    "id": "PAUSE-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PAUSE-01",
+    "expected": "eight pause/resume cycles keep playing and never rewind the track",
+    "actual": "trackpos=[43124, 43124, 65032, 65032, 87174, 87174, 109081, 109081]"
+  }
+]

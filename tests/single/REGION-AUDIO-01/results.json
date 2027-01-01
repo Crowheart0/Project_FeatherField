@@ -1,0 +1,9 @@
+[
+  {
+    "id": "REGION-AUDIO-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case REGION-AUDIO-01",
+    "expected": "four tracks, same-area continuity, muted position frozen after restore",
+    "actual": "[0, 1, 2, 3]"
+  }
+]

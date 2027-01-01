@@ -1,0 +1,12 @@
+[
+  {
+    "id": "MIX-03",
+    "purpose": "暂停页关闭音乐，测静音、三次移动选项、同时关闭音效并重复移动的声卡输出",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MIX-03",
+    "expected": "两段安静窗口 RMS 小于 5，独立音效 RMS 大于 40，背景曲位置不动",
+    "actual": "RMS=0.00, 943.21, 0.00, trackpos=42856->42856",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261220-154611-876059/fx_wave/"
+  }
+]

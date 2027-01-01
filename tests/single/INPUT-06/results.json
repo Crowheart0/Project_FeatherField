@@ -1,0 +1,12 @@
+[
+  {
+    "id": "INPUT-06",
+    "purpose": "P、M、F5、F9、F10 连续按下再释放",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-06",
+    "expected": "每次长按只执行一次，松开再按可再次执行",
+    "actual": "{'p': (1, 2), 'm': (1, 2), 'f5': (1, 2), 'f9': (1, 2), 'f10': (1, 2)}",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-083700-910324/menu/"
+  }
+]

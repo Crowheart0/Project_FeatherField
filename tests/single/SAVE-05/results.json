@@ -1,0 +1,9 @@
+[
+  {
+    "id": "SAVE-05",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-05",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST SAVE-05 PASS"
+  }
+]

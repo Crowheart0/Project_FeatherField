@@ -1,0 +1,9 @@
+[
+  {
+    "id": "SNAP-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-03",
+    "expected": "save, observe, restore recovers prior score",
+    "actual": "{'us': 11058339, 'ins': 52119197, 'audio': 243483, 'loops': 37283, 'frames': 171, 'playing': 1, 'track': 1, 'trackpos': 217008, 'effects': 23, 'switches': 1, 'snapshot': 1, 'fault': 0, 'kq': 0, 'iq': 0, 'krd': 1, 'kmask': 0, 'phase': 1, 'habitat': 1, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}"
+  }
+]

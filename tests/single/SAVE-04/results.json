@@ -1,0 +1,9 @@
+[
+  {
+    "id": "SAVE-04",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-04",
+    "expected": "one save slot loads twice with identical state and stays marked used",
+    "actual": "slot2=0x80010000 score=0/0 energy=9/9 seen=0/0"
+  }
+]

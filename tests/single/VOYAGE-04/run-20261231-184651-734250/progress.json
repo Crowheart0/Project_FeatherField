@@ -1,0 +1,12 @@
+{
+  "VOYAGE-04": {
+    "id": "VOYAGE-04",
+    "purpose": "外海三段逐段等鸟进入镜心，按 A 记录后 B 换段。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case VOYAGE-04",
+    "expected": "分段累计 1/2/3，第二段只发一次船铃，第三段点亮通关位和成就。",
+    "actual": "legs/gift/pings/clear=[(1, 0, 0, 0), (2, 1, 1, 0), (3, 1, 1, 1)], badges=0x10001",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-184651-734250/marks/"
+  }
+}

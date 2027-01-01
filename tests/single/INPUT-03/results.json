@@ -1,0 +1,9 @@
+[
+  {
+    "id": "INPUT-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-03",
+    "expected": "unmapped host keys are ignored and never fault the VM",
+    "actual": "input_count 5->5"
+  }
+]

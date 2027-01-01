@@ -1,0 +1,9 @@
+[
+  {
+    "id": "MAP-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MAP-01",
+    "expected": "walk to the Nanhui watcher, talk, enter the field, turn an atlas page and return to the map",
+    "actual": "player 2,4 -> 3,4; region 0"
+  }
+]

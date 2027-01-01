@@ -1,0 +1,34 @@
+{
+  "started": "2026-12-21T08:37:00.846216+00:00",
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+  "sha256": {
+    "kernel.elf": "61836e6e440ca06343d9058c6ec5a231c9882618e66a093fe00db9432792301f",
+    "feather.gba": "9dbe1abd0d09586e4a67a164cc6efe5524089a8c4b0798a1e5d5cf34761dfe96",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "jobs": 2,
+  "evidence": "run-20261221-083700-910324",
+  "seconds": 14.74,
+  "evidence_files": {
+    "menu/audio.wav": {
+      "bytes": 2449112,
+      "sha256": "2442a928b2ca395afe250094138e5c8ffb1a5c4879fdefbfc2144543be644555"
+    },
+    "menu/events.json": {
+      "bytes": 3851,
+      "sha256": "90977f373dece8c7e7080e77b758062e2ebfcfacddd294cb7f991f3e3e82d407"
+    },
+    "menu/qemu.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "menu/serial.log": {
+      "bytes": 5940,
+      "sha256": "809d2778ff58fa942c99b5a6e3f444b4c84b210b85ef4ff6a06388924aa4e02e"
+    }
+  },
+  "total": 1,
+  "passed": 1,
+  "failed": []
+}

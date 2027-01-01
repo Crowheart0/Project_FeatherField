@@ -1,0 +1,12 @@
+[
+  {
+    "id": "STATE-06",
+    "purpose": "用 512 个种子进入找鸟，比较初始坐标和第六步的首次跳动",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STATE-06",
+    "expected": "目标可出现在视野外，初始横纵偏移分别不超过 96、40，每轴首次移动在 −3 至 4 像素内",
+    "actual": "TEST STATE-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261220-154603-945327/boot/"
+  }
+]

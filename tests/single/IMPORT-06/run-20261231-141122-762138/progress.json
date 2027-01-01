@@ -1,0 +1,12 @@
+{
+  "IMPORT-06": {
+    "id": "IMPORT-06",
+    "purpose": "分别导入两版手记存档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-06",
+    "expected": "继承照片、收藏、队伍、四季和赴约，补回交谈和礼物，清除临时操作状态",
+    "actual": "{'friends_0': 7, 'friends_1': 2, 'squad': 30, 'favorite': 1, 'first_photo': 1, 'best_photo': 1, 'photo_0': 15, 'behavior_0': 8, 'origin_0': 1, 'visits_0': 2, 'seasonal_0': 1, 'record_count': 1, 'trail_mode': 1}, second controls=[0, 0, 0]",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-141122-762138/menu/"
+  }
+}

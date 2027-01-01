@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="0"><testcase name="SNAP-08" classname="QEMU ARM926 / PL050 + QMP"><system-out>row=1, hair=1-&gt;2-&gt;1, mute=1, phase=1</system-out></testcase></testsuite>

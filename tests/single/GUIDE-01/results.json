@@ -1,0 +1,9 @@
+[
+  {
+    "id": "GUIDE-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GUIDE-01",
+    "expected": "wardrobe changes stick; the handbook pages turn; a two-choice guide talk leads the field selector to the local bird; UI sounds fire",
+    "actual": "outfit=1,1,2,1; talk=0; field=1,1; effects=0->20"
+  }
+]

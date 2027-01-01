@@ -1,0 +1,9 @@
+[
+  {
+    "id": "FOCUS-02",
+    "status": "FAIL",
+    "command": "python3 scripts/test.py --case FOCUS-02",
+    "expected": "QEMU test workflow completes",
+    "actual": "Condition timed out; latest log:\n7058623 ins=111037247 audio=816949 loops=63258 frames=3162 playing=1 track=0 trackpos=250099 effects=37 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=38059101 ins=114521547 audio=839120 loops=65013 frames=3250 playing=1 track=0 trackpos=272270 effects=38 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=1 phase=6 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=39059644 ins=117859483 audio=861077 loops=66676 frames=3333 playing=1 track=0 trackpos=294227 effects=38 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=6 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=40060261 ins=121406891 audio=883237 loops=68467 frames=3423 playing=1 track=0 trackpos=316387 effects=40 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=41060550 ins=124715546 audio=905208 loops=70133 frames=3506 playing=1 track=0 trackpos=338358 effects=41 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=1 phase=16 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=42060578 ins=128424513 audio=927380 loops=71962 frames=3598 playing=1 track=0 trackpos=360530 effects=41 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=43060917 ins=131893877 audio=949331 loops=73680 frames=3684 playing=1 track=0 trackpos=382481 effects=41 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0\n"
+  }
+]

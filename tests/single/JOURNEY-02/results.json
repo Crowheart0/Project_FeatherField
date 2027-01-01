@@ -1,0 +1,12 @@
+[
+  {
+    "id": "JOURNEY-02",
+    "purpose": "接续同一进度，组队后完成内航、外航和定向寻找，逐个核对相册",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case JOURNEY-02",
+    "expected": "39 种照片都有来源与行为，海上 9 个鸟位全收录，18 枚成就、14 件礼物和 13 个通关标志全部点亮",
+    "actual": "TEST JOURNEY-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261231-134239-568085/boot/"
+  }
+]

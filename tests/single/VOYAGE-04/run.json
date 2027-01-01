@@ -1,0 +1,168 @@
+{
+  "started": "2026-12-31T18:46:51.242961+00:00",
+  "qemu": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1)",
+  "sha256": {
+    "kernel.elf": "8a901158444e110a08dfe2be7c70b39e887417d211e08e4db1d6d9b9e4a9979f",
+    "feather.gba": "c0ddedae930f71f1596cc66f60f725730611f570a91ae04c3573165418717cb9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "sources": {
+    "docs/province-bird-catalog.json": "9c7f5090605dd29e2454405835d8e15d987a0ba8f738d28dd786eb839512835c",
+    "resources/game/make_backgrounds.py": "3cf8f081bedf9d9f39449e3913cc6552ef450e4f4173d4579a8501eb8a5ed933",
+    "resources/music/homeward.wav": "9f76403ef5269ff9e9cc1b39804ffea0b8ef5e324c46c3b5afa24633a51a8637",
+    "resources/music/lake-reeds.wav": "b767381e7d829ae3ac26328e7276f3d429890ab20231e88f3932d6215fbdbaaf",
+    "resources/music/mountain-echo.wav": "d60e6ba037a73784d8f8b51aa57fd01cf11ac5089fbcb44f00a1decfcce1f73d",
+    "resources/music/musicgen-original.wav": "646294b7b1e02501fa7e559aec9fe277756ee92f3d2a1d545ce46696f983d07c",
+    "resources/music/nature-loop.wav": "262687c3c0356689a139bc2e1cba620dafca01e6681ccb9baa9a03b29e7b011f",
+    "resources/music/red-tide.wav": "10a70426eca1477497aa56bf7ac64321a09400d4592f5970442eae1047a194a4",
+    "resources/music/seawatch.wav": "f4de2069f435b8f1fe7b15b6e273449f1e5bce56aff77b3c09dcca155e83ff21",
+    "resources/music/snow-bells.wav": "37e37bdd3c5c86eecba322cbc633194a5f14f9d066456bae6d4913ae94974ed7",
+    "scripts/build.py": "594e84af465e0cb13b1de42c65e5ba8b55f6bcbd697179b61a2d79d7c2dec308",
+    "scripts/build_game.py": "a4807f056d8f1e9335f71623db4bfe1beed064a06829865f0397bffb7d378158",
+    "scripts/build_stamp.py": "2664e8cf729e670bae546a222db365e98a123a473b550b7b62d6efb9e5c8e9f6",
+    "scripts/check_species.py": "1ac67826f47d13a4ca174be1fceb2d089d04d1e788e327f8fdeaf5ec8e96266c",
+    "scripts/compose_region_music.py": "283a62ede445892de89d51d5cbc0d7f1384bf322f00e0caee0d9bce02f6bf863",
+    "scripts/field_sounds.py": "1e7e9f9bc477a59659478cad9e1d8acde4f8c4722cd46e5c5503b0c49b5fa414",
+    "scripts/generate_resources.py": "ce097d2e0643f94ce672d66bf05c20dc03e9962d13ad53f346ab7173933a6429",
+    "scripts/import_music.py": "9fff6ae3ca80fa6a95c223105699da31220d1f5e4832e6747de761ada81351a8",
+    "src/game/bird_art.h": "6b01ccf185c03195857f3ea9010a1ad7b3b3ffb6751979e41db3cc49fa39ccc7",
+    "src/game/campaign.h": "cf8411b06dbfb3b934b99d26d0b599c818c6afb6d6cbb063654956f86d02a0ae",
+    "src/game/campaign_rules_data.h": "6665b87f2bc08359e177b6ad2233a396758b1f4ac163657a8cc965d648a8beb9",
+    "src/game/expedition.h": "d04c7634b6e8c40a5d1c45038e9fa7232a853548e86cc060501e8d50f858f71e",
+    "src/game/expedition_art.h": "cef5bc61475f87893582429bd3b1394672850a5986b6c611c52c3aaf41144efe",
+    "src/game/field_activity.h": "5a0ce996f74d04a0887b1639de87874ef241c5b52b6d2e8f295cada51afa55f8",
+    "src/game/field_sound.h": "717a8f2668af3f5f9328392b6f2a5e045bd237f2d9b87e4d177f6f890d659bf8",
+    "src/game/finale_art.h": "73fec67a594d59cbecf9e7db24e81b5e2b7932bbe9cea66229d2ad94dcb4fe30",
+    "src/game/flight_art.h": "c4db58d9955786784816801cf9ce6409ce8c367748fb79fd52c680fee4d5a092",
+    "src/game/focus_art.h": "941db11991ca44e9d83d2f9eb97aa37eca05c61f6ec062f4e6fd3b83376307b1",
+    "src/game/font.h": "47de91c085cc8e403c570774e9b33aad1e935a35a6056eedb27ac24a2665158f",
+    "src/game/game.c": "bed3faa49e89c79ace01676fbe133aeecbce71ec8f42796b8bebe4bcf92355e4",
+    "src/game/gift_art.h": "c82c37a8ecf0061c9aa327cb290b41c94d356835653ade086316f0453f4f44db",
+    "src/game/guide_art.h": "010b63f5c95ea175cbff3f9c86bcc0250afbd07d9b5b38397517130ece1f0d2b",
+    "src/game/guide_rules.h": "d5f3487a1b7c6c5eb4a9a8e6afcd1f66df19f7446cadd8e63048db21618366ed",
+    "src/game/lens_art.h": "c6b71aa80683e800ab6e6629220498bd4917d5faf59c3beb07d11890217ff45a",
+    "src/game/link.ld": "3b6ed144aae159128f29fba4d61bbf136272609c3739bcf93c9bb23f21c31caf",
+    "src/game/overworld_art.h": "4d4dbbe803ad672680f425cf6b2a7067c803c2445f6549862ebf586292d8c23f",
+    "src/game/preview.c": "fb678bb852bcbfa6b38079f0a4e6f12915593028d8cbcd1f7e78d13a214d547c",
+    "src/game/province_landscapes.h": "7874e2dec5570a241c75920efb93e9250fe0333fc6f0c1f5dbb48dd79532c21a",
+    "src/game/reward.h": "ecad20049c3e0e7941a6880c7b2ec7259646d279e24b756e60d5a28f3023e65d",
+    "src/game/rules.c": "ba0abd2ef5e237754004049d0eb0c2e6a1a1e5ca3bcd65344e318daf18b4083a",
+    "src/game/rules.h": "d3693099f778617acd3402fbb1142f43080d3a9954bbc1f4c81d5edadda42b12",
+    "src/game/sea_geometry.h": "995eed7a8a2d0870504df0ffc0a9d1a07bad0bab3efb00e0ce2d2c206b24accc",
+    "src/game/seawatch_art.h": "87050e1992408538783e68f1c01631f62cd572919bf6accac180fab71cf8965b",
+    "src/game/species_data.h": "effc16f844d7e61a3b7c6e2b4f85d9e1dd62314a44bed8637ed5a32aec3e89ab",
+    "src/game/start.S": "7787d7378092c9c069c7d9461379fe187230b29cb0c30f5dde556b30b6b4fe5b",
+    "src/game/watch_art.h": "cb05270a1e8ca06e7a8fb68b05ef39bbc50025c146c5448f1cea15d0bdd07a25",
+    "src/game/world_life.h": "1fda82cc7f81b82ab3a4232f8212f72a0d63de22d52771ae172d1deb6ad00451",
+    "src/gba/bus.c": "008564b8f28d85141247aa04ac7453ff171ab079d040eba2e576374ac51458cc",
+    "src/gba/cpu.c": "e749120534e919f426a8567e5284ee26dbcaf5b7587d943e1825d2365f86f686",
+    "src/gba/gba.h": "93ff591c61903e6b0d16b88daaeae57959d5cc5f9b00793345a049b44de28f16",
+    "src/kernel/drivers.c": "beb14206ca4addd9df2c041b9053fb79549b2061665dd12117166c2f53c55001",
+    "src/kernel/journal_import.h": "1a05c4417879060d04ce9eb325ff7bc5721038a87751e43ed45bbaf807557717",
+    "src/kernel/link.ld": "4c4dded039a82f5018cf18537d1ebfe91ed38840cdeaa66a37813f919fbfef76",
+    "src/kernel/main.c": "147e29e210c12c3ff28200036cca44b1f745a2ac8668dbfcb532af8794c25e6b",
+    "src/kernel/platform.h": "51fcf412ef540b21d6c965e811f6bb0e0f4b4b83c6a608fbf6e04264f5b4238f",
+    "src/kernel/runtime.c": "533ee2fe2479bb2fb985cf2b3927d0fbb2bf158562d5a430455387ad095fbc76",
+    "src/kernel/services.c": "2da0bccb5b1a23bbc8a819db6eeebeefd005436ffffc349b168c8101c26a0f68",
+    "src/kernel/services.h": "92e451eaf8354c3e96cc840d3d1eddd9dee22faaf01b6bf6f107b5cf9bf2db66",
+    "src/kernel/start.S": "0589ef7301bf994d14f41e54dd25603bd96c37b7473001694fb425e4dc8295de",
+    "tests/campaign_test.h": "34cbf56ff8f46654793fa817b8f6d73f1c0d85d16dcc8f5f889d6708b5fcf4b4",
+    "tests/core_test.c": "157fead92b9e22819d52836bbbb0f001396e6398d5164b379223038e552b40a4",
+    "tests/deck_render_test.c": "adc3aa43b569f4e5f899e019cf312503b5aa89470108fce00798d32985887d5b",
+    "tests/ecology_test.c": "95b2217aa5c7032de5aaa0e96b1406cbb684001d9a5d101a0dcc1fe99e379ea4",
+    "tests/exit_prompt_test.c": "e60fa1b36a0a010e82c94cecbe87f30fe646990016e8f6871fed9f27af38ed28",
+    "tests/field_activity_test.c": "517eecb9cfd4238ac0d8af5830d6bc5870ff45360ce71df3f88ca4e6065d2d3c",
+    "tests/field_flow_test.c": "57e77360e06b3502ec279207a09340dea0c340932031a5515ed8893ac556edb3",
+    "tests/frame_present_test.c": "c41675804f3b220e22d149675e2ad5281afe60413923c27531daf8f2e1ec28d8",
+    "tests/frame_yield_test.c": "8e38cee92d71dcc84968fecc45b85de2eb1c932917de0a51170bdfc4473f8281",
+    "tests/game_extensions_test.c": "00a7823813711c09e8ace50f2129bc7a9acf0c48113cf933cf8693d9b3a63b99",
+    "tests/game_rules_test.c": "e52c728b447dbfe0f0fda0287782a81ab2a0ad83dbd57e7ede7b15e2e247db57",
+    "tests/gift_test.h": "3a5b5c17fc70a981847081c5bc474f6d244a738e66af68cf0406412860b5a4a6",
+    "tests/journey_test.c": "ab6967784dc42a895c72f69c4467c799ca870ab4be55d0930aa3dd0259a82d20",
+    "tests/map_flush_render.c": "1f3cf447d21739179e422ac0922e22760c4c2d91a27785fad269aa7f5f9337c8",
+    "tests/rom_runner.c": "7697fcd7070870a6a6dfb66f0ee10958e86562f518dd78420e8d47c053536099",
+    "tests/sea_render_test.c": "0ab202c1bd53d2b7b2f55e586002ac137c428b2e87d1c01f8ddb807e1f8e290b",
+    "tests/sea_rules_test.c": "39dcb609c012209b4f7a64da27f00ac5385db469c124405da779876aa3387245",
+    "tests/state_edges.c": "01cf3c85e31c818392c81825ed2d5281fec9b4e81c900ef701c8a7098c6b9821",
+    "tests/trail_balance.c": "b6a0f71a71c35704d18d264d1f8e002a9220e34c36bc7b26c789fe43eaaae1f1",
+    "tests/ui_pages_render_test.c": "56b5fa2b5ed359ba73da2a8112d338b65994805b54fdf44e54eb0c0f04810144",
+    "tests/upgrade_render_test.c": "e84b1f65b2643411e31b1dd306b31ee5f47498e546a30d894aff287d32694481",
+    "tests/walk_upgrade.h": "b45f50edad06a029bb7e48cdd3a2c0803b70943f5c58550086d22e4d5ffdb2d2",
+    "tests/watch_render_test.c": "ec57363ce4c98f152d0405bf8cd94d002c971db6156569a981fa24f6b5db3094"
+  },
+  "test_inputs": {
+    "scripts/continuity_cases.py": "ca318d4dc7c4c5a170f2c5c4d3f3fdc20f4537cd9e0dfdd240379df6d34d4d3d",
+    "scripts/device_cases.py": "d3ffdff86b7f9d678ceb9fabab2ece981954390e5bfd771f6497898733b5afb9",
+    "scripts/fieldbook_cases.py": "0cd85aafd05df8a48ae41a238788bcd09fabb65ca2c61065d283c13f2c370121",
+    "scripts/recovery_cases.py": "7da1e7ed0869ba5800a65c52f85a7e610ef5507d53a53dca1101d1d7c1dc929b",
+    "scripts/repair_cases.py": "620c8b7256c22496857ef7e24ffe583a36c14c02a373995ff06f62ac2b7bc353",
+    "scripts/upgrade_cases.py": "69e55bdb158a5297b93cd47e92b6b8a426a9e3e87b4b4ea24f9c78bf63bf6a81",
+    "scripts/test.py": "0b20472cf13bfd408ab424ce4cfc7184d28bb31c9b82eab243c50474c9d421bd",
+    "scripts/device_audit.py": "52ecb731fcb285a52400cc54ab1c06136983f12c6f67df519841e282f9737253",
+    "scripts/qemu_session.py": "cb6df6f09604fa2e6a74405af65a299135050b4b9f97d1687250a97d490b26f8",
+    "scripts/run.py": "fd9c2cbb2a09b91d3d2b557c965de0fb035a64e4ace49d70d0678e019ed745a5",
+    "scripts/evidence.py": "0168e1081a3ef7a53a429727719961ea8b67ce6a7e225c530249b04474890de9",
+    "scripts/check_collection.py": "ad875349dbd56c5f90e794a4d9c291f572c299b3600e5a9ff86331e47b04cc75",
+    "scripts/check_rewards.py": "2d17084647b234cdccf36689c7ca22976e5f921cce66d604eabd14787eba9bde",
+    "tests/case_catalog.json": "3224ab82d720d2943579cc61a19b3702a46bc85595da2ee3e918ae05d7309633",
+    "tests/game_extensions.json": "815eb6bc7997caa03f62f95a1e309bb91ddd1b37791a015a7307c58e7bc9a302",
+    "tests/storage_cases.json": "684bdd9b8da5668ad975fa53dbb0aae0d5afac716e33e28c673f28726c75192a"
+  },
+  "jobs": 2,
+  "evidence": "run-20261231-184651-734250",
+  "seconds": 20.56,
+  "evidence_files": {
+    "marks/audio.wav": {
+      "bytes": 3442300,
+      "sha256": "d90d67c11a52b4b0d411946dde7d0fb87f497faf04d7f6f8cec582967c22d08c"
+    },
+    "marks/events.json": {
+      "bytes": 4045,
+      "sha256": "af91c26aa3d22a03957d8697d22995bf40027ea7f12214a2374a7e85f228f6e8"
+    },
+    "marks/inner.png": {
+      "bytes": 7116,
+      "sha256": "1708c89089adee2fab16c7a83e3a0e95d3d508559fdb9f1e5989afc60e0113c7"
+    },
+    "marks/inner.ppm": {
+      "bytes": 921615,
+      "sha256": "06292fd7cfea982464ea4bd0366c14eacd01a1443f226ad6d6546ccce325fced"
+    },
+    "marks/outer.png": {
+      "bytes": 7067,
+      "sha256": "df4e00729a598844bd769caeb842255988e1cba690ef3ada89b51dd2099197d3"
+    },
+    "marks/outer.ppm": {
+      "bytes": 921615,
+      "sha256": "2bc55bce79ca0a97ebda907746ecf8930f5330f939863d75ac084490bf54da84"
+    },
+    "marks/qemu.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "marks/replay_route.png": {
+      "bytes": 6630,
+      "sha256": "99f5ece8e1d103d75cde2d361d6152d25de6a7a86817b198a406d4eb54f33c99"
+    },
+    "marks/replay_route.ppm": {
+      "bytes": 921615,
+      "sha256": "138e6421de4ff7a1d4c280d2101a6b6e629d7a3f8c64db0bc94bd74dec2659cc"
+    },
+    "marks/sea-result.png": {
+      "bytes": 5188,
+      "sha256": "dba831bfd1cc8edc2f3425b9d6eae23dac3e9a0b1748384267578fa965994e01"
+    },
+    "marks/sea-result.ppm": {
+      "bytes": 921615,
+      "sha256": "f6fc372e3d46707ebf01d9539748d16b2970646b4500221d998fc8f5f72a9ace"
+    },
+    "marks/serial.log": {
+      "bytes": 7068,
+      "sha256": "639afc56e27c31bfd4a75c18059d878264aa20482f3c9ebd8ba17e714e64d0b4"
+    }
+  },
+  "total": 1,
+  "passed": 1,
+  "failed": []
+}

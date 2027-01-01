@@ -1,0 +1,9 @@
+[
+  {
+    "id": "SOAK-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SOAK-01",
+    "expected": "240 random key events over a minute keep the kernel alive and the queues drained",
+    "actual": "phase=7 ins=6191117->41673981 kq=0 iq=0 fault=0"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "RESET-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case RESET-01",
+    "expected": "two quit-to-title cycles restart cleanly into a new walk",
+    "actual": "phase=0 score=0"
+  }
+]

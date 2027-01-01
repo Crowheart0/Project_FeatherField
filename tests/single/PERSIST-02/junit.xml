@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="0"><testcase name="PERSIST-02" classname="QEMU ARM926 / PL050 + QMP"><system-out>watchpoint=0x10c0000, stop=debug, interrupted=[2147549184, 3, 2147549184, 2147549184], unaffected=3/3, reloaded habitat=1</system-out></testcase></testsuite>

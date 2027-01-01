@@ -1,0 +1,12 @@
+[
+  {
+    "id": "SNAP-08",
+    "purpose": "从调查暂停进入换装，改发型并快照，再换发型及音效开关，读回后逐层退出",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-08",
+    "expected": "恢复发型与换装行，保留当前音效开关，退出后调查仍有 9 点体力且没有多记照片",
+    "actual": "row=1, hair=1->2->1, mute=1, phase=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-134239-317716/bookmarks/"
+  }
+]

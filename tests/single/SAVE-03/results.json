@@ -1,0 +1,12 @@
+[
+  {
+    "id": "SAVE-03",
+    "purpose": "空槽读档",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SAVE-03",
+    "expected": "拒绝载入，分数、体力和记录不变，返回暂停菜单后清除读档错误",
+    "actual": "error=1->0 screen=2 score=0->0 energy=9->9",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261231-141114-160493/save_edges/"
+  }
+]
