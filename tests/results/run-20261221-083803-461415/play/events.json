@@ -1,0 +1,372 @@
+[
+  {
+    "t": 1.449,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.589,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.74,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.881,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.032,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.173,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.325,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.465,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.617,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.758,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.667,
+    "key": "z",
+    "hold_ms": 180
+  },
+  {
+    "t": 3.669,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.789,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.962,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.082,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.255,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.376,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.548,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.669,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.842,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.962,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.135,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.255,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.428,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.548,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.721,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.842,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.015,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.135,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.308,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.429,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.601,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.722,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.894,
+    "key": "z",
+    "hold_ms": 180
+  },
+  {
+    "t": 7.526,
+    "key": "z",
+    "hold_ms": 80
+  },
+  {
+    "t": 8.42,
+    "key": "v",
+    "hold_ms": 250
+  },
+  {
+    "t": 9.522,
+    "key": "right",
+    "hold_ms": 190
+  },
+  {
+    "t": 10.378,
+    "key": "f5",
+    "hold_ms": 250
+  },
+  {
+    "t": 10.43,
+    "key": "z",
+    "hold_ms": 180
+  },
+  {
+    "t": 10.889,
+    "keys": [
+      "left"
+    ],
+    "down": true
+  },
+  {
+    "t": 11.009,
+    "keys": [
+      "left"
+    ],
+    "down": false
+  },
+  {
+    "t": 11.182,
+    "keys": [
+      "left"
+    ],
+    "down": true
+  },
+  {
+    "t": 11.303,
+    "keys": [
+      "left"
+    ],
+    "down": false
+  },
+  {
+    "t": 11.475,
+    "key": "z",
+    "hold_ms": 180
+  },
+  {
+    "t": 11.808,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 11.844,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 11.844,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 11.935,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 12.426,
+    "key": "z",
+    "hold_ms": 80
+  },
+  {
+    "t": 13.422,
+    "key": "f9",
+    "hold_ms": 250
+  },
+  {
+    "t": 14.378,
+    "key": "m",
+    "hold_ms": 80
+  },
+  {
+    "t": 14.378,
+    "key": "p",
+    "hold_ms": 250
+  },
+  {
+    "t": 15.685,
+    "key": "left",
+    "hold_ms": 500
+  },
+  {
+    "t": 17.591,
+    "key": "p",
+    "hold_ms": 250
+  },
+  {
+    "t": 19.793,
+    "key": "x",
+    "hold_ms": 300
+  },
+  {
+    "t": 20.397,
+    "key": "x",
+    "hold_ms": 300
+  },
+  {
+    "t": 21.403,
+    "key": "x",
+    "hold_ms": 300
+  },
+  {
+    "t": 22.411,
+    "key": "ret",
+    "hold_ms": 300
+  }
+]

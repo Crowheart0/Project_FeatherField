@@ -1,0 +1,207 @@
+[
+  {
+    "t": 1.286,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.426,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.578,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.718,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.87,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.01,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.162,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.303,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.456,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.596,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.949,
+    "key": "z",
+    "hold_ms": 120
+  },
+  {
+    "t": 2.952,
+    "keys": [
+      "left"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.072,
+    "keys": [
+      "left"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.245,
+    "keys": [
+      "left"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.366,
+    "keys": [
+      "left"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.539,
+    "keys": [
+      "left"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.66,
+    "keys": [
+      "left"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.833,
+    "keys": [
+      "left"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.953,
+    "keys": [
+      "left"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.126,
+    "key": "z",
+    "hold_ms": 120
+  },
+  {
+    "t": 4.331,
+    "keys": [
+      "left"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.45,
+    "keys": [
+      "left"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.451,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.572,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.046,
+    "keys": [
+      "right",
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.298,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.334,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.335,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.425,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.915,
+    "key": "z",
+    "hold_ms": 80
+  }
+]

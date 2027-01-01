@@ -1,0 +1,190 @@
+[
+  {
+    "t": 1.431,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.572,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.723,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.864,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.015,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.155,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.308,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.448,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.6,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.74,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.093,
+    "keys": [
+      "esc"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.234,
+    "keys": [
+      "esc"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.385,
+    "key": "p",
+    "hold_ms": 80
+  },
+  {
+    "t": 3.436,
+    "key": "m",
+    "hold_ms": 80
+  },
+  {
+    "t": 3.838,
+    "key": "p",
+    "hold_ms": 80
+  },
+  {
+    "t": 5.398,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.518,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.64,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.761,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.882,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.003,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.426,
+    "key": "m",
+    "hold_ms": 80
+  },
+  {
+    "t": 6.477,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.598,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.72,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 6.841,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  },
+  {
+    "t": 6.962,
+    "keys": [
+      "up"
+    ],
+    "down": true
+  },
+  {
+    "t": 7.083,
+    "keys": [
+      "up"
+    ],
+    "down": false
+  }
+]
