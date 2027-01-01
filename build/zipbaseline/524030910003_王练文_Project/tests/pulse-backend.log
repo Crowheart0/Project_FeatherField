@@ -1,0 +1,5 @@
+pulseaudio: set_sink_input_volume() failed
+pulseaudio: Reason: Invalid argument
+pulseaudio: set_sink_input_mute() failed
+pulseaudio: Reason: Invalid argument
+qemu-system-arm: terminating on signal 15 from pid 515 (python3)

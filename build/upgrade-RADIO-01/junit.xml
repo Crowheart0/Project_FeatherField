@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="FeatherOS" tests="1" failures="0"><testcase name="RADIO-01" classname="QEMU ARM926 / PL050 + QMP"><system-out>tracks=4-&gt;6-&gt;4-&gt;6, position=39611-&gt;83711, rms=1977.9</system-out></testcase></testsuite>

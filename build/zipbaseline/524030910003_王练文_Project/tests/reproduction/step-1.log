@@ -1,0 +1,8 @@
+Built /var/tmp/feather-clean-jror7zzo/524030910003_王练文_Project/build/feather.gba (524288 bytes); ARM-only, BIOS-free, original assets
+Music 0: nature-loop.wav, 505827 frames
+Music 1: lake-reeds.wav, 381024 frames
+Music 2: mountain-echo.wav, 403515 frames
+Music 3: snow-bells.wav, 476280 frames
+   text	   data	    bss	    dec	    hex	filename
+  37080	4057588	2615588	6710256	 6663f0	build/kernel.elf
+Built build/kernel.elf and build/feather.gba

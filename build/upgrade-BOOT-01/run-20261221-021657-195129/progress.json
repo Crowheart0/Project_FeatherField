@@ -1,0 +1,12 @@
+{
+  "BOOT-01": {
+    "id": "BOOT-01",
+    "purpose": "启动系统，读取 PL011",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOOT-01",
+    "expected": "BOOT 标记，内核自测失败数 0",
+    "actual": "140 / 140 assertions, failures=[], unregistered=[]",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20261221-021657-195129/boot/"
+  }
+}

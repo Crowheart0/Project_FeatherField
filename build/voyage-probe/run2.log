@@ -1,0 +1,15 @@
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 4 day 1 time 0 energy 8 seen 0x1
+PLAN 8 day 1 time 0 energy 5 seen 0x11
+STEP travel0 trip 12 phase 7
+STEP at-dock trip 12 phase 7 map 0
+STEP port trip 12 phase 14
+STEP sailed trip 12 phase 7
+SAILED map 12 phase 7 trip 12 day 3 seen 0x7
+DIALOG phase 8 step 0
+RET 0 ic 214 -> 215 phase 1 day 3 seen 0x7
+RET 1 ic 215 -> 216 phase 1 day 1 seen 0x0
+RET 2 ic 216 -> 217 phase 1 day 1 seen 0x0
+DOWN 0 ic 217 -> 218 phase 1 sel 1
+DOWN 1 ic 218 -> 219 phase 1 sel 2
+DOWN 2 ic 219 -> 220 phase 1 sel 0

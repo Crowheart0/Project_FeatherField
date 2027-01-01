@@ -1,0 +1,16 @@
+{
+  "started": "2026-12-21T02:16:57.660116+00:00",
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)",
+  "sha256": {
+    "kernel.elf": "93669f98042d8667633fc33a368a49f1b149d1cb37b39ca4e99bb4647694d616",
+    "feather.gba": "4d72aae3f3dfbe1c0433fb118215320240017c011c6e182c3842243858942692",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "jobs": 2,
+  "evidence": "run-20261221-021657-767270",
+  "seconds": 7.79,
+  "total": 1,
+  "passed": 1,
+  "failed": []
+}

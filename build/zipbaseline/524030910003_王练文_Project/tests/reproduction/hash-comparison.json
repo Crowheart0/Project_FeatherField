@@ -1,0 +1,14 @@
+{
+  "build/kernel.elf": {
+    "original": "b4e90b3dd39539c45329a77ad9128bc1a5c2fc48d489aee2acb6b49c65d0d511",
+    "clean": "b4e90b3dd39539c45329a77ad9128bc1a5c2fc48d489aee2acb6b49c65d0d511"
+  },
+  "build/feather.gba": {
+    "original": "070719026e427b91d7a0f7289c710ed097b657b16aaa5ccdb5bd67ad3b3d0391",
+    "clean": "070719026e427b91d7a0f7289c710ed097b657b16aaa5ccdb5bd67ad3b3d0391"
+  },
+  "build/music.pcm": {
+    "original": "98a8d6525570ad3f772e123c66773816faad07e981e09946743de6340f3716b4",
+    "clean": "98a8d6525570ad3f772e123c66773816faad07e981e09946743de6340f3716b4"
+  }
+}

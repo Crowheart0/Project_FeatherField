@@ -1,0 +1,12 @@
+[
+  {
+    "id": "RADIO-01",
+    "purpose": "在辽宁领收音机，关闭音效采样音乐，再往返吉林和辽宁。",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case RADIO-01",
+    "expected": "曲号按 4→6→4→6 切换，PL041 新曲进度递增，末秒 RMS 大于 100。",
+    "actual": "tracks=4->6->4->6, position=39611->83711, rms=1977.9",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-022159-729410/radio/"
+  }
+]

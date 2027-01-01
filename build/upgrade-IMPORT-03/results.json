@@ -1,0 +1,12 @@
+[
+  {
+    "id": "IMPORT-03",
+    "purpose": "取消覆盖旧槽，另存第四槽并在第二次启动读取",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case IMPORT-03",
+    "expected": "新档可用，旧槽字节不变",
+    "actual": "atlas=1690, map=1, original slot unchanged=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-021856-607169/import/"
+  }
+]

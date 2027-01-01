@@ -1,0 +1,12 @@
+{
+  "REPLAY-01": {
+    "id": "REPLAY-01",
+    "purpose": "拍摄欧亚鸲后按 Enter，测试重复、取消与确认",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case REPLAY-01",
+    "expected": "取消保留 6 分，确认后本轮归零、本站和图鉴仍为 1",
+    "actual": "score=6->6->0, trip=0, site=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20261221-021657-767270/restart/"
+  }
+}

@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/test.py", line 127, in run_group
+    else:fn(evidence,record)
+         ~~^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/upgrade_cases.py", line 62, in test_import
+    s.press('a');s.until(lambda:s.state()['menu_screen']==9)
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 309, in until
+    raise TimeoutError('Condition timed out; latest log:\n'+self.log()[-1500:])
+TimeoutError: Condition timed out; latest log:
+=1 score=0 seen=0
+STAT us=16170103 ins=80991047 audio=353908 loops=39831 frames=43 playing=1 track=1 trackpos=322228 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=17170420 ins=86166343 audio=375785 loops=42358 frames=43 playing=1 track=1 trackpos=344105 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=18170449 ins=91329351 audio=397909 loops=44879 frames=43 playing=1 track=1 trackpos=366229 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=19170632 ins=96498503 audio=419909 loops=47403 frames=43 playing=1 track=1 trackpos=7205 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=20170901 ins=101636935 audio=442131 loops=49912 frames=43 playing=1 track=1 trackpos=29427 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=21171226 ins=106799943 audio=463973 loops=52433 frames=43 playing=1 track=1 trackpos=51269 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=22171475 ins=111987527 audio=486094 loops=54966 frames=43 playing=1 track=1 trackpos=73390 effects=3 switches=1 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=13 habitat=0 energy=9 day=1 score=0 seen=0
+

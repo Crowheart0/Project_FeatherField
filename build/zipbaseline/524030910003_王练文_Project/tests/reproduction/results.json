@@ -1,0 +1,282 @@
+[
+  {
+    "id": "CPU-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-01",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-01 PASS"
+  },
+  {
+    "id": "CPU-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-02",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-02 PASS"
+  },
+  {
+    "id": "CPU-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-03",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-03 PASS"
+  },
+  {
+    "id": "CPU-04",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-04",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-04 PASS"
+  },
+  {
+    "id": "CPU-05",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-05",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-05 PASS"
+  },
+  {
+    "id": "CPU-06",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-06",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-06 PASS"
+  },
+  {
+    "id": "CPU-07",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-07",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-07 PASS"
+  },
+  {
+    "id": "CPU-08",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case CPU-08",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST CPU-08 PASS"
+  },
+  {
+    "id": "BUS-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-01",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST BUS-01 PASS"
+  },
+  {
+    "id": "BUS-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-02",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST BUS-02 PASS"
+  },
+  {
+    "id": "BUS-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BUS-03",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST BUS-03 PASS"
+  },
+  {
+    "id": "DMA-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-01",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST DMA-01 PASS"
+  },
+  {
+    "id": "DMA-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-02",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST DMA-02 PASS"
+  },
+  {
+    "id": "DMA-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-03",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST DMA-03 PASS"
+  },
+  {
+    "id": "SCHED-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-01",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST SCHED-01 PASS"
+  },
+  {
+    "id": "QUEUE-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case QUEUE-01",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST QUEUE-01 PASS"
+  },
+  {
+    "id": "SNAP-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-01",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST SNAP-01 PASS"
+  },
+  {
+    "id": "SNAP-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-02",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST SNAP-02 PASS"
+  },
+  {
+    "id": "GAME-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GAME-01",
+    "expected": "kernel self-test assertion passes",
+    "actual": "TEST GAME-01 PASS"
+  },
+  {
+    "id": "BOOT-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case BOOT-01",
+    "expected": "ARM kernel boots and all self-tests pass",
+    "actual": "BOOT + SELFTEST failures=0"
+  },
+  {
+    "id": "MAP-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case MAP-01",
+    "expected": "walk to the Shanghai watcher, talk, enter the field, turn an atlas page and return to the map",
+    "actual": "player 2,4 -> 3,4; region 0"
+  },
+  {
+    "id": "GBA-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GBA-01",
+    "expected": "GBA observation changes score and seen mask",
+    "actual": "{'us': 6034441, 'ins': 29953469, 'audio': 133280, 'loops': 14983, 'frames': 749, 'playing': 1, 'track': 0, 'trackpos': 133280, 'switches': 0, 'snapshot': 0, 'fault': 0, 'phase': 5, 'habitat': 0, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}"
+  },
+  {
+    "id": "INPUT-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-02",
+    "expected": "unmapped key leaves game resources unchanged",
+    "actual": "{'us': 7034647, 'ins': 35101809, 'audio': 155419, 'loops': 17522, 'frames': 876, 'playing': 1, 'track': 0, 'trackpos': 155419, 'switches': 0, 'snapshot': 0, 'fault': 0, 'phase': 1, 'habitat': 0, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}"
+  },
+  {
+    "id": "INPUT-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case INPUT-01",
+    "expected": "PS/2 right key changes GBA habitat",
+    "actual": "{'us': 8034894, 'ins': 40449619, 'audio': 177355, 'loops': 20155, 'frames': 1007, 'playing': 1, 'track': 0, 'trackpos': 177355, 'switches': 0, 'snapshot': 0, 'fault': 0, 'phase': 1, 'habitat': 1, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}"
+  },
+  {
+    "id": "SNAP-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SNAP-03",
+    "expected": "save, observe, restore recovers prior score",
+    "actual": "{'us': 12035670, 'ins': 47300179, 'audio': 265504, 'loops': 30756, 'frames': 1537, 'playing': 1, 'track': 0, 'trackpos': 265504, 'switches': 0, 'snapshot': 1, 'fault': 0, 'phase': 1, 'habitat': 1, 'energy': 8, 'day': 1, 'score': 6, 'seen': 1}"
+  },
+  {
+    "id": "DISPLAY-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DISPLAY-01",
+    "expected": "PL110 renders nonuniform 640x480 game image",
+    "actual": "screen.ppm: 921615 bytes"
+  },
+  {
+    "id": "GBA-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case GBA-02",
+    "expected": "three days end in results and Start resets the trip",
+    "actual": "end={'us': 19037081, 'ins': 85158369, 'audio': 419954, 'loops': 49328, 'frames': 2466, 'playing': 1, 'track': 0, 'trackpos': 357803, 'switches': 0, 'snapshot': 1, 'fault': 0, 'phase': 2, 'habitat': 0, 'energy': 9, 'day': 3, 'score': 6, 'seen': 1}; restart={'us': 20037251, 'ins': 90487295, 'audio': 441930, 'loops': 51952, 'frames': 2597, 'playing': 1, 'track': 0, 'trackpos': 379779, 'switches': 0, 'snapshot': 1, 'fault': 0, 'phase': 1, 'habitat': 0, 'energy': 9, 'day': 1, 'score': 0, 'seen': 0}"
+  },
+  {
+    "id": "STRATEGY-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case STRATEGY-01",
+    "expected": "browsing is free; travel costs 1; repeated observation costs 1 extra; browsing does not reset alert",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 1, 'selection': 1, 'energy': 4, 'day': 1, 'time': 0, 'score': 10, 'seen': 24, 'observations': 2, 'message': 0, 'redraws': 30, 'input_count': 27, 'location': 1, 'alert': 2, 'focus_ticks': 72, 'focus_pos': 46, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 1621923052, 'airborne': 0, 'flight_ticks': 0, 'bird_x': 0, 'bird_y': 0, 'camera_x': 0, 'camera_y': 0, 'flight_dx': 0, 'flight_dy': 0, 'region': 0, 'unlocked': 1, 'map_x': 3, 'map_y': 4, 'facing': 2, 'atlas_seen': 25, 'atlas_page': 1, 'region_seen_0': 25, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'cleared_mask': 1, 'journal_return': 1, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 3, 'flight_count': 0, 'earned_badges': 0}"
+  },
+  {
+    "id": "FOCUS-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-01",
+    "expected": "meter animates and stays visible; holding the entry key does not record or consume attempts",
+    "actual": "{'magic': 1178943828, 'phase': 4, 'habitat': 0, 'selection': 0, 'energy': 9, 'day': 1, 'time': 0, 'score': 0, 'seen': 0, 'observations': 0, 'message': 7, 'redraws': 35, 'input_count': 31, 'location': 0, 'alert': 0, 'focus_ticks': 59, 'focus_pos': 14, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 971144760, 'airborne': 0, 'flight_ticks': 132, 'bird_x': 100, 'bird_y': 45, 'camera_x': 106, 'camera_y': 64, 'flight_dx': 4294967294, 'flight_dy': 1, 'region': 0, 'unlocked': 1, 'map_x': 3, 'map_y': 4, 'facing': 2, 'atlas_seen': 25, 'atlas_page': 1, 'region_seen_0': 25, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'cleared_mask': 1, 'journal_return': 1, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 3, 'flight_count': 0, 'earned_badges': 0}; dark_bar_pixels=[7728, 7728, 7728, 7728]"
+  },
+  {
+    "id": "FOCUS-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-02",
+    "expected": "free clean cancel; three misses cost exactly 1; cancel after miss also costs 1",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 0, 'selection': 0, 'energy': 7, 'day': 1, 'time': 0, 'score': 0, 'seen': 0, 'observations': 0, 'message': 9, 'redraws': 48, 'input_count': 45, 'location': 0, 'alert': 0, 'focus_ticks': 29, 'focus_pos': 7, 'focus_dir': 0, 'focus_misses': 1, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 1426095963, 'airborne': 0, 'flight_ticks': 21, 'bird_x': 156, 'bird_y': 59, 'camera_x': 106, 'camera_y': 64, 'flight_dx': 4294967294, 'flight_dy': 4294967295, 'region': 0, 'unlocked': 1, 'map_x': 3, 'map_y': 4, 'facing': 2, 'atlas_seen': 25, 'atlas_page': 1, 'region_seen_0': 25, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'cleared_mask': 1, 'journal_return': 1, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 3, 'flight_count': 0, 'earned_badges': 0}"
+  },
+  {
+    "id": "FOCUS-03",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-03",
+    "expected": "snapshot restores an in-progress focus attempt; it remains playable",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 0, 'selection': 0, 'energy': 8, 'day': 1, 'time': 0, 'score': 6, 'seen': 1, 'observations': 1, 'message': 1, 'redraws': 52, 'input_count': 48, 'location': 0, 'alert': 1, 'focus_ticks': 72, 'focus_pos': 23, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 2094634382, 'airborne': 0, 'flight_ticks': 0, 'bird_x': 0, 'bird_y': 0, 'camera_x': 0, 'camera_y': 0, 'flight_dx': 0, 'flight_dy': 0, 'region': 0, 'unlocked': 1, 'map_x': 3, 'map_y': 4, 'facing': 2, 'atlas_seen': 25, 'atlas_page': 1, 'region_seen_0': 25, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'cleared_mask': 1, 'journal_return': 1, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 4, 'flight_count': 0, 'earned_badges': 0}"
+  },
+  {
+    "id": "FOCUS-04",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FOCUS-04",
+    "expected": "bird becomes sharper near green while cost panel remains unchanged; no automatic recording",
+    "actual": "bird_pixel_difference=843360.0, panel_unchanged=True"
+  },
+  {
+    "id": "HAPPY-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case HAPPY-01",
+    "expected": "success animates once; extra keys do not charge or advance day; snapshot resumes happy animation",
+    "actual": "{'magic': 1178943828, 'phase': 1, 'habitat': 0, 'selection': 0, 'energy': 8, 'day': 1, 'time': 0, 'score': 6, 'seen': 1, 'observations': 1, 'message': 1, 'redraws': 58, 'input_count': 53, 'location': 0, 'alert': 1, 'focus_ticks': 72, 'focus_pos': 26, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 0, 'random_state': 282169190, 'airborne': 0, 'flight_ticks': 18, 'bird_x': 174, 'bird_y': 60, 'camera_x': 106, 'camera_y': 64, 'flight_dx': 2, 'flight_dy': 4294967295, 'region': 0, 'unlocked': 1, 'map_x': 3, 'map_y': 4, 'facing': 2, 'atlas_seen': 25, 'atlas_page': 1, 'region_seen_0': 25, 'region_seen_1': 0, 'region_seen_2': 0, 'region_seen_3': 0, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'cleared_mask': 1, 'journal_return': 1, 'trip_region': 0, 'map_book': 0, 'route_cursor': 0, 'badge_page': 0, 'badges': 1, 'boss_mask': 0, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 5, 'flight_count': 0, 'earned_badges': 0}"
+  },
+  {
+    "id": "TRACK-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRACK-01",
+    "expected": "first lock is free, running out of time costs one, restore and finish the second exposure",
+    "actual": "track_left=83, escaped_energy=8, restored_left=80, success_energy=6"
+  },
+  {
+    "id": "ASSIGN-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ASSIGN-01",
+    "expected": "clean gold shutter on the assigned egret earns one stamp, duplicate observation earns none",
+    "actual": "stamps=1, score=8, seen=16"
+  },
+  {
+    "id": "FLIGHT-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case FLIGHT-01",
+    "expected": "move the frame, lock a moving bird, then use the focus meter and record once",
+    "actual": "framed at 196,43; score=6, energy=8"
+  },
+  {
+    "id": "ASSIST-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case ASSIST-01",
+    "expected": "twelve-key code toggles free travel without awarding badges",
+    "actual": "1"
+  },
+  {
+    "id": "REGION-AUDIO-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case REGION-AUDIO-01",
+    "expected": "four tracks, same-area continuity, muted position frozen after restore",
+    "actual": "[0, 1, 2, 3]"
+  },
+  {
+    "id": "AUDIO-02",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-02",
+    "expected": "pause produces silence, resume produces sound, game keeps executing",
+    "actual": "mute_rms=0.00, resumed_rms=3015.4, game_progress=True"
+  },
+  {
+    "id": "AUDIO-01",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-01",
+    "expected": "every 200ms active audio window is non-silent during game input",
+    "actual": "minimum_window_rms=1259.7, windows=57, rate=44100, channels=2, audio_delta=352726"
+  }
+]

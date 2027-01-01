@@ -1,0 +1,17 @@
+{
+  "native_strict_compile": "PASS (-O2 -Wall -Wextra -Werror)",
+  "native_sanitizers": "PASS (AddressSanitizer + UndefinedBehaviorSanitizer)",
+  "art_sha256": "06e9481f40add7eb21b005b6e9d79dac6e16073126038214bc2945868683d0af",
+  "preview": "dumpling-birds.png",
+  "notes": "Original code-drawn pixel art; continuous silhouette, no separate head/neck. Preview is a crop of the shared native renderer, not a QEMU screenshot.",
+  "game_renderer_sha256": "8cf19559062b6be72335542310bd579e621418ed7d1f5c74aea48160342705b1",
+  "focus_preview": "focus-preview.png",
+  "focus_incremental_render": "PASS: 600 ticks with changing blur and bounces, plus transition to second shutter, match full redraw pixel-for-pixel",
+  "focus_effects_sha256": "6e5238dc25ae74822724ded947cc26594d7a18ded74245d1a376fe89c0352604",
+  "focus_feedback_preview": "focus-feedback.png",
+  "field_assignment_preview": "field-assignment.png (actual QEMU captures of TRACK-01 and G10)",
+  "flight_art_sha256": "b5e95db8961b8e210ab24f0708aa51fc9b5333ef8ddb6a260bb33c4f655bc63a",
+  "overworld_art_sha256": "7fbcc209a33252eb81db4cd09481f0f03337078e26a73c3ccabdb9b845500b68",
+  "journey_preview": "province-journey.png (the landscape from each of the 12 keyboard-driven QEMU map captures in G11)",
+  "province_landscapes_sha256": "3d4fc94ccad21830bde5a639557a3152c8e1e83e4d43ba692b4d0f33052fba75"
+}

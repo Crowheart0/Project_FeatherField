@@ -1,0 +1,39 @@
+arrived 3 assist 1
+survey 3 1
+pre-watch 1 hab 0 sel 0 energy 9 seen 0x0
+post-watch seen 0x1
+pre-watch 1 hab 0 sel 1 energy 9 seen 0x1
+post-watch seen 0x3
+pre-watch 1 hab 0 sel 2 energy 9 seen 0x3
+HANG-STATE phase 1 hab 0 sel 2 seen 0x3 energy 9 msg 4 input_count 30 random 83172741 flight_guard 0 time_chain 0 guide_step 0
+POST-KEY hab 1 sel 2 input_count 31
+POST-KEY hab 2 sel 2 input_count 32
+POST-KEY hab 0 sel 2 input_count 33
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/voyage_debug.py", line 56, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/voyage_debug.py", line 39, in main
+    observe_at(s, 2)
+    ~~~~~~~~~~^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/voyage_debug.py", line 19, in observe_at
+    s.observe()
+    ~~~~~~~~~^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 251, in observe
+    if self.start_watch(180,wanted=6 if flying else None)==6:
+       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 167, in start_watch
+    self.until(lambda:self.state()['phase'] in (4,6))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 264, in until
+    raise TimeoutError('Condition timed out; latest log:\n'+self.log()[-1500:])
+TimeoutError: Condition timed out; latest log:
+=618443 loops=50430 frames=2521 playing=1 track=1 trackpos=106536 effects=34 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+STAT us=29039600 ins=104242676 audio=640625 loops=52216 frames=2610 playing=1 track=1 trackpos=128718 effects=34 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+STAT us=30039918 ins=107855400 audio=662595 loops=54004 frames=2700 playing=1 track=1 trackpos=150688 effects=34 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+STAT us=31040153 ins=111504975 audio=684776 loops=55804 frames=2790 playing=1 track=1 trackpos=172869 effects=34 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+STAT us=32040241 ins=114955907 audio=706707 loops=57513 frames=2875 playing=1 track=1 trackpos=194800 effects=34 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+STAT us=33040293 ins=118575264 audio=728912 loops=59300 frames=2965 playing=1 track=1 trackpos=217005 effects=34 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+STAT us=34040428 ins=122136286 audio=750907 loops=61061 frames=3053 playing=1 track=1 trackpos=239000 effects=34 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+STAT us=35040876 ins=125703954 audio=772869 loops=62827 frames=3141 playing=1 track=1 trackpos=260962 effects=35 switches=1 snapshot=0 fault=0 phase=1 habitat=0 energy=9 day=1 score=10 seen=3
+

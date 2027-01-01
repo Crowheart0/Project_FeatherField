@@ -1,0 +1,44 @@
+[
+  {
+    "t": 1.359,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.48,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.602,
+    "keys": [
+      "a"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.742,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.992,
+    "keys": [
+      "a"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.113,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  }
+]
