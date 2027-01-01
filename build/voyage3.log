@@ -1,0 +1,16 @@
+STEP on-map
+STEP survey-start 0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 4 day 1 time 0 energy 8 seen 0x1
+PLAN 8 day 1 time 0 energy 5 seen 0x11
+STEP survey-done 0x111 1
+STEP to-map
+STEP gift 0x1 1
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 167, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 138, in main
+    assert st['trip_region'] == 12 and st['day'] == 1 and not st['seen'], st
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'magic': 1178943828, 'phase': 1, 'habitat': 0, 'selection': 0, 'energy': 7, 'day': 3, 'time': 2, 'score': 22, 'seen': 7, 'observations': 3, 'message': 6, 'redraws': 218, 'input_count': 224, 'location': 0, 'alert': 1, 'focus_ticks': 72, 'focus_pos': 47, 'focus_dir': 0, 'focus_misses': 0, 'focus_stage': 0, 'follow_left': 0, 'stamps': 4, 'random_state': 892419036, 'airborne': 0, 'flight_ticks': 220, 'bird_x': 148, 'bird_y': 67, 'camera_x': 148, 'camera_y': 67, 'flight_dx': 4294967294, 'flight_dy': 1, 'region': 12, 'unlocked': 4, 'map_x': 5, 'map_y': 3, 'facing': 2, 'atlas_seen': 62239, 'atlas_page': 0, 'region_seen_0': 273, 'region_seen_1': 15, 'region_seen_2': 59, 'region_seen_3': 7, 'region_seen_4': 0, 'region_seen_5': 0, 'region_seen_6': 0, 'region_seen_7': 0, 'region_seen_8': 0, 'region_seen_9': 0, 'region_seen_10': 0, 'region_seen_11': 0, 'region_seen_12': 0, 'cleared_mask': 15, 'journal_return': 1, 'trip_region': 12, 'map_book': 12, 'route_cursor': 0, 'badge_page': 0, 'badges': 16739, 'boss_mask': 4, 'cheat_step': 0, 'assist': 0, 'tide_pass': 0, 'time_chain': 0, 'flight_guard': 0, 'clean_count': 15, 'flight_count': 10, 'earned_badges': 0, 'world_ticks': 40, 'flush_ticks': 0, 'wild_slot': 0, 'encounter': 0, 'notice': 3, 'start_habitat': 0, 'wardrobe_row': 0, 'gender': 0, 'hair': 0, 'hat': 0, 'shirt': 0, 'pants': 0, 'guide_step': 0, 'reply': 0, 'branch': 0, 'tutorial_page': 0, 'guide_seen': 15, 'tutorial_seen': 1, 'idle_ticks': 314, 'sound_event': 59137, 'reward_flags': 15, 'filter': 1, 'pin': 2, 'bonus_track': 0, 'pause_return': 0, 'menu_row': 0, 'menu_screen': 0, 'save_request': 0, 'save_result': 0, 'save_slots_0': 0, 'save_slots_1': 0, 'save_slots_2': 0, 'save_slots_3': 0, 'crew': 15}

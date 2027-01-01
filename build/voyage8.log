@@ -1,0 +1,31 @@
+STEP on-map
+STEP survey-start 0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 4 day 1 time 0 energy 8 seen 0x1
+PLAN 8 day 1 time 0 energy 5 seen 0x11
+STEP survey-done 0x111 1
+STEP to-map
+STEP gift 0x1 1
+SEA survey fresh 1 0x0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 1 day 1 time 0 energy 8 seen 0x1
+PLAN 2 day 2 time 1 energy 9 seen 0x3
+PLAN 3 day 2 time 1 energy 6 seen 0x7
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 172, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 142, in main
+    survey_plan(s, [0, 1, ('rest', 1), 2, 3, ('rest', 1), 4])
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 50, in survey_plan
+    observe_at(s, item)
+    ~~~~~~~~~~^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 29, in observe_at
+    s.observe(gold=gold)
+    ~~~~~~~~~^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 255, in observe
+    after=self.lock_focus(gold=gold)
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 248, in lock_focus
+    raise TimeoutError('Focus meter did not reach its target')
+TimeoutError: Focus meter did not reach its target

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/test.py", line 38, in <module>
+    CATALOG=unique(list(BASE.items())+list(STORAGE.items())+list(EXT.items()))
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/test.py", line 26, in unique
+    if key in result:raise ValueError(f'duplicate ID: {key}')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: duplicate ID: SNAP-06

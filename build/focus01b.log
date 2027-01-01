@@ -1,0 +1,16 @@
+SW attempt 0 phase 1
+SW after z1 16
+SW centered cam 0
+SW after z2 6
+SW attempt 0 phase 1
+SW after z1 16
+SW centered cam 20
+FOCUS-01 FAIL Condition timed out; latest log:
+25044054 ins=95599274 audio=552404 loops=48100 frames=2405 playing=1 track=0 trackpos=46577 effects=26 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=26044381 ins=100039403 audio=574380 loops=50298 frames=2514 playing=1 track=0 trackpos=68553 effects=26 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=27044631 ins=104438572 audio=596409 loops=52476 frames=2623 playing=1 track=0 trackpos=90582 effects=26 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=28044849 ins=108649312 audio=618620 loops=54556 frames=2727 playing=1 track=0 trackpos=112793 effects=26 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=29044973 ins=113087393 audio=640652 loops=56753 frames=2837 playing=1 track=0 trackpos=134825 effects=26 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=30045139 ins=117498850 audio=662652 loops=58937 frames=2946 playing=1 track=0 trackpos=156825 effects=26 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+STAT us=31045269 ins=121855011 audio=684648 loops=61094 frames=3054 playing=1 track=0 trackpos=178821 effects=26 switches=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=1 energy=8 day=1 score=6 seen=1
+

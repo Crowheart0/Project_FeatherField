@@ -1,0 +1,16 @@
+{
+  "model": "facebook/musicgen-small",
+  "revision": "4c8334b02c6ec4e8664a91979669a501ec497792",
+  "seed": 20261127,
+  "prompt": "Peaceful instrumental ambient music for birdwatching in a forest at sunrise. Soft flute melodies like songbirds answering each other, delicate wooden mallets, gentle acoustic harp, warm sustained harmonies. Quiet distant birds chirping, leaves rustling in a soft breeze, a natural woodland atmosphere. Slow spacious pentatonic melody, calm and curious, soft dynamics, no drums, no vocals, no speech. A continuous gentle musical bed suitable for a relaxing nature exploration game.",
+  "sample_rate": 32000,
+  "duration_seconds": 23.94,
+  "elapsed_seconds": 129.54343609999978,
+  "device": "cpu",
+  "torch_version": "2.12.0+cpu",
+  "model_weights_license": "CC-BY-NC-4.0",
+  "model_card": "https://huggingface.co/facebook/musicgen-small",
+  "paid_service_used": false,
+  "generated_at_utc": "2026-11-27T12:37:39.362177+00:00",
+  "sha256": "646294b7b1e02501fa7e559aec9fe277756ee92f3d2a1d545ce46696f983d07c"
+}

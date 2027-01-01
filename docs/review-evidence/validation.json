@@ -1,0 +1,11 @@
+{
+  "unmodified": "accepted",
+  "zero_all_audio.wav": "accepted",
+  "zero_all_events.json": "accepted",
+  "image_count": 206,
+  "no_images": "accepted",
+  "one_missing_boot_assertion": "rejected: bad device log",
+  "second_lock": "rejected",
+  "after_exit": "accepted",
+  "short": "rejected"
+}

@@ -1,0 +1,16 @@
+STEP on-map
+STEP survey-start 0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 4 day 1 time 0 energy 8 seen 0x1
+PLAN 8 day 1 time 0 energy 5 seen 0x11
+STEP survey-done 0x111 1
+STEP to-map
+STEP gift 0x1 1
+SEA survey fresh 1 0x0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 1 day 1 time 0 energy 8 seen 0x1
+PLAN 2 day 2 time 1 energy 9 seen 0x3
+PLAN 3 day 2 time 1 energy 6 seen 0x7
+PLAN 4 day 3 time 2 energy 9 seen 0xf
+SEA survey done 0x1f 3 7
+PASS G13: four signatures weigh anchor; the pelagic run is cleared and the boat comes home.

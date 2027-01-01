@@ -1,0 +1,10 @@
+PASS rules: PASS: navigation, tracking, timeout, misses, cancel, focus boundaries, all nine birds, three stamps, score 76
+PASS activities: PASS: encounter activity, circular search, directions, familiar revisits, pure state
+PASS ecology: PASS province distributions, unique lists, map/encounter identity, atlas IDs and galliform membership
+PASS exit-prompt: PASS: Liaoning boat prompts before travel; celebration stays on shore
+PASS ui-pages: UI pages regression: 1636 frame comparisons, 0 failures.
+PASS sea-rules: Sea rules: day 174, night 55; Bonin 22, Bulwers 26, streaked 7; 0 failures.
+PASS sea-render: Sea regression: 169 frame comparisons, 0 failures.
+PASS field-flow: PASS: burst cost/timing/timeout, normal focus, lens gate, flight continuity and quick continue
+PASS watch-compositor: Watch compositor passed 1500 masked full/incremental frame checks.
+PASS screen-preview: 

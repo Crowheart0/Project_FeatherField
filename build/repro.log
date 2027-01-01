@@ -1,0 +1,4 @@
+python3 scripts/build.py 0
+python3 scripts/test.py 0
+python3 src/game/check_mgba.py 0
+PASS: clean source rebuild, 68 QEMU cases, mGBA, byte-identical kernel/ROM/PCM

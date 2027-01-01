@@ -1,0 +1,34 @@
+CPU-01 PASS TEST CPU-01 PASS
+CPU-02 PASS TEST CPU-02 PASS
+CPU-03 PASS TEST CPU-03 PASS
+CPU-04 PASS TEST CPU-04 PASS
+CPU-05 PASS TEST CPU-05 PASS
+CPU-06 PASS TEST CPU-06 PASS
+CPU-07 PASS TEST CPU-07 PASS
+CPU-08 PASS TEST CPU-08 PASS
+BUS-01 PASS TEST BUS-01 PASS
+BUS-02 PASS TEST BUS-02 PASS
+BUS-03 PASS TEST BUS-03 PASS
+DMA-01 PASS TEST DMA-01 PASS
+DMA-02 PASS TEST DMA-02 PASS
+DMA-03 PASS TEST DMA-03 PASS
+SCHED-01 PASS TEST SCHED-01 PASS
+QUEUE-01 PASS TEST QUEUE-01 PASS
+SNAP-01 PASS TEST SNAP-01 PASS
+SNAP-02 PASS TEST SNAP-02 PASS
+GAME-01 PASS TEST GAME-01 PASS
+BOOT-01 PASS BOOT + SELFTEST failures=0
+MAP-01 PASS player 2,4 -> 3,4; region 0
+GUIDE-01 PASS outfit=1,1,2,1; talk=0; field=1,1; effects=11->34
+SAVE-01 PASS score=0->0; slot2=0x80010000
+SAVE-02 PASS 0
+SW 1 bird 0 cam 0
+HARNESS FAIL Condition timed out; latest log:
+us=32046368 ins=63448368 audio=706665 loops=63288 frames=3164 playing=1 track=0 trackpos=200838 effects=68 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=33046551 ins=67165540 audio=728745 loops=65127 frames=3256 playing=1 track=0 trackpos=222918 effects=68 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=34046963 ins=70911384 audio=750791 loops=66980 frames=3349 playing=1 track=0 trackpos=244964 effects=68 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=35047430 ins=74573260 audio=772849 loops=68792 frames=3439 playing=1 track=0 trackpos=267022 effects=68 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=36047619 ins=78355955 audio=794875 loops=70657 frames=3532 playing=1 track=0 trackpos=289048 effects=68 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=37047645 ins=82097703 audio=816927 loops=72508 frames=3625 playing=1 track=0 trackpos=311100 effects=68 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+STAT us=38048082 ins=85835355 audio=838966 loops=74357 frames=3717 playing=1 track=0 trackpos=333139 effects=68 switches=0 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=16 habitat=0 energy=9 day=1 score=0 seen=0
+

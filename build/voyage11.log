@@ -1,0 +1,37 @@
+STEP on-map
+STEP survey-start 0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 4 day 1 time 0 energy 8 seen 0x1
+PLAN 8 day 1 time 0 energy 5 seen 0x11
+STEP survey-done 0x111 1
+STEP to-map
+STEP gift 0x1 1
+SEA seawatch open 1
+SEA mark 36 count 1
+SEA mark 37 count 2
+SEA mark 37 count 3
+SEA mark 37 count 4
+SEA mark 35 count 5
+SEA mark 35 count 6
+SEA mark 38 count 7
+SEA mark 38 count 8
+SEA mark 37 count 9
+SEA mark 35 count 10
+SEA mark 38 count 11
+SEA mark 32 count 12
+SEA mark 35 count 13
+SEA mark 35 count 14
+SEA mark 37 count 15
+SEA mark 38 count 16
+SEA mark 32 count 17
+SEA mark 31 count 18
+SEA mark 38 count 19
+SEA mark 36 count 20
+SEA mark 33 count 21
+SEA mark 32 count 22
+SEA mark 32 count 23
+SEA mark 30 count 24
+SEA mark 34 count 25
+SEA seawatch done, marked [30, 31, 32, 33, 34, 35, 36, 37, 38] best 25
+SEA west edge returns to the previous map
+PASS G13: four signatures weigh anchor; the pelagic run is cleared and the boat comes home.

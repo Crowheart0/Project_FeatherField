@@ -1,0 +1,27 @@
+STEP on-map
+STEP survey-start 0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 4 day 1 time 0 energy 8 seen 0x1
+PLAN 8 day 1 time 0 energy 5 seen 0x11
+STEP survey-done 0x111 1
+STEP to-map
+STEP gift 0x1 1
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 168, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 137, in main
+    s.until(lambda: s.state()['day'] == 1 and not s.state()['seen'])
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 264, in until
+    raise TimeoutError('Condition timed out; latest log:\n'+self.log()[-1500:])
+TimeoutError: Condition timed out; latest log:
+ing=1 track=4 trackpos=302465 effects=224 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=131068434 ins=465990849 audio=2890330 loops=235634 frames=11781 playing=1 track=4 trackpos=324632 effects=224 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=132068516 ins=469324081 audio=2912304 loops=237271 frames=11863 playing=1 track=4 trackpos=346606 effects=224 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=133068661 ins=472794833 audio=2934299 loops=238972 frames=11948 playing=1 track=4 trackpos=368601 effects=224 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=134069288 ins=476136257 audio=2956497 loops=240613 frames=12030 playing=1 track=4 trackpos=390799 effects=224 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=135069468 ins=479541169 audio=2978468 loops=242285 frames=12114 playing=1 track=4 trackpos=412770 effects=225 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=136069744 ins=483183649 audio=3000435 loops=244073 frames=12203 playing=1 track=4 trackpos=434737 effects=225 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=137070018 ins=486797457 audio=3022656 loops=245847 frames=12292 playing=1 track=4 trackpos=456958 effects=226 switches=3 snapshot=0 fault=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+

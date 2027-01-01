@@ -1,0 +1,26 @@
+STEP on-map
+STEP survey-start 0
+PLAN 0 day 1 time 0 energy 9 seen 0x0
+PLAN 4 day 1 time 0 energy 8 seen 0x1
+PLAN 8 day 1 time 0 energy 5 seen 0x11
+STEP survey-done 0x111 1
+STEP to-map
+STEP gift 0x1 1
+Traceback (most recent call last):
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 172, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/check_voyage.py", line 138, in main
+    s.until(lambda: s.state()['day'] == 1 and not s.state()['seen'])
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/files/OS/final/524030910003_王练文_Project/524030910003_王练文_Project/scripts/qemu_session.py", line 264, in until
+    raise TimeoutError('Condition timed out; latest log:\n'+self.log()[-1500:])
+TimeoutError: Condition timed out; latest log:
+oops=228439 frames=11421 playing=1 track=4 trackpos=327617 effects=216 switches=3 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=136074729 ins=455576349 audio=3000729 loops=230174 frames=11508 playing=1 track=4 trackpos=349855 effects=216 switches=3 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=137075022 ins=459184013 audio=3022706 loops=231945 frames=11597 playing=1 track=4 trackpos=371832 effects=216 switches=3 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=138075057 ins=462840829 audio=3044698 loops=233740 frames=11687 playing=1 track=4 trackpos=393824 effects=216 switches=3 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=139075268 ins=466433853 audio=3066885 loops=235507 frames=11775 playing=1 track=4 trackpos=416011 effects=216 switches=3 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=140075555 ins=469914541 audio=3088855 loops=237216 frames=11860 playing=1 track=4 trackpos=437981 effects=217 switches=3 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+STAT us=141076020 ins=473338189 audio=3111041 loops=238894 frames=11944 playing=1 track=4 trackpos=460167 effects=217 switches=3 snapshot=0 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=1 habitat=0 energy=7 day=3 score=22 seen=7
+

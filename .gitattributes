@@ -1,0 +1,2 @@
+* -text
+/saves.bin filter=lfs diff=lfs merge=lfs -text

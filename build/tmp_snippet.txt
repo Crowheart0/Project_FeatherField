@@ -1,0 +1,60 @@
+﻿    GameState g;
+    rules_init(&g);
+    rules_input(&g,KEY_UP);
+    CHECK(g.menu_row==3);                 /* UP wraps round from the first row */
+    rules_input(&g,KEY_DOWN);
+    CHECK(g.menu_row==0);
+    for (unsigned i=0;i<3;i++) rules_input(&g,KEY_DOWN);
+    CHECK(g.menu_row==3);
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==ROUTES && g.assist==1);
+    CHECK(g.tutorial_seen==0);            /* a test walk leaves the handbook alone */
+    for (unsigned map=0;map<REGION_COUNT;map++) {
+        unsigned guard=0;
+        while (g.route_cursor!=map && guard++<REGION_COUNT) rules_input(&g,KEY_RIGHT);
+        CHECK(g.route_cursor==map);
+        rules_input(&g,KEY_A);
+        CHECK(g.phase==OVERWORLD && g.map_book==map);
+        rules_input(&g,KEY_B);
+        CHECK(g.phase==ROUTES && g.route_cursor==map);
+    }
+    /* The wharf opens without four signatures, and the deck runs its seawatch. */
+    g.phase=OVERWORLD;g.map_book=g.region=0;
+    g.map_x=world_dock_x(0);g.map_y=world_dock_y(0)+1;
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==SEA_PORT);
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==OVERWORLD && g.map_book==SEA_MAP);
+    g.map_x=world_guide_x(SEA_MAP)-1;g.map_y=world_guide_y(SEA_MAP);
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==NPC_DIALOG && g.region==SEA_MAP);
+    rules_input(&g,KEY_START);            /* skip the captain's briefing */
+    CHECK(g.phase==SEAWATCH);
+    /* Without the flag the same wharf still demands a crew, and NEW WALK is untouched. */
+    rules_init(&g);
+    begin_walk(&g);
+    CHECK(g.phase==OVERWORLD && !g.assist);
+    g.map_x=world_dock_x(0);g.map_y=world_dock_y(0)+1;
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==SEA_PORT);
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==SEA_PORT && g.map_book==0);
+    rules_init(&g);
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==WARDROBE);
+    rules_input(&g,KEY_A);
+    CHECK(g.phase==TUTORIAL);
+    return 0;
+}
+
+static int campaign_tests(void) {
+    GameState g;
+    unsigned code[] = {KEY_UP,KEY_UP,KEY_DOWN,KEY_DOWN,KEY_LEFT,KEY_RIGHT,
+                       KEY_LEFT,KEY_RIGHT,KEY_A,KEY_A,KEY_B,KEY_B};
+    int failure = route_geometry();
+    if (failure) return failure;
+    failure = test_mode_entry();
+    if (failure) return failure;
+    failure = province_buffs();
+    if (failure) return failure;
+    failure = reward_flow();

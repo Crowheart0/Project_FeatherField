@@ -1,0 +1,20 @@
+FIND familiar=0 seeds=65536 ready=47526 steps=29577 fly=32766 framed_on_entry=1310 histogram=47526,9514,6112,1750,581,53,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+FIND familiar=1 seeds=65536 ready=65536 steps=0 fly=32766 framed_on_entry=0 histogram=65536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+collision map=0 x=10 y=1 h=2 phase=14 tide=0
+collision map=0 x=12 y=1 h=2 phase=7 tide=1
+collision map=0 x=9 y=2 h=0 phase=14 tide=0
+perches m=0 h0=2/3 h1=3/3 h2=1/3
+collision map=1 x=12 y=1 h=2 phase=7 tide=1
+perches m=1 h0=3/3 h1=3/3 h2=2/3
+perches m=2 h0=3/3 h1=3/3 h2=3/3
+perches m=3 h0=3/3 h1=3/3 h2=3/3
+perches m=4 h0=2/2 h1=3/3 h2=3/3
+perches m=5 h0=3/3 h1=3/3 h2=3/3
+perches m=6 h0=3/3 h1=3/3 h2=3/3
+perches m=7 h0=3/3 h1=3/3 h2=3/3
+perches m=8 h0=3/3 h1=3/3 h2=3/3
+perches m=9 h0=3/3 h1=3/3 h2=3/3
+perches m=10 h0=3/3 h1=3/3 h2=3/3
+perches m=11 h0=3/3 h1=3/3 h2=3/3
+SEA r=0 seed=4096 spawn=97454 left=48696 caught=85623 three=4096 noGift=0 seen=17998 full=1982 full_spawn=2386 rare_spawn=0 rare_mark=0 all_spawned_species_recorded=3572
+SEA r=1 seed=4096 spawn=99453 left=49708 caught=87704 three=4096 noGift=0 seen=27904 full=112 full_spawn=224 rare_spawn=1174 rare_mark=1052 all_spawned_species_recorded=3162

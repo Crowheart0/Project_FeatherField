@@ -1,0 +1,14 @@
+245 IDs verified, 48 evidence groups, 57 serial logs, 4 build hashes match
+245 IDs verified, 48 evidence groups, 57 serial logs, 4 build hashes match
+empty WAV rejected: changed or missing evidence: play/audio.wav
+empty event log rejected: changed or missing evidence: play/events.json
+missing frame rejected: changed or missing evidence: play/screen.png
+same-size pixel edit rejected: changed or missing evidence: play/screen.ppm
+missing assertion rejected: changed or missing evidence: play/serial.log
+incorrect report rejected: Markdown observations disagree: CPU-01
+modified cartridge rejected: build changed since regression: feather.gba
+245 IDs verified, 48 evidence groups, 57 serial logs, 4 build hashes match
+All seven isolated evidence mutations rejected. Originals untouched.
+boot 1/1 (1/1)
+1/1 PASS, 0 FAIL 
+1 IDs verified, 1 evidence groups, 1 serial logs, 4 build hashes match
