@@ -1,0 +1,83 @@
+{
+  "build": {
+    "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "groups": [
+    {
+      "kind": "course",
+      "source_rom": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+      "source_slot_sha256": "6cf164644354942d0ba7e2eaa756e20918758f00fb327a996f5ebd98c9e671df",
+      "bank_sha256": "c8224f2848b948b6bf4be1e4b79903f9293b8c222df8f9eddc41497aba89f895",
+      "cases": [
+        {
+          "case": "original",
+          "scene": "0x2078",
+          "expected": 2,
+          "host_accepted": true,
+          "kernel": 2
+        },
+        {
+          "case": "previously imported",
+          "scene": "0x1478",
+          "expected": 2,
+          "host_accepted": true,
+          "kernel": 2
+        },
+        {
+          "case": "max tag",
+          "scene": "0xfffff478",
+          "expected": 2,
+          "host_accepted": true,
+          "kernel": 2
+        },
+        {
+          "case": "index 6",
+          "scene": "0x3878",
+          "expected": 3,
+          "host_accepted": false,
+          "kernel": 3
+        }
+      ]
+    },
+    {
+      "kind": "course",
+      "source_rom": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+      "source_slot_sha256": "6cf164644354942d0ba7e2eaa756e20918758f00fb327a996f5ebd98c9e671df",
+      "bank_sha256": "63d99352296a0943d6cabc6f7c5e9d2ea9c34347b809fadf274c4ef75b000194",
+      "cases": [
+        {
+          "case": "index 7",
+          "scene": "0x1c78",
+          "expected": 3,
+          "host_accepted": false,
+          "kernel": 3
+        },
+        {
+          "case": "first tag",
+          "scene": "0x2078",
+          "expected": 2,
+          "host_accepted": true,
+          "kernel": 2
+        },
+        {
+          "case": "last bird",
+          "scene": "0x1478",
+          "expected": 2,
+          "host_accepted": true,
+          "kernel": 2
+        },
+        {
+          "case": "max tag bad bird",
+          "scene": "0xfffffc78",
+          "expected": 3,
+          "host_accepted": false,
+          "kernel": 3
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}

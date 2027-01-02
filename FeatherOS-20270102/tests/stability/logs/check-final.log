@@ -1,0 +1,19 @@
+Q38 833 pages 12316 text calls
+STORY-04 1710 pages 28494 text calls
+extra 254 pages 2523 text calls
+Traceback (most recent call last):
+  File "/srv/FeatherField/field-stories/contrast-debug/final/scripts/qa/vision.py", line 688, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/srv/FeatherField/field-stories/contrast-debug/final/scripts/qa/vision.py", line 677, in main
+    story_frames(root, args.story, samples, results, atlas)
+  File "/srv/FeatherField/field-stories/contrast-debug/final/scripts/qa/vision.py", line 458, in story_frames
+    fields = json.loads(state.read_text())
+                        ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1029, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'tests/stability/contrast/final/play/03-locked.json'

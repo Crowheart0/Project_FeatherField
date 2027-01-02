@@ -1,0 +1,153 @@
+﻿wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+Serial log: /srv/FeatherField/field-stories/contrast-debug/logs/win-check-20270102-202435-8103.log
+playback t=1.027 written=192512 rendered=176124 delta=176124 rms=2232.28
+playback t=2.018 written=368640 rendered=350744 delta=174620 rms=2701.33
+playback t=3.025 written=544768 rendered=528500 delta=177756 rms=2753.66
+4 down
+playback t=4.009 written=720896 rendered=702048 delta=173548 rms=2872.09
+5 ret
+playback t=5.014 written=897024 rendered=879332 delta=177284 rms=3177.74
+playback t=6.004 written=1073152 rendered=1053956 delta=174624 rms=3068.24
+7 a
+playback t=7.010 written=1249280 rendered=1231388 delta=177432 rms=4317.39
+8 a
+playback t=8.001 written=1425408 rendered=1406264 delta=174876 rms=3402.61
+playback t=9.005 written=1601536 rendered=1583392 delta=177128 rms=2480.63
+10 a
+playback t=10.012 written=1777664 rendered=1760932 delta=177540 rms=1625.56
+playback t=11.001 written=1953792 rendered=1935496 delta=174564 rms=2284.92
+playback t=12.006 written=2129920 rendered=2112732 delta=177236 rms=2328.46
+playback t=13.025 written=2310144 rendered=2292500 delta=179768 rms=2483.79
+14 tab
+playback t=14.015 written=2486272 rendered=2467132 delta=174632 rms=2155.25
+playback t=15.011 written=2662400 rendered=2642868 delta=175736 rms=2487.81
+17 right
+playback t=16.003 written=2834432 rendered=2817700 delta=174832 rms=1976.67
+playback t=17.022 written=3014656 rendered=2997624 delta=179924 rms=2147.15
+19 left
+playback t=18.011 written=3190784 rendered=3172128 delta=174504 rms=2390.72
+playback t=19.015 written=3366912 rendered=3349180 delta=177052 rms=2452.10
+playback t=20.006 written=3543040 rendered=3523912 delta=174732 rms=2383.14
+22 b
+playback t=21.005 written=3719168 rendered=3700104 delta=176192 rms=2071.54
+playback t=22.013 written=3895296 rendered=3877956 delta=177852 rms=2528.90
+playback t=23.015 written=4071424 rendered=4054712 delta=176756 rms=2449.65
+playback t=24.015 written=4247552 rendered=4231168 delta=176456 rms=2995.51
+playback t=25.002 written=4423680 rendered=4405360 delta=174192 rms=1571.04
+playback t=26.004 written=4599808 rendered=4581996 delta=176636 rms=2422.51
+28 ret
+playback t=27.025 written=4780032 rendered=4762076 delta=180080 rms=2224.57
+playback t=28.014 written=4956160 rendered=4936580 delta=174504 rms=1864.53
+playback t=29.024 written=5132288 rendered=5114728 delta=178148 rms=2472.38
+31 b
+playback t=30.000 written=5304320 rendered=5286944 delta=172216 rms=2577.37
+playback t=31.025 written=5484544 rendered=5467672 delta=180728 rms=2349.64
+playback t=32.020 written=5660672 rendered=5643268 delta=175596 rms=1907.53
+playback t=33.025 written=5836800 rendered=5820496 delta=177228 rms=2577.63
+playback t=34.003 written=6012928 rendered=5993168 delta=172672 rms=1782.49
+playback t=35.009 written=6189056 rendered=6170552 delta=177384 rms=2604.60
+playback t=36.012 written=6365184 rendered=6347448 delta=176896 rms=2045.70
+playback t=37.002 written=6541312 rendered=6522052 delta=174604 rms=2389.77
+playback t=38.006 written=6717440 rendered=6699204 delta=177152 rms=2077.33
+playback t=39.011 written=6893568 rendered=6876444 delta=177240 rms=2289.26
+playback t=40.016 written=7069696 rendered=7053672 delta=177228 rms=2448.13
+42 left
+playback t=41.028 written=7249920 rendered=7232240 delta=178568 rms=2975.23
+playback t=42.001 written=7421952 rendered=7403944 delta=171704 rms=1810.98
+44 right
+playback t=43.001 written=7598080 rendered=7580456 delta=176512 rms=2575.06
+playback t=44.021 written=7778304 rendered=7760264 delta=179808 rms=2520.22
+playback t=45.014 written=7954432 rendered=7935340 delta=175076 rms=1821.29
+playback t=46.003 written=8126464 rendered=8109884 delta=174544 rms=2491.68
+playback t=47.023 written=8306688 rendered=8289688 delta=179804 rms=2375.63
+playback t=48.025 written=8482816 rendered=8466592 delta=176904 rms=2078.67
+playback t=49.006 written=8658944 rendered=8639628 delta=173036 rms=1703.12
+playback t=50.009 written=8835072 rendered=8816572 delta=176944 rms=2987.92
+playback t=51.015 written=9011200 rendered=8994008 delta=177436 rms=1317.45
+playback t=52.003 written=9187328 rendered=9168276 delta=174268 rms=2383.83
+playback t=53.004 written=9363456 rendered=9344744 delta=176468 rms=2073.97
+playback t=54.012 written=9539584 rendered=9522740 delta=177996 rms=2382.03
+playback t=55.003 written=9715712 rendered=9697636 delta=174896 rms=2238.09
+playback t=56.005 written=9891840 rendered=9874308 delta=176672 rms=2419.59
+playback t=57.021 written=10072064 rendered=10053444 delta=179136 rms=2581.89
+playback t=58.022 written=10248192 rendered=10230204 delta=176760 rms=2682.51
+61 tab
+playback t=59.015 written=10424320 rendered=10405140 delta=174936 rms=2385.61
+playback t=60.005 written=10596352 rendered=10579832 delta=174692 rms=2218.19
+playback t=61.013 written=10776576 rendered=10757752 delta=177920 rms=2728.66
+64 b
+playback t=62.015 written=10952704 rendered=10934460 delta=176708 rms=1409.51
+playback t=63.020 written=11128832 rendered=11111812 delta=177352 rms=2359.41
+playback t=64.012 written=11304960 rendered=11286628 delta=174816 rms=2437.73
+playback t=65.000 written=11481088 rendered=11461048 delta=174420 rms=2287.22
+playback t=66.007 written=11657216 rendered=11638680 delta=177632 rms=1990.97
+playback t=67.009 written=11833344 rendered=11815512 delta=176832 rms=2745.05
+playback t=68.010 written=12009472 rendered=11992004 delta=176492 rms=1616.25
+playback t=69.014 written=12185600 rendered=12168988 delta=176984 rms=2165.29
+72 p
+playback t=70.002 written=12361728 rendered=12343428 delta=174440 rms=2301.91
+playback t=71.024 written=12541952 rendered=12523664 delta=180236 rms=2385.13
+playback t=72.020 written=12718080 rendered=12699404 delta=175740 rms=1548.27
+75 right
+playback t=73.024 written=12894208 rendered=12876572 delta=177168 rms=527.29
+playback t=74.015 written=13070336 rendered=13051312 delta=174740 rms=527.29
+playback t=75.022 written=13246464 rendered=13228764 delta=177452 rms=320.50
+78 p
+playback t=76.010 written=13422592 rendered=13403348 delta=174584 rms=0.00
+playback t=77.014 written=13598720 rendered=13580296 delta=176948 rms=0.00
+playback t=78.018 written=13774848 rendered=13757456 delta=177160 rms=1803.53
+playback t=79.008 written=13950976 rendered=13932096 delta=174640 rms=2081.26
+playback t=80.013 written=14127104 rendered=14109432 delta=177336 rms=2674.33
+playback t=81.004 written=14303232 rendered=14284224 delta=174792 rms=2471.83
+playback t=82.009 written=14479360 rendered=14461540 delta=177316 rms=2855.52
+playback t=83.012 written=14655488 rendered=14638284 delta=176744 rms=1927.47
+playback t=84.004 written=14831616 rendered=14813460 delta=175176 rms=2449.26
+playback t=85.014 written=15007744 rendered=14991620 delta=178160 rms=1876.33
+88 left
+playback t=86.003 written=15183872 rendered=15166020 delta=174400 rms=2037.41
+playback t=87.025 written=15364096 rendered=15346320 delta=180300 rms=2347.87
+playback t=88.024 written=15540224 rendered=15522648 delta=176328 rms=2488.49
+playback t=89.012 written=15716352 rendered=15696880 delta=174232 rms=2292.03
+playback t=90.015 written=15892480 rendered=15873760 delta=176880 rms=2311.34
+playback t=91.011 written=16068608 rendered=16049380 delta=175620 rms=2229.18
+playback t=92.012 written=16244736 rendered=16225848 delta=176468 rms=1913.36
+playback t=93.015 written=16420864 rendered=16402992 delta=177144 rms=2589.30
+playback t=94.023 written=16596992 rendered=16580756 delta=177764 rms=2263.42
+playback t=95.031 written=16777216 rendered=16758760 delta=178004 rms=2428.82
+playback t=96.010 written=16949248 rendered=16931240 delta=172480 rms=2048.29
+playback t=97.004 written=17125376 rendered=17106560 delta=175320 rms=2272.31
+playback t=98.011 written=17301504 rendered=17284292 delta=177732 rms=2453.95
+playback t=99.001 written=17477632 rendered=17458912 delta=174620 rms=3037.99
+playback t=100.005 written=17653760 rendered=17636008 delta=177096 rms=1575.54
+playback t=101.026 written=17833984 rendered=17816032 delta=180024 rms=2489.93
+playback t=102.004 written=18006016 rendered=17988616 delta=172584 rms=2471.88
+105 tab
+playback t=103.013 written=18186240 rendered=18166768 delta=178152 rms=1735.84
+playback t=104.009 written=18362368 rendered=18342440 delta=175672 rms=2490.70
+playback t=105.001 written=18534400 rendered=18517324 delta=174884 rms=2620.39
+playback t=106.011 written=18714624 rendered=18695504 delta=178180 rms=2188.92
+playback t=107.014 written=18890752 rendered=18872336 delta=176832 rms=1724.28
+playback t=108.018 written=19066880 rendered=19049516 delta=177180 rms=2745.14
+111 b
+playback t=109.013 written=19243008 rendered=19225120 delta=175604 rms=1565.55
+playback t=110.030 written=19423232 rendered=19404556 delta=179436 rms=2492.10
+playback t=111.002 written=19595264 rendered=19576004 delta=171448 rms=2080.34
+playback t=112.007 written=19771392 rendered=19753168 delta=177164 rms=2380.66
+playback t=113.002 written=19947520 rendered=19928772 delta=175604 rms=2100.19
+playback t=114.031 written=20127744 rendered=20110212 delta=181440 rms=2299.73
+playback t=115.031 written=20303872 rendered=20286788 delta=176576 rms=2503.58
+playback t=116.002 written=20475904 rendered=20457912 delta=171124 rms=2912.11
+playback t=117.021 written=20656128 rendered=20637692 delta=179780 rms=2106.73
+playback t=118.010 written=20832256 rendered=20812020 delta=174328 rms=2446.00
+playback t=119.001 written=21004288 rendered=20987008 delta=174988 rms=2680.24
+playback t=120.022 written=21184512 rendered=21167032 delta=180024 rms=1638.11
+playback t=121.015 written=21360640 rendered=21342176 delta=175144 rms=2366.23
+playback t=122.023 written=21536768 rendered=21519960 delta=177784 rms=2384.73
+playback t=123.015 written=21712896 rendered=21695068 delta=175108 rms=2075.49
+126 quit
+wav: wav_fini_out: fseek to rlen failed
+Reason: Illegal seek
+playback t=124.015 written=21889024 rendered=21871520 delta=176452 rms=1799.31
+playback t=125.010 written=22065152 rendered=22046860 delta=175340 rms=2975.19
+QEMU audio seconds=125.09, elapsed=125.01
+wsl exit=0

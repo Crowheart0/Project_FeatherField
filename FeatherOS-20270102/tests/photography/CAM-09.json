@@ -1,0 +1,35 @@
+{
+  "id": "CAM-09",
+  "purpose": "用升级前卡带标识构造旧相册并通过主菜单导入",
+  "expected": "保留原照片和行为，不虚构原始像素或分数",
+  "command": "python3 scripts/test.py --case CAM-09",
+  "environment": "QEMU ARM / FeatherOS",
+  "build": {
+    "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "stamp": {
+    "build": {
+      "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+      "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "scripts/build_stamp.py": "2664e8cf729e670bae546a222db365e98a123a473b550b7b62d6efb9e5c8e9f6",
+      "scripts/qa/camera.py": "610d4c68a358f696062740806e14ea62d61b63619f37f68724e87f9584429116",
+      "scripts/qa/device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+      "scripts/qa/disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+      "scripts/qa/runner.py": "e9ab853bd919767d2827b2c70e1a1938236ea136dae5e019a998a9706541837e"
+    },
+    "base": "bf671f96adc893a321925f77ef9fd5d7ce564214889080b915e324e28b23bd44"
+  },
+  "actual": {
+    "photo": 15,
+    "behavior": 8,
+    "score": null
+  },
+  "status": "PASS"
+}

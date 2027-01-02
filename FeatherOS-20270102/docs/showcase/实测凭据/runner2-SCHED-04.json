@@ -1,0 +1,12 @@
+[
+  {
+    "id": "SCHED-04",
+    "purpose": "EWRAM 未变化的调度片",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case SCHED-04",
+    "expected": "跑满 50 条后主动让出",
+    "actual": "TEST SCHED-04 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20270102-045514-353541/boot/"
+  }
+]

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>羽野手记 · 上一版口播练习</title>
+<style>
+:root{color-scheme:dark;font-size:17px;--size:clamp(25px,5.8vw,40px);--mint:#a7dfc8;--ink:#faf4df;--sun:#ffc163}
+*{box-sizing:border-box}body{margin:0 auto;background:#102d2b;color:var(--ink);font-family:system-ui,"Microsoft YaHei",sans-serif;line-height:1.5;max-width:920px;padding:12px clamp(14px,3vw,34px) 60px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
+header{font-weight:bold;letter-spacing:.06em;color:var(--mint);padding:7px 0 12px}header span{color:var(--sun);font:600 16px monospace}
+button,label,select{font:inherit;color:inherit;border:1px solid #547f71;border-radius:10px;background:#19423b;padding:10px 12px;text-align:center;cursor:pointer;min-height:44px}button#go{font-weight:700;background:var(--sun);color:#153933;border-color:var(--sun);flex:1}
+video{width:100%;display:block;max-height:36vh;background:#071c1b;border-radius:10px;object-fit:contain;margin-bottom:10px}
+[hidden]{display:none!important}#line{font-size:var(--size);font-weight:650;line-height:1.5;min-height:4.55em;text-wrap:pretty;display:flex;align-items:center;letter-spacing:.02em}#next{font-size:17px;min-height:3.25em;color:#b4cfc5}#pos{width:100%;accent-color:#ffbf60;min-height:24px;margin:6px 0}#meter{background:#2a554a;height:4px;overflow:hidden}#fill{height:100%;background:var(--sun)}#phase{color:var(--sun);font-size:16px;min-height:24px}#sect{color:var(--mint)}section{padding:10px 0 13px}#guide{color:#c6ded3;font-size:.91rem;margin:9px 0}.row>*{flex:auto}.plain{border:0;background:none;color:var(--mint);font-size:.92rem}summary{cursor:pointer;color:var(--sun);padding:14px 0}#lines button{width:100%;text-align:left;margin:3px 0;line-height:1.6;font-size:18px}#lines small{color:var(--sun);display:block}#chap{width:100%;text-align:left;color:var(--mint);font-size:16px}#time{font-variant-numeric:tabular-nums}body.tight video{display:none}body.tight #line{min-height:6em}footer{font-size:14px;color:#a7c6b8;margin-top:18px}input[type=file]{display:none}
+</style></head>
+<body>
+<header>羽野手记　/　口播练习<span id="time">00:00 / 04:53</span></header>
+<video id="vid" playsinline preload="metadata"></video>
+<div class="row"><span id="sect"></span><span id="phase"></span></div>
+<section><div id="line"></div><div id="meter"><div id="fill"></div></div></section>
+<div id="next"></div><input type="range" id="pos" min="0" max="293" step=".05" value="0" aria-label="定位到视频时间">
+<div class="row"><button id="prev">上句</button><button id="go">播放</button><button id="skip">下句</button><button id="loop">单句循环</button></div>
+<p id="guide"></p>
+<select id="chap" aria-label="跳转章节"></select>
+<div class="row" style="margin-top:10px"><button id="small" class="plain">字小</button><button id="big" class="plain">字大</button><button id="hide" class="plain">隐藏画面</button><label class="plain">选择视频<input id="file" type="file" accept="video/mp4"></label></div>
+<details><summary>全部 58 句 · 点击定位</summary><div id="lines"></div></details>
+<footer>只在本机运行。不会录音或上传文件。视频旁白留空，切换到单句循环时从句首重播。单独打开本页也可以按计时器练习。电脑键盘可用空格播放，左右方向键换句。</footer>
+<script>
+const rows=[[0.35,4.15,"我是王练文。这是我的作品《羽野手记》。"],[4.3,7.9,"游戏能倒回快门前，音乐也会倒回去吗？"],[8.15,12.3,"在 ARM 虚拟机上，我从零写了一个单核操作系统。"],[12.45,17.75,"游戏分段运行，每轮前后都给声卡补数据，避免断音。"],[18.3,23.6,"这是 Ubuntu 上的 QEMU。它直接启动我的内核，自检通过，卡带就绪。"],[25.55,30.85,"这里用脚本发送键盘事件，原声来自虚拟声卡。"],[31.05,35.38,"内核解释卡带指令，按顺序把按键交给游戏。"],[35.75,40.93,"第一站是南汇。和这位记录潮汐的向导聊天，能获得第一颗心。"],[41.1,45.2,"先不急着拍鸟。沿木栈道走到水塘拐角。"],[45.55,48.6,"向北多走一格，发现了隐藏观察点。"],[49.27,54.07,"贝壳滩的章永久保留。每趟首次换生境都能省体力。"],[54.9,59.6,"向导父亲的潮汐簿里，空了一页。那天，他看到了什么？"],[59.85,64.55,"我选了白鹭。先听一下，按 P 后还剩什么声音？"],[71.4,75.5,"音乐停时，切换声还在，游戏指令也在执行。"],[75.65,78.5,"现在把白鹭移到镜头里，先锁定。"],[79.15,83.35,"按 F5，保存虚拟处理器和游戏内存的快照。"],[83.6,86.42,"先不按快门，让时间走完。"],[87.04,90.18,"白鹭飞了，体力少了一点。现在按 F9。"],[90.85,93.57,"对焦条回来了，音乐却没倒退。"],[96.1,99.3,"拍到了！这次调查拿到了八分。"],[99.6,103.52,"图鉴记下了白鹭觅食的样子，展翼那格还空着。"],[103.75,108.35,"照片得了八十四分。对焦满分，构图还可以更好。"],[108.5,112.7,"我把它置顶。鸟的位置、动作和光线都保留下来。"],[113.16,118.5,"快照只在内存里。这次存入一号槽，然后把模拟器整个关掉。"],[120,124,"重新启动模拟器，挂上同一张测试盘。"],[124.28,128.02,"南汇，第一天，八分。委托还在。"],[128.42,132.11,"把照片交给向导，看看她怎么说。"],[132.42,135.35,"她想起了父亲带她走过的滩涂。"],[135.85,140.62,"她送了我一把潮尺。以后来本站，首拍更容易对焦。"],[141.3,145.92,"向导的故事，也成了这本观鸟手记的一部分。"],[146.15,150.78,"好感度提高，能读到更多回信。这里也能查观察点。"],[151.18,157.42,"按 F10 查看计数。底栏重新打开才刷新，右边的串口持续采样。"],[158.2,162.93,"四个区域，十二站。用自由旅行，直接去辽宁。"],[163.21,166.62,"这是红海滩。略去前五种鸟的拍摄。"],[167.15,171.13,"黄昏了。最后的目标，是飞行中的黑脸琵鹭。"],[171.41,175.98,"移动取景框，锁住飞鸟，再完成两段对焦。"],[179.58,183.78,"六种鸟都拍到了，飞行和首领判定也同时通过。"],[185.27,189.43,"回到红海滩，这场烟花是我留给玩家的通关纪念。"],[192.18,196.5,"再用自由旅行回南汇。这次不带船员，独自出海。"],[197,201.91,"内航能见到五种海鸟。我选外航，有机会遇到九种。"],[202.25,205.7,"海上要平移镜筒，持续跟住同一只鸟。"],[207.49,210.02,"左上角，跟拍成功，额外加六分。"],[210.53,214.84,"鸟飞出镜心，或者镜头换了目标，连续追踪就得重来。"],[215.96,220.04,"入夜了。这里还有个问题，怎么给航程计时？"],[220.36,225.83,"内核把硬件计时器换算成游戏时钟。看，海豚游过来了。"],[226.12,230.1,"航程按时钟推进，不靠解释器跑了多少条指令。"],[231.07,235.28,"三段都有记录，跟拍成功两次，合计三十九分。"],[236.07,241.96,"最后一张保留了夜空。追踪只得两分，下次要跟得更稳。"],[243.14,248.68,"用统一入口按编号测试。启动自检全过，内存搬运也能分段让出。"],[249.12,253.75,"下面是按键和调度测试。每项都保存预期和实测结果。"],[254.35,258.14,"音乐真的停了吗？直接测声卡波形。"],[258.55,261.78,"静音时是零，恢复后超过两千。"],[262.22,267.75,"这项测试故意让白鹭逃走，再检查恢复快照后能不能拍成。"],[268.38,272.48,"开关监视栏，比较前后像素，确认画面还原。"],[273.08,278.3,"写档中途停机，系统拒绝了半写入的槽，另外三槽没变。"],[279.08,283.76,"最后进图形窗口，检查松键和六种场景的显示。"],[284.18,287.84,"选测十项，全过。回到开头的问题。"],[288,292.61,"快门可以回到过去。音乐由内核独立播放，继续往前走。"]],chs=[[0,"开场与系统架构","面向老师，自然提问。ARM 可以逐字母读。"],[18,"启动与按键","QEMU 可读作“Q 缪”。画面右边为串口和按键记录。"],[35.6,"南汇的第一份委托","人声稍放松。把发现观察点、接到委托连成一个故事。"],[65,"音乐、快照与快门","从 01:04.55 到 01:11.40 不说话。完整留下 P 暂停、切换音效和音乐恢复。01:33.57 到 01:36.10 留给快门声。"],[99.5,"照片与持久化","八分是关卡分，八十四分是照片分。区分快照和四槽存档。"],[119.6,"重启、交付与监视栏","保留换进程的转场。F10 底栏按开关时刷新，右侧为单独读取的串口。"],[158,"辽宁首领","普通进度演示已结束。这里使用游戏内置自由旅行，省略前五种鸟的拍摄。"],[192,"出海与夜航","横移追踪时留出半拍。03:44 左右会出现海豚。"],[243,"测试与异常处理","旁白说明测试目的，命令交给画面。四分十八秒的数字来自音频测试，和南汇演示分开测量。"],[284,"收束","最后一句稍慢，呼应片头。"]];
+const el=k=>document.getElementById(k),v=el('vid'),range=el('pos');
+let t=0,i=0,playing=false,have=false,loop=false,prev=performance.now(),lastI=-1,section=-1;
+const pad=x=>String(Math.floor(x)).padStart(2,'0'),fmt=x=>pad(x/60)+':'+pad(x%60);
+function index(t){let n=0;while(n+1<rows.length&&rows[n+1][0]<=t+.0001)n++;return n}
+function paint(){
+ let r=rows[i],st=r[0],et=r[1],gap=t>et;
+ let next=rows[i+1],j=chs.reduce((x,c,h)=>c[0]<=t?h:x,0);
+ if(section!==j){section=j;el('sect').textContent=chs[j][1];el('chap').value=j}
+ el('time').textContent=fmt(t)+' / 04:53';
+ el('phase').textContent=t<st?'准备':gap?(next?'停顿 '+Math.max(0,next[0]-t).toFixed(1)+' 秒':'结束'):'第 '+(i+1)+' 句 · '+Math.max(0,et-t).toFixed(1)+' 秒';
+ let pause=gap&&next&&next[0]-et>=1.7;
+ el('line').textContent=pause?'留给原声，先别说话。':r[2];
+ el('line').style.color=pause?'#ffc163':gap?'#719d8c':'#faf4df';
+ el('next').textContent=next?'下句　'+next[2]:'本次练习结束。';
+ el('fill').style.width=100*Math.max(0,Math.min(1,(t-st)/(et-st)))+'%';
+ range.value=t;el('go').textContent=playing?'暂停':t>=293?'从头播放':'播放';
+}
+function seek(x){t=Math.max(0,Math.min(x,293));i=index(t);if(have)v.currentTime=t;prev=performance.now();paint()}
+function jump(j){seek(rows[Math.max(0,Math.min(j,rows.length-1))][0])}
+function stop(){playing=false;v.pause();paint()}
+function toggle(){
+ if(playing){stop();return}
+ if(t>=293)seek(0);if(loop&&t>=rows[i][1])jump(i)
+ playing=true;prev=performance.now();if(have)v.play().catch(()=>{stop();el('guide').textContent='请重新选择本机的 demo.mp4。'});paint()
+}
+function tick(now){
+ if(playing){t=have?v.currentTime:Math.min(293,t+(now-prev)/1000);
+ if(loop&&t>=rows[i][1]+.10){jump(i);if(have&&v.paused)v.play()}else i=index(t);
+ if(t>=293)stop();paint()}prev=now;requestAnimationFrame(tick)}
+function guide(){el('guide').textContent=have?'视频同步。01:04.55 到 01:11.40 留给音乐暂停与恢复。':'历史稿。仅选择 b32dfbc6 旧版的 04:53 影片同步练习。';v.hidden=!have;}
+v.onloadedmetadata=()=>{have=true;v.currentTime=t;guide();if(playing)v.play()};v.onerror=()=>{have=false;guide()};v.onended=()=>{if(!loop){t=293;stop()}};v.onclick=toggle;
+el('file').onchange=ev=>{if(ev.target.files.length){stop();v.src=URL.createObjectURL(ev.target.files[0]);v.load()}};
+el('loop').onclick=()=>{loop=!loop;el('loop').textContent=loop?'退出循环':'单句循环';if(loop)jump(i)};
+el('go').onclick=toggle;el('prev').onclick=()=>jump(i-1);el('skip').onclick=()=>jump(i+1);range.oninput=()=>seek(+range.value);
+el('hide').onclick=()=>{document.body.classList.toggle('tight');el('hide').textContent=document.body.classList.contains('tight')?'显示画面':'隐藏画面'};
+for(const k of ['small','big'])el(k).onclick=()=>document.documentElement.style.setProperty('--size',Math.min(70,Math.max(20,parseFloat(getComputedStyle(el('line')).fontSize)+(k==='big'?3:-3)))+'px');
+chs.forEach((r,id)=>el('chap').add(new Option(fmt(r[0])+'　'+r[1],id)));el('chap').onchange=()=>seek(chs[+el('chap').value][0]);
+rows.forEach((r,j)=>{let b=document.createElement('button');b.innerHTML='<small>'+fmt(r[0])+'</small>'+r[2];b.onclick=()=>{jump(j);scrollTo(0,0)};el('lines').append(b)});
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT')return;if(['Space','ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();if(e.code==='Space')toggle();else jump(i+(e.code==='ArrowLeft'?-1:1))}});
+have=v.readyState>=1;guide();paint();requestAnimationFrame(tick);
+</script></body></html>

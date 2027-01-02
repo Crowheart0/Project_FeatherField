@@ -1,0 +1,8 @@
+1 original {'pl110-01': {'input': 'page1.png', 'sha256': 'f172b4a7e9bf030bcc4e84cd577afaa5db9157f482ead483ac1cdfcf4f837cd6', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0, 'reference_pixel_errors': 0}}
+1 swapped {'pl110-01': {'input': 'page1.png', 'sha256': 'f172b4a7e9bf030bcc4e84cd577afaa5db9157f482ead483ac1cdfcf4f837cd6', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0, 'reference_pixel_errors': 81066}}
+1 generic {'pl110-01': {'input': 'page1.png', 'sha256': 'f172b4a7e9bf030bcc4e84cd577afaa5db9157f482ead483ac1cdfcf4f837cd6', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0}}
+1 changed {'pl110-01': {'input': 'changed.png', 'sha256': '8afec11a4fbd4c04960baeed13201d46fa6f6fd4f762816c8d41aa7314dce7ea', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0, 'reference_pixel_errors': 4}}
+3 original {'pl110-03': {'input': 'page3.png', 'sha256': '53ff7e63fe9b7e257cb950feb044d56535a747e1ef271877e1ec74b620308e3c', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0, 'reference_pixel_errors': 0}}
+3 swapped {'pl110-03': {'input': 'page3.png', 'sha256': '53ff7e63fe9b7e257cb950feb044d56535a747e1ef271877e1ec74b620308e3c', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0, 'reference_pixel_errors': 81066}}
+3 generic {'pl110-03': {'input': 'page3.png', 'sha256': '53ff7e63fe9b7e257cb950feb044d56535a747e1ef271877e1ec74b620308e3c', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0}}
+3 changed {'pl110-03': {'input': 'changed.png', 'sha256': '50d88901702582a588ae941f8a764c87f8cf9a27cc5e97cb68468c39cbd16811', 'changed': 0, 'non_rgb555': 0, 'colors': 6, 'hud_errors': 0, 'reference_pixel_errors': 4}}

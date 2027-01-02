@@ -1,0 +1,48 @@
+{
+  "action": "import",
+  "kind": "sea",
+  "project": "/srv/FeatherField/field-stories/contrast-debug/final",
+  "build": {
+    "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3)",
+  "sea_offset": "0x17f64",
+  "script": "d27e6ee8231f162cba90c9e6275b93e835112b99db4d52bdb21cfb414d95b09d",
+  "old_slots": {
+    "0": "6cf164644354942d0ba7e2eaa756e20918758f00fb327a996f5ebd98c9e671df",
+    "1": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+    "2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+    "3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+    "v2": "c55ab05d6d767c58e086c8583da4337a08ac85278d36b82644ee1d03064318db"
+  },
+  "after_slots": {
+    "0": "6cf164644354942d0ba7e2eaa756e20918758f00fb327a996f5ebd98c9e671df",
+    "1": "fdae8b200dc41c00373d52598b970c6accacaa60fdbb9058687638d6bac737c9",
+    "2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+    "3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+    "v2": "c55ab05d6d767c58e086c8583da4337a08ac85278d36b82644ee1d03064318db"
+  },
+  "slots": [
+    2,
+    2147483648,
+    0,
+    0
+  ],
+  "import_flags": [
+    2,
+    0,
+    0,
+    0
+  ],
+  "new_header": [
+    "0x53415645",
+    "0x3",
+    "0x78470",
+    "0x7a298ac",
+    "0xbd1e8e6b"
+  ],
+  "status": "PASS"
+}

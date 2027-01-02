@@ -1,0 +1,68 @@
+{
+  "old": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "new": {
+    "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "status": "PASS",
+  "steps": [
+    "course-seed",
+    "course-import",
+    "course-exposure",
+    "story-seed",
+    "story-import"
+  ],
+  "slots": [
+    {
+      "path": "seeds/land/original.ram",
+      "slot": 1,
+      "version": "course",
+      "rom_sha256": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+      "record_sha256": "aa9ef2268a6ba30a7970502cbad28cd3ac7c04377101e9d9553026268444853c",
+      "rated_behaviors": 1,
+      "latest": 1,
+      "first": 1,
+      "pinned": 1
+    },
+    {
+      "path": "import/land/copy.ram",
+      "slot": 2,
+      "version": "current",
+      "rom_sha256": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+      "record_sha256": "23b60f685342042b2585be8c63bb20e49585b4388ceebb7351fc713c60b90ca6",
+      "rated_behaviors": 1,
+      "latest": 1,
+      "first": 1,
+      "pinned": 1
+    },
+    {
+      "path": "seeds/sea/original.ram",
+      "slot": 1,
+      "version": "course",
+      "rom_sha256": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+      "record_sha256": "6cf164644354942d0ba7e2eaa756e20918758f00fb327a996f5ebd98c9e671df",
+      "rated_behaviors": 1,
+      "latest": 34,
+      "first": 34,
+      "pinned": 34
+    },
+    {
+      "path": "import/sea/copy.ram",
+      "slot": 2,
+      "version": "current",
+      "rom_sha256": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+      "record_sha256": "fdae8b200dc41c00373d52598b970c6accacaa60fdbb9058687638d6bac737c9",
+      "rated_behaviors": 1,
+      "latest": 34,
+      "first": 34,
+      "pinned": 34
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+T61 PASS cases=6 assertions=19 errors=0
+budget below=12416 exact=24832 above=24832 assisted=24832
+T65 PASS cases=62080 assertions=556142 errors=0
+height route=0 size=0 visible=52 captures=52 center=42 tracked=0
+height route=0 size=1 visible=52 captures=52 center=42 tracked=0
+height route=0 size=2 visible=52 captures=52 center=42 tracked=0
+height route=1 size=0 visible=52 captures=52 center=42 tracked=42
+height route=1 size=1 visible=52 captures=52 center=42 tracked=42
+height route=1 size=2 visible=52 captures=52 center=42 tracked=42
+T68 PASS cases=312 assertions=1567 errors=0
+T71 PASS cases=118 assertions=493 errors=0
+T78 PASS cases=50 assertions=377 errors=0
+T79 PASS cases=218 assertions=773 errors=0
+flight ordinary batches=512,508,515,506,524,496,507,515 airborne=4083/8192 rate=0.49841 Wilson95=[0.48759,0.50924]
+flight trail batches=531,489,511,500,509,495,502,495 airborne=4032/8192 rate=0.49219 Wilson95=[0.48137,0.50301]
+flight boss batches=497,523,511,519,506,505,510,522 airborne=4093/8192 rate=0.49963 Wilson95=[0.48881,0.51046]
+flight liaoning-normal batches=514,504,502,512,522,502,522,474 airborne=4052/8192 rate=0.49463 Wilson95=[0.48381,0.50546]
+flight liaoning-47 batches=514,499,499,507,469,515,525,505 airborne=4033/8192 rate=0.49231 Wilson95=[0.48149,0.50314]
+flight liaoning-48 batches=1024,1024,1024,1024,1024,1024,1024,1024 airborne=8192/8192 rate=1.00000 Wilson95=[0.99953,1.00000]
+flight liaoning-nonboss-48 batches=1024,1024,1024,1024,1024,1024,1024,1024 airborne=8192/8192 rate=1.00000 Wilson95=[0.99953,1.00000]
+T81 PASS cases=57344 assertions=114689 errors=0
+map wake=104 turns=62 combined_hide=48 combined_dock=8 combined_guide=144
+T82 PASS cases=968 assertions=6812 errors=0
+tracking pairs=32 retargets=64
+T83 PASS cases=64 assertions=705 errors=0
+qemu-system-arm: terminating on signal 15 from pid 3688 (python3)
+SELFTEST failures=0
+WATER route=0 leg=1 id30mask=394 rare=0
+WATER route=0 leg=2 id30mask=394 rare=0
+WATER route=0 leg=3 id30mask=448 rare=0
+WATER route=1 leg=1 id30mask=511 rare=4
+WATER route=1 leg=2 id30mask=511 rare=4
+WATER route=1 leg=3 id30mask=448 rare=0
+T67 ARM cases=1536 errors=0
+READY ROM=524288
+T67 PASS ARM cases=1536
+Only T67 runs in the diagnostic kernel. All other groups are native C fixtures.

@@ -1,0 +1,52 @@
+{
+  "id": "STORY-03",
+  "purpose": "选择另一条委托，回退快照，赴约、领礼并签约，重启后再调查",
+  "expected": "三颗心、回信、礼物及船员不丢失，F5 和 F9 恢复原目标",
+  "batch": "run-20270102-122553-971239",
+  "stamp": {
+    "build": {
+      "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+      "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "scripts/build_stamp.py": "2664e8cf729e670bae546a222db365e98a123a473b550b7b62d6efb9e5c8e9f6",
+      "scripts/qa/device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+      "scripts/qa/disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+      "scripts/qa/runner.py": "e9ab853bd919767d2827b2c70e1a1938236ea136dae5e019a998a9706541837e",
+      "scripts/qa/stories.py": "02e56e2577f5ed07713cb484de3b227a882cb20a4fd4e9f3e087e5ef9c1f91bc",
+      "scripts/qa/story_check.py": "067cd2b37fba1ad701ba0b8ea3dfd8d186b12c18b8000f8c7782927191379f3f",
+      "scripts/qa/story_hearts.py": "d88d9420f67c90bf267dc229718a58249fa77bc39079ea110986f4c9fd56d074"
+    },
+    "base": "bf671f96adc893a321925f77ef9fd5d7ce564214889080b915e324e28b23bd44"
+  },
+  "command": "python3 scripts/test.py --case STORY-03",
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": "PASS 3 hearts + alternate reply + F5/F9 + original gift & crew + cold reload + new trip",
+  "seconds": 54.53,
+  "files": {
+    "hearts/19-egret.json": "6b2538d52faf005e29e7e401facf839dbb275813db3fbcd6e4e5d68304827dc4",
+    "hearts/19-egret.png": "c245748b4deb0d3b8def99be77e10616a022dc241b8388ac8b442c3c7624693c",
+    "hearts/20-one.json": "db05932142cf4a0db015ff4858706a5bd3962baa99bebd766cb94820e3a342e7",
+    "hearts/20-one.png": "4e18deb09c2dc9a4992330b159cd5a5d301da7ff54ccc69d1f1736bbcd66c8c9",
+    "hearts/21-two.json": "7a1252efefe5e9ffc21eaaa64e9a6199f7a64aadff5d8d08576ce60290615d82",
+    "hearts/21-two.png": "022047683fb4d461dff12f46a2b13dc9ad5245b417a32764d524e2a8ace81c50",
+    "hearts/22-gift.json": "03a3b9ea5d6356f66537244d47afcf5fae59673f9b7d079f822ee1361f948732",
+    "hearts/22-gift.png": "f8f94764f6f8da808a3623e574681dcb6177cf8862f94a5124f065141b20c711",
+    "hearts/23-full.json": "700a48eac8e08ed56ce90a6fc161e1746e2babbeea7841036a76b9936da2c714",
+    "hearts/23-full.png": "cc44892906c3d6b2a723105c7f7d1e3d9dfe1a2ead2119d1868e36bf4d826957",
+    "hearts/events.json": "85c4514dd51da724a0111f0a96930afa2d9f5355bf904a5b93ce176b443e14ef",
+    "hearts/qemu.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "hearts/serial.log": "c72a280b3613dc33b7670c1be97e841762ac5b2045b0274359121a0e598ed94e",
+    "output.log": "e640d0408fbd7eef904965338b04e8cfd131e8b5c8f7dbf5eb87741f4bcab518",
+    "reload/24-reloaded.json": "700a48eac8e08ed56ce90a6fc161e1746e2babbeea7841036a76b9936da2c714",
+    "reload/24-reloaded.png": "cc44892906c3d6b2a723105c7f7d1e3d9dfe1a2ead2119d1868e36bf4d826957",
+    "reload/25-next.json": "358fbe37fcfa20baba7e1000d75fa6f5621ecda99ddd2d9a9d00b48503f7e892",
+    "reload/25-next.png": "1e23a7f5c854806c21e8008f720ca55b12432297d7e50249ec492e3b23607080",
+    "reload/events.json": "5da51445a003ad1bfe0b74490a2f3aa03d1e7e933ee106a224ef54af5f5a45e0",
+    "reload/qemu.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reload/serial.log": "48f0e118f7e5c22b7b77cf7f6291d3837ca27df9bcae91501aa763d96d039a86"
+  }
+}

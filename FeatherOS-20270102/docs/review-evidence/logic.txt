@@ -1,0 +1,53 @@
+RANGE appointments synthetic=36864 original_seen=18432 new_subject=23784 no_lead=1816 early_possible=3766
+POSE 00 EUROPEAN ROBIN mask=f allowed=4
+POSE 01 LIGHT-VENTED BULBUL mask=a allowed=2
+POSE 02 SPOTTED DOVE mask=c allowed=2
+POSE 03 SPOT-BILLED DUCK mask=9 allowed=2
+POSE 04 LITTLE EGRET mask=9 allowed=2
+POSE 05 NIGHT HERON mask=9 allowed=2
+POSE 06 BLACK KITE mask=9 allowed=2
+POSE 07 CHINESE BLACKBIRD mask=e allowed=3
+POSE 08 PEREGRINE FALCON mask=8 allowed=1
+POSE 09 BLACK-THROATED TIT mask=c allowed=2
+POSE 10 MANDARIN DUCK mask=9 allowed=2
+POSE 11 RED-BILLED BLUE MAGPIE mask=8 allowed=1
+POSE 12 AZURE-WINGED MAGPIE mask=d allowed=3
+POSE 13 EURASIAN SPOONBILL mask=9 allowed=2
+POSE 14 REED PARROTBILL mask=a allowed=2
+POSE 15 RED-WHISKERED BULBUL mask=e allowed=3
+POSE 16 WHITE-THROATED KINGFISHER mask=d allowed=3
+POSE 17 FORK-TAILED SUNBIRD mask=8 allowed=1
+POSE 18 CRESTED MYNA mask=b allowed=3
+POSE 19 PHEASANT-TAILED JACANA mask=9 allowed=2
+POSE 20 SIBERIAN CRANE mask=c allowed=2
+POSE 21 RED-BILLED LEIOTHRIX mask=e allowed=3
+POSE 22 EURASIAN SPARROWHAWK mask=9 allowed=2
+POSE 23 SILVER PHEASANT mask=9 allowed=2
+POSE 24 GOLDEN PHEASANT mask=9 allowed=2
+POSE 25 WHITE-TAILED EAGLE mask=9 allowed=2
+POSE 26 REEVES PHEASANT mask=9 allowed=2
+POSE 27 RED-CROWNED CRANE mask=c allowed=2
+POSE 28 HAZEL GROUSE mask=9 allowed=2
+POSE 29 BLACK-FACED SPOONBILL mask=9 allowed=2
+POSE 30 MASKED BOOBY mask=8 allowed=1
+POSE 31 BROWN BOOBY mask=8 allowed=1
+POSE 32 RED-FOOTED BOOBY mask=8 allowed=1
+POSE 33 SWINHOES STORM PETREL mask=8 allowed=1
+POSE 34 RED-TAILED TROPICBIRD mask=8 allowed=1
+POSE 35 WHITE-TAILED TROPICBIRD mask=8 allowed=1
+POSE 36 BONIN PETREL mask=8 allowed=1
+POSE 37 STREAKED SHEARWATER mask=8 allowed=1
+POSE 38 BULWERS PETREL mask=8 allowed=1
+RANGE pose upperbound=74/156 birds_with_1=12 with_2=20 with_3=6 with_4=1
+DECK tie pan=6 ready=1 targetIndex=0 visible0=0 visible1=1 logged=1 stamps=0
+DECK late_pan after24=0 afterOneTap=1 stamps=1
+PASSIVE no camera in first 300 ticks ever=10670 at300=7913 seeds=65536
+PLAN extra m=0 t=0 path=129 location=2 seen=259 energy=2 pass=1 offer=8 gold=0
+PLAN extra m=0 t=0 path=1427 location=2 seen=75 energy=4 pass=1 offer=8 gold=0
+PLAN extra m=0 t=0 path=1428 location=2 seen=139 energy=3 pass=1 offer=8 gold=0
+PLAN extra m=0 t=0 path=1472 location=0 seen=75 energy=4 pass=1 offer=8 gold=0
+PLAN missing m=3 t=0 path=1247 energy=7 offer=8 gold=c
+PLAN missing m=3 t=0 path=1248 energy=6 offer=8 gold=c
+PLAN missing m=3 t=0 path=1249 energy=5 offer=8 gold=c
+PLAN missing m=3 t=0 path=127 energy=7 offer=a gold=e
+RANGE plans paths=31208 impossible=1724 omitted_with_gold=2304

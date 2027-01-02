@@ -1,0 +1,36 @@
+{
+  "id": "CAM-05",
+  "purpose": "失焦、取消、空相册逐种左右切换行为和尝试置顶",
+  "expected": "未拍不评分，跳过不可达姿态，能正常返回",
+  "command": "python3 scripts/test.py --case CAM-05",
+  "environment": "QEMU ARM / FeatherOS",
+  "build": {
+    "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "stamp": {
+    "build": {
+      "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+      "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "scripts/build_stamp.py": "2664e8cf729e670bae546a222db365e98a123a473b550b7b62d6efb9e5c8e9f6",
+      "scripts/qa/camera.py": "610d4c68a358f696062740806e14ea62d61b63619f37f68724e87f9584429116",
+      "scripts/qa/camera_checks.h": "35331acd0d8e01c6bdc63097b9fa0e2602865098a9a912263db7e3a0f4f93574",
+      "scripts/qa/device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+      "scripts/qa/disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+      "scripts/qa/guest.c": "fed5ef879b3da6002903db39a5f477a4b58d4b2ade9130951ff1386730343059",
+      "scripts/qa/guest.py": "2e859f72270cb7fa9c9a8f7b2863f59fd994eaabac7f6e1c457b52cf1626ad0e",
+      "scripts/qa/runner.py": "e9ab853bd919767d2827b2c70e1a1938236ea136dae5e019a998a9706541837e"
+    },
+    "base": "bf671f96adc893a321925f77ef9fd5d7ce564214889080b915e324e28b23bd44"
+  },
+  "actual": {
+    "result": "EXTRA CAM-05 PASS checks=193 observed=39 failed_line=0"
+  },
+  "status": "PASS"
+}

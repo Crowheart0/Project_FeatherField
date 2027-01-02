@@ -1,0 +1,32 @@
+m=0 h=0 peak=22
+m=0 h=2 peak=124
+m=1 h=1 peak=4
+m=1 h=2 peak=122
+m=2 h=1 peak=122
+m=4 h=0 peak=139
+m=5 h=1 peak=4
+m=5 h=2 peak=125
+m=6 h=0 peak=32
+m=6 h=1 peak=6
+m=6 h=2 peak=114
+m=7 h=2 peak=8
+m=8 h=2 peak=4
+m=9 h=0 peak=145
+m=9 h=2 peak=8
+m=10 h=1 peak=8
+m=10 h=2 peak=129
+m=11 h=0 peak=32
+positionswithdamage=18/36 offsetswithdamage=103/288 max=145
+identical deck 35 32 frames=6/6
+Guide dawn blocked m=2 reply=0 name=REED PARROTBILL
+Guide dawn blocked m=4 reply=1 name=SIBERIAN CRANE
+Guide dawn blocked m=5 reply=0 name=SILVER PHEASANT
+Guide dawn blocked m=6 reply=0 name=GOLDEN PHEASANT
+Guide dawn blocked m=7 reply=0 name=SILVER PHEASANT
+Guide dawn blocked m=9 reply=0 name=RED-CROWNED CRANE
+Guide dawn blocked m=10 reply=0 name=HAZEL GROUSE
+Guide dawn blocked m=10 reply=1 name=RED-CROWNED CRANE
+Guide dawn blocked m=11 reply=0 name=BLACK-FACED SPOONBILL
+Guide dawn blocked m=11 reply=1 name=WHITE-TAILED EAGLE
+guide blocked dawn 10/24
+same burst/follow window=32/72

@@ -1,0 +1,32 @@
+--- a/run2.py
++++ b/run2.py
+@@ -208,9 +208,28 @@
+     sock.connect(str(s.debug_path))
+     sock.settimeout(4)
+     arm(sock,stage)
+-    s.qmp('cont')
++    if stage in WATCH:
++        sock.sendall(b'$c#63')
++        check(sock.recv(1)==b'+','GDB 继续命令未确认')
++    else:s.qmp('cont')
+     if delayed:s.key('ret',1500)
+     else:s.set_keys({'ret'},True)
++    if stage in WATCH:
++        check(sock.recv(1)==b'$','缺少 GDB 停止应答')
++        body=b''
++        while len(body)<512:
++            part=sock.recv(1)
++            check(part,'调试连接已断开')
++            if part==b'#':break
++            body+=part
++        else:raise ValueError('停止应答过长')
++        check(int(sock.recv(1)+sock.recv(1),16)==sum(body)%256,'停止应答校验失败')
++        sock.sendall(b'+')
++        reply=body.decode('ascii')
++        match=re.search(r'watch:([0-9a-fA-F]+);',reply)
++        check(reply.startswith('T05') and match and int(match[1],16)==WATCH[stage],
++              ('命中位置不符',stage,reply))
++        s.events.append(dict(t=round(time.monotonic()-s.started,3),gdb_reply=reply))
+     return await_stop(s,stage)
+ 
+ def inspect(s,path,phase,old):

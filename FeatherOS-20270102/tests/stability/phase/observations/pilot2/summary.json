@@ -1,0 +1,49 @@
+{
+  "build": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "script": "8cf66ae6f66f96079790f084da3139111b2fb32044e5a2d4e7b1846266952f3b",
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3)",
+  "case": "T05-primary-mid-f9-f5",
+  "entry": {
+    "phase": "primary-mid",
+    "pc": "0x12870",
+    "watch": "0x11c0000",
+    "magic": "0x0",
+    "undo": "0x554e4431",
+    "changed": [
+      "slot4",
+      "undo4"
+    ],
+    "slot_sha256": "b8612412fae12d62aff455974daf7a3740c6ec886a9ca4722273cd530aeb5f02",
+    "undo_sha256": "38d563f809eb66f81c0dfe63811214e23c81b4ff8565be35e6960ad937d8be42",
+    "events": [
+      "EVENT SNAPSHOT SAVED"
+    ]
+  },
+  "guard": {
+    "phase": "precommit",
+    "pc": "0x138c8",
+    "watch": null,
+    "magic": "0x0",
+    "undo": "0x554e4431",
+    "changed": [
+      "slot4",
+      "undo4"
+    ],
+    "slot_sha256": "b591bf43d4f318f771e1b230915dc64c45db58f59e3138c5f9b703ba1f15c076",
+    "undo_sha256": "38d563f809eb66f81c0dfe63811214e23c81b4ff8565be35e6960ad937d8be42",
+    "events": [
+      "EVENT SNAPSHOT SAVED"
+    ]
+  },
+  "codes": [
+    1,
+    3
+  ],
+  "status": "FAIL",
+  "failure": "TimeoutError: Condition timed out; latest log:"
+}

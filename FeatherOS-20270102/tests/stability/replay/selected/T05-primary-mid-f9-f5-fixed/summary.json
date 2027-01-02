@@ -1,0 +1,150 @@
+{
+  "script": "bf58be4d0f9a7164fd19bfd2a638c60f9a573e26e366fa543759a2983b866858",
+  "build": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3)",
+  "pcs": {
+    "start": "0x14610 e16f3f11",
+    "copy-start": "0x14740 ebfff844",
+    "invalidate": "0x13810 e7803985",
+    "precommit": "0x138c8 e7843985",
+    "published": "0x138cc e8bd81f0",
+    "retire": "0x14698 e5883000",
+    "retired": "0x1469c e8bd87f0"
+  },
+  "seed": {
+    "slots": [
+      2153840641,
+      2153840641,
+      2153840641,
+      2153840641
+    ],
+    "banks": {
+      "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+      "slot1": "fc402539b766af10bf27994c47fd46ad68052fe062b840e26e5b95674a644b5f",
+      "slot2": "b90adfede8c6bd26a4a3883c02732182ef56d42ea56196eb049897bc6b0dd507",
+      "slot3": "4c1909b0ce70ea88086a30daa0fd681577ca83c350f141497e21bcf492f05a85",
+      "slot4": "db817a0d3cfc969027c2a8606836210f88c0df05a99cb0fdca679cc49d7e0dc8",
+      "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+      "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo4": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541"
+    }
+  },
+  "cases": {
+    "T05-primary-mid-f9-f5": {
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "cf1395dc65677a7db81d292c76cc4f675ae4711430b68cef83ca49a610726836",
+        "undo_sha256": "0740c8dde3bdc080d6c891a0ed0c4fbe6eb4aa47561ee0337057ec6d524a2716",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "6b98282d7d8317319afe111257d5a768bd10f4cc54cca4018beb58480b2a9018",
+        "undo_sha256": "0740c8dde3bdc080d6c891a0ed0c4fbe6eb4aa47561ee0337057ec6d524a2716",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "ab8c4db512f94295f252437999a092848cd3badc99140e7722955bee2c1d2331",
+        "undo_sha256": "e63088bc58f3d5ed481841e46a4d343dd37313d778c56083df8ca6757e878f3e",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "fc402539b766af10bf27994c47fd46ad68052fe062b840e26e5b95674a644b5f",
+        "slot2": "b90adfede8c6bd26a4a3883c02732182ef56d42ea56196eb049897bc6b0dd507",
+        "slot3": "4c1909b0ce70ea88086a30daa0fd681577ca83c350f141497e21bcf492f05a85",
+        "slot4": "ab8c4db512f94295f252437999a092848cd3badc99140e7722955bee2c1d2331",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "e63088bc58f3d5ed481841e46a4d343dd37313d778c56083df8ca6757e878f3e"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ]
+    }
+  },
+  "unchanged": true,
+  "status": "PASS"
+}

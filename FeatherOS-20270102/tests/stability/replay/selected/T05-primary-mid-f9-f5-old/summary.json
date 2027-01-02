@@ -1,0 +1,67 @@
+{
+  "script": "8cf66ae6f66f96079790f084da3139111b2fb32044e5a2d4e7b1846266952f3b",
+  "build": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3)",
+  "pcs": {
+    "start": "0x14610 e16f3f11",
+    "copy-start": "0x14740 ebfff844",
+    "invalidate": "0x13810 e7803985",
+    "precommit": "0x138c8 e7843985",
+    "published": "0x138cc e8bd81f0",
+    "retire": "0x14698 e5883000",
+    "retired": "0x1469c e8bd87f0"
+  },
+  "seed": {
+    "slots": [
+      2153840641,
+      2153840641,
+      2153840641,
+      2153840641
+    ],
+    "banks": {
+      "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+      "slot1": "3283bd743d4531556ea64c86705bb20e0410e455c8705dbb50f23de5ea6ed57a",
+      "slot2": "f30b3ec2b0c04d0bc7aee16cdaa58f6fd46aa63b9b760f21e29e059d9fd0ebea",
+      "slot3": "29072284bd4bbab3ab14209cf2ded8e68450fe7a435537d4231f242366e94129",
+      "slot4": "470cc576528ca1153cccecf1306a56d80f97a522098665d7bfd5797d43b22f22",
+      "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+      "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo4": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541"
+    }
+  },
+  "cases": {
+    "T05-primary-mid-f9-f5": {
+      "status": "FAIL",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "b20780977e4a6675018bc207eca97d0850ecedfe315e034b9211e786dd4cebfc",
+        "undo_sha256": "e2a8386a7f13ed6b3a565460bf26f96e09599bddc522d2bc7c94ea6d4b7d231e",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "error": "Traceback (most recent call last):\n  File \"/srv/FeatherField/field-stories/debug-repair/phase-copy/run2.py\", line 486, in main\n    fn(path,out/name,row,*params)\n  File \"/srv/FeatherField/field-stories/debug-repair/phase-copy/run2.py\", line 393, in hotkeys\n    row['guard']=inspect(s,path,guard,old)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/srv/FeatherField/field-stories/debug-repair/phase-copy/run2.py\", line 236, in inspect\n    check(fields(s)['save_request']==0x103,'未处于第四槽写入请求')\n  File \"/srv/FeatherField/field-stories/course-final/engine/scripts/qa/rollback.py\", line 41, in check\n    if not ok: raise AssertionError(detail)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 未处于第四槽写入请求\n"
+    }
+  },
+  "unchanged": true,
+  "status": "FAIL"
+}

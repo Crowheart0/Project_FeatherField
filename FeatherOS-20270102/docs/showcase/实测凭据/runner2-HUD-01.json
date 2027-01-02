@@ -1,0 +1,12 @@
+[
+  {
+    "id": "HUD-01",
+    "purpose": "在场景中按两次 F10，截取 PL110 下方监视栏",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case HUD-01",
+    "expected": "监视栏出现再完全消失，游戏仍在调查阶段",
+    "actual": "changed_bbox=(2, 3, 541, 10), restored=True",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20270102-045544-519909/utilities/"
+  }
+]

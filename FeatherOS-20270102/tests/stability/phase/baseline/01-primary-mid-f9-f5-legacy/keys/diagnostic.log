@@ -1,0 +1,29 @@
+gdbstub_io_command Received: Z2,11c0000,1
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: z2,11c0000,1
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: Z1,138c8,4
+breakpoint_insert cpu=0 pc=0x138c8 flags=0x10
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: z1,138c8,4
+breakpoint_remove cpu=0 pc=0x138c8 flags=0x10
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: Z1,1469c,4
+breakpoint_insert cpu=0 pc=0x1469c flags=0x10
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: z1,1469c,4
+breakpoint_remove cpu=0 pc=0x1469c flags=0x10
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: Z2,1180000,1
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: z2,1180000,1
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_op_exiting notifying exit with code=0x00

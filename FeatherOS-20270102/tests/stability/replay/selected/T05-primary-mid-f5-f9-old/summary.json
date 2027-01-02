@@ -1,0 +1,87 @@
+{
+  "script": "8cf66ae6f66f96079790f084da3139111b2fb32044e5a2d4e7b1846266952f3b",
+  "build": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3)",
+  "pcs": {
+    "start": "0x14610 e16f3f11",
+    "copy-start": "0x14740 ebfff844",
+    "invalidate": "0x13810 e7803985",
+    "precommit": "0x138c8 e7843985",
+    "published": "0x138cc e8bd81f0",
+    "retire": "0x14698 e5883000",
+    "retired": "0x1469c e8bd87f0"
+  },
+  "seed": {
+    "slots": [
+      2153840641,
+      2153840641,
+      2153840641,
+      2153840641
+    ],
+    "banks": {
+      "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+      "slot1": "f7803398d9668dea19588fb9babf58185020c3b2823d8065a21a9f35834c17e8",
+      "slot2": "f90c12ea9f78f56121cced80e0363ca647379ceec25f4b800c557fa15a240cb5",
+      "slot3": "c84215471cb8a5c2fbb777f23dab31f55d7c9053af90e67d61ec83bd5e4f97a8",
+      "slot4": "1129eae1bb81ffafeaa5d80ca67e2e9e01cfe48675ad93f65ae0376124ae5248",
+      "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+      "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo4": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541"
+    }
+  },
+  "cases": {
+    "T05-primary-mid-f5-f9": {
+      "status": "FAIL",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "d8e9ff663b8912ebb6eedf5665568c151bb2fdc2f6f750962f30b0f7ed9dead8",
+        "undo_sha256": "8791258aca50e41c15ea54fb354c72b817d88cd7102893b9d12810784ec58f2e",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "3359772c9b770da2f5164a12098872ba2672ef6aa1c6c70c33d575783d777e4c",
+        "undo_sha256": "8791258aca50e41c15ea54fb354c72b817d88cd7102893b9d12810784ec58f2e",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "error": "Traceback (most recent call last):\n  File \"/srv/FeatherField/field-stories/debug-repair/phase-copy/run2.py\", line 486, in main\n    fn(path,out/name,row,*params)\n  File \"/srv/FeatherField/field-stories/debug-repair/phase-copy/run2.py\", line 402, in hotkeys\n    await_stop(s,'retired')\n  File \"/srv/FeatherField/field-stories/debug-repair/phase-copy/run2.py\", line 200, in await_stop\n    s.until(lambda:not s.qmp('query-status')['running'],timeout=12)\n  File \"/srv/FeatherField/field-stories/course-final/engine/scripts/qemu_session.py\", line 347, in until\n    raise TimeoutError('Condition timed out; latest log:\\n'+self.log()[-1500:])\nTimeoutError: Condition timed out; latest log:\n=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=6420288 ins=10369458 audio=132606 loops=5344 frames=58 playing=1 track=0 trackpos=132606 effects=0 switches=0 fxdrop=0 fxstart=0 fxdone=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=7421166 ins=12079690 audio=154809 loops=6224 frames=68 playing=1 track=0 trackpos=154809 effects=0 switches=0 fxdrop=0 fxstart=0 fxdone=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=8423046 ins=13606079 audio=176755 loops=7010 frames=76 playing=1 track=0 trackpos=176755 effects=0 switches=0 fxdrop=0 fxstart=0 fxdone=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=9423889 ins=15200916 audio=198915 loops=7823 frames=85 playing=1 track=0 trackpos=198915 effects=0 switches=0 fxdrop=0 fxstart=0 fxdone=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=10424926 ins=16994610 audio=221075 loops=8733 frames=96 playing=1 track=0 trackpos=221075 effects=0 switches=0 fxdrop=0 fxstart=0 fxdone=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0\nSTAT us=11425115 ins=18751250 audio=243048 loops=9628 frames=109 playing=1 track=0 trackpos=243048 effects=0 switches=0 fxdrop=0 fxstart=0 fxdone=0 snapshot=1 fault=0 kq=0 iq=0 krd=1 kmask=0 phase=0 habitat=0 energy=9 day=1 score=0 seen=0\n\n"
+    }
+  },
+  "unchanged": true,
+  "status": "FAIL"
+}

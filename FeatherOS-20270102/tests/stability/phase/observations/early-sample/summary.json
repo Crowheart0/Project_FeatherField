@@ -1,0 +1,28 @@
+{
+  "script": "77c25ddb93ef41416d6bd37e2ca6e03caf0639021055c77ededffe756c481f98",
+  "helper": "1d92677b5973daaaa2f0c9eb58c3dc664f5dd8a5b58db4193e05287dd505a930",
+  "build": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "status": "FAIL",
+  "codes": [
+    90,
+    3,
+    1
+  ],
+  "sampled": {
+    "phase": 13,
+    "menu_screen": 6,
+    "menu_row": 0,
+    "save_request": 0,
+    "save_result": 0,
+    "quit_after_save": 0,
+    "record_count": 0,
+    "habitat": 1,
+    "score": 0,
+    "seen": 0
+  }
+}

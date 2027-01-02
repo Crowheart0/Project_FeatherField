@@ -1,0 +1,12 @@
+[
+  {
+    "id": "KEY-02",
+    "purpose": "验证组合键、未定义高位与松键",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case KEY-02",
+    "expected": "十个有效键全按时读零，忽略高位，全部松开后恢复 0x3ff",
+    "actual": "TEST KEY-02 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20270102-045511-809171/boot/"
+  }
+]

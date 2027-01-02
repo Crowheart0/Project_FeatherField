@@ -1,0 +1,2 @@
+Single-case output: tests/single/Q30/run-20270102-122614-859175
+Q30 PASS {'summary': 'GTK 焦点移出、移入，别名交叉、相反方向、暂停及快照释放均归零', 'masks': [1, 1, 0, 2, 0, 16, 0], 'focus': [32, 0]}

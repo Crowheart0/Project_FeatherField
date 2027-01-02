@@ -1,0 +1,78 @@
+#!/usr/bin/python3
+"""Play Jiu's other choice, unlock all three lines and keep the original souvenir and crew."""
+from story_check import Path, sys, tempfile, time, Session, ready, press, check, pic, save, title_load, done, fresh_stats
+from qa.device import book, snap
+
+def read(s,name,hearts):
+    press(s,'tab up down down ret')
+    pic(s,name,phase=27,request_done=1,friends_0=hearts)
+    press(s,'b b tab')
+
+def run(out,disk):
+    with Session(out/'hearts',disk) as s:
+        ready(s)
+        s.tap_to_phase('ret',7)
+        press(s,'a a a a a a a')
+        check(s,phase=1,friends_0=1)
+        press(s,'tab b a tab a a')
+        check(s,phase=25,bond_page=2,request_on=1,request_alt=0)
+        snap(s)
+        time.sleep(.25)
+        press(s,'right a')
+        check(s,phase=1,request_alt=1)
+        snap(s,True)
+        time.sleep(.35)
+        check(s,phase=25,bond_page=2,request_on=1,request_alt=0)
+        s.press('a')
+        check(s,phase=1,habitat=1,selection=1)
+        s.observe()
+        check(s,request_ready=1,record_count=1,seen=16,assist=0)
+        press(s,'tab b a tab a')
+        pic(s,'19-egret',phase=25,bond_page=3,bond_choice=0)
+        press(s,'a b b')
+        read(s,'20-one',1)
+        check(s,phase=7,request_done=1,request_ready=0)
+        press(s,'a ret')
+        book(s)
+        s.tap_to_phase('tab',1)
+        check(s,reminder=1,habitat=0,selection=0,time=0)
+        s.observe()
+        check(s,friends_0=5,reminder=0,seen=17)
+        read(s,'21-two',5)
+        check(s,phase=1)
+        s.press('right')
+        check(s,habitat=1,selection=0)
+        s.observe()
+        check(s,cleared_mask=1,request_done=1,record_count=3,seen=25)
+        press(s,'tab b a')
+        check(s,phase=8,guide_step=0,reward_flags=0)
+        press(s,'tab a')
+        check(s,phase=25,bond_page=4,reward_flags=0)
+        s.press('b')
+        check(s,phase=8,guide_step=0)
+        press(s,'a a a a a a a a')
+        s.until(lambda:s.state()['phase']==18)
+        s.tap_to_phase('a',7)
+        pic(s,'22-gift',phase=7,friends_0=7,reward_flags=1,request_done=1)
+        press(s,'a a a a a a a a')
+        check(s,phase=1,crew=1)
+        press(s,'tab b')
+        read(s,'23-full',7)
+        save(s,0)
+    with Session(out/'reload',disk) as s:
+        title_load(s)
+        s.press('a')
+        done(s)
+        s.tap_to_phase('a',7)
+        check(s,crew=1,reward_flags=1,request_done=1,request_on=0,friends_0=7,record_count=3,assist=0)
+        read(s,'24-reloaded',7)
+        press(s,'a ret ret a')
+        pic(s,'25-next',phase=1,seen=0,request_done=1,record_count=3,energy=9)
+        assert fresh_stats(s)['fault']==0
+        print('PASS 3 hearts + alternate reply + F5/F9 + original gift & crew + cold reload + new trip')
+
+if __name__=='__main__':
+    out=Path(sys.argv[1]).resolve()
+    out.mkdir(parents=True,exist_ok=False)
+    with tempfile.TemporaryDirectory(prefix='story-hearts-') as tmp:
+        run(out,Path(tmp)/'hearts.ram')

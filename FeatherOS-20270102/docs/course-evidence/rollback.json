@@ -1,0 +1,89 @@
+{
+  "script": "402261994c71502b81d78e4c723454f451a2ced93b433894d35423aecb3a2f2d",
+  "artifacts": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3)",
+  "cases": {
+    "retry": {
+      "expected": "覆盖中断后保留 DAMAGED，F8 恢复再中断仍可重试，重启读到前次完整进度。",
+      "status": "PASS",
+      "primary_stop": {
+        "address": "0x10c0000",
+        "stop": "debug"
+      },
+      "before": "a882a749bfac3e5d6943c00f95e64a0e0ef51f59441e2043b0ef49a1fc0fcda6",
+      "torn": "a45d3264c10d7f153ee83a35f12f57eb383bccfaac3902f03a895f443e54f0ac",
+      "recovery_stop": {
+        "address": "0x10c0000",
+        "stop": "debug"
+      },
+      "summary": 2147549184,
+      "restored": "a882a749bfac3e5d6943c00f95e64a0e0ef51f59441e2043b0ef49a1fc0fcda6",
+      "reloaded": {
+        "habitat": 0,
+        "energy": 9,
+        "seen": 0
+      }
+    },
+    "publish": {
+      "expected": "备份写到一半仍可读旧槽，正常新提交不能被 F8 反转，事后损坏不得冒充断电。",
+      "status": "PASS",
+      "backup_stop": {
+        "address": "0x1240000",
+        "stop": "debug"
+      },
+      "before": "16038518c7ef35b627e0626ca376b05139a3c7a1c7959a39bf60f71c0b18b785",
+      "after": "daa3d3a35b88178d3a7b34f7065c3221485db53e35898e5b80de24643be92487"
+    },
+    "legacy": {
+      "expected": "旧 v3、v2 在新覆盖中断后仍可恢复并按原规则导入，原始旧区不变。",
+      "status": "PASS",
+      "v2": {
+        "stop": {
+          "address": "0x1040000",
+          "stop": "debug"
+        },
+        "summary": 1,
+        "progress": {
+          "atlas_seen": 1690,
+          "cleared_mask": 3,
+          "map_book": 1
+        }
+      },
+      "v3": {
+        "stop": {
+          "address": "0x1040000",
+          "stop": "debug"
+        },
+        "summary": 2,
+        "progress": {
+          "atlas_seen": 0,
+          "cleared_mask": 4095,
+          "map_book": 11
+        }
+      }
+    },
+    "guards": {
+      "expected": "无效事务、错槽、版本、ROM、校验、地址及已提交主槽均拒绝回滚。",
+      "status": "PASS",
+      "unpublished": 3,
+      "wrong-slot": 3,
+      "wrong-rom": 3,
+      "bad-seal": 3,
+      "old-version": 3,
+      "old-size": 3,
+      "old-pointer": 3,
+      "old-checksum": 3,
+      "new-version": 3,
+      "new-size": 3,
+      "new-rom": 3,
+      "committed": 2
+    }
+  },
+  "build_unchanged": true,
+  "status": "PASS"
+}

@@ -1,0 +1,10 @@
+Q38 完成 833 状态
+STORY-04 完成 1710 状态
+extra 完成 254 状态
+more 完成 464 状态
+original 笔画下低于 3 / 4.5 0 0 紧邻边低于 3 / 4.5 1 1
+additional 笔画下低于 3 / 4.5 0 0 紧邻边低于 3 / 4.5 1 1
+total 笔画下低于 3 / 4.5 0 0 紧邻边低于 3 / 4.5 2 2
+Counter({'matched_previous': 51979, 'reference_calls': 43333, 'visible_matching_bg': 43279, 'visible_matching_all_pixels': 43279, 'original_lt3': 2858, 'original_lt3_fixed_all_modes': 2858, 'reference_lt3': 0, 'reference_lt3_confirmed': 0, 'new_below45': 0}) {'sha256': '65bdece819c939a2d4657998b964d7264a88e44120b0bb1257a84352ec2561bf', 'state_sha256': 'd43b19351b2b2054729b51091125257ac6c2dc4551716a6afd93c07366b4ccbc', 'pixels': 56240, 'errors': 0, 'region': [8, 76, 156, 137], 'host': ['STORY-04', 24, 'choice-0']}
+像素复核通过，对比度 REVIEW 可读性待人工复核
+exit=1

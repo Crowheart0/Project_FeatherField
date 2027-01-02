@@ -1,0 +1,195 @@
+[
+  {
+    "t": 1.511,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.654,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 1.813,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 1.96,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.118,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.263,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.426,
+    "keys": [
+      "z"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.571,
+    "keys": [
+      "z"
+    ],
+    "down": false
+  },
+  {
+    "t": 2.735,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 2.88,
+    "keys": [
+      "ret"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.254,
+    "keys": [
+      "right"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.377,
+    "keys": [
+      "right"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.512,
+    "keys": [
+      "esc"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.657,
+    "keys": [
+      "esc"
+    ],
+    "down": false
+  },
+  {
+    "t": 3.821,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 3.945,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.074,
+    "keys": [
+      "a"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.196,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.329,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.452,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.588,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.712,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 4.845,
+    "keys": [
+      "down"
+    ],
+    "down": true
+  },
+  {
+    "t": 4.97,
+    "keys": [
+      "down"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.103,
+    "keys": [
+      "a"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.227,
+    "keys": [
+      "a"
+    ],
+    "down": false
+  },
+  {
+    "t": 5.358,
+    "keys": [
+      "ret"
+    ],
+    "down": true
+  },
+  {
+    "t": 5.396,
+    "gdb_reply": "T05thread:01;watch:11c0000;"
+  }
+]

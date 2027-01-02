@@ -1,0 +1,34 @@
+course-seed
+land PASS /srv/FeatherField/field-stories/contrast-debug/verification/course-import/seeds/land
+sea PASS /srv/FeatherField/field-stories/contrast-debug/verification/course-import/seeds/sea
+course-import
+land PASS /srv/FeatherField/field-stories/contrast-debug/verification/course-import/import/land
+sea PASS /srv/FeatherField/field-stories/contrast-debug/verification/course-import/import/sea
+course-exposure
+PASS 8 sea-photo boundary cases, 2 cold boots, F5/F9, all slots unchanged.
+01-title 0 2 4 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+02-map 7 2 4 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+03-locked 25 2 4 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+04-guide 8 2 4 0 0 0 9 0 0 0 0 0 0 0 0 0 0 0
+05-trail 7 6 2 0 0 1 9 0 0 0 0 0 0 0 0 0 0 0
+06-discovery 7 6 1 0 0 1 9 0 0 0 0 0 0 0 0 0 0 0
+07-stamp 26 6 1 0 0 1 9 0 0 0 0 0 1 1 1 0 0 0
+08-story 25 2 4 0 0 1 9 0 0 0 0 0 1 1 0 0 0 0
+09-choice 25 2 4 0 0 1 9 0 0 0 0 0 1 1 0 1 1 0
+10-clue 25 2 4 0 0 1 9 0 1 1 0 0 1 1 0 2 1 0
+11-survey 1 2 4 1 0 1 9 0 1 1 0 0 1 1 0 2 1 0
+12-photo 1 2 4 1 0 1 8 8 1 1 1 0 1 0 0 2 1 0
+13-home 7 2 4 1 0 1 8 8 1 1 1 0 1 0 0 2 1 0
+14-thanks 25 2 4 1 0 1 8 8 1 1 1 0 1 0 0 3 1 0
+15-token 25 2 4 1 0 1 8 8 0 1 0 1 1 0 0 4 1 0
+16-collection 23 2 4 1 0 1 8 8 0 1 0 1 1 0 0 4 1 2
+17-letter 27 2 4 1 0 1 8 8 0 1 0 1 1 0 0 4 1 2
+18-lookout 28 2 4 1 0 1 8 8 0 1 0 1 1 0 0 0 1 2
+PASS three boots / two slots / PL050 & PL110 / zero faults
+story-import
+status 7 2 4 0 0 1 9 0 1 1 1 0 1 0 0 0 0 0
+retained 7 2 4 0 0 1 9 0 1 1 1 0 1 0 0 0 0 0
+status 7 2 4 0 0 1 9 0 0 1 0 1 1 0 0 0 0 0
+retained 7 2 4 0 0 1 9 0 0 1 0 1 1 0 0 0 0 0
+PASS both old records read-only, pending and delivered branches, two new slots, four boots.
+PASS 课程终验版陆地与海上实拍、曝光边界、两种委托进度、另存与冷启动

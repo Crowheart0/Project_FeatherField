@@ -1,0 +1,34 @@
+{
+  "accepted": {
+    "start": "0x1463c e16f3f11",
+    "copy-start": "0x1476c ebfff839",
+    "backup-end": "0x14770 e59f3094",
+    "invalidate": "0x13828 e7803985",
+    "primary-copy": "0x13898 ebfffbee",
+    "copy-end": "0x1389c e59f10c4",
+    "precommit": "0x138e0 e7843985",
+    "published": "0x138e4 e8bd81f0",
+    "retire": "0x146c4 e5883000",
+    "retired": "0x146c8 e8bd87f0",
+    "copy-byte": "0x12870 e5e3c001",
+    "copy-next": "0x12874 1afffffb"
+  },
+  "rejected": {
+    "unknown-elf": "未登记的内核/卡带组合，停止加载断点",
+    "wrong-rom": "未登记的内核/卡带组合，停止加载断点",
+    "wrong-rollback-address": "('存档布局不兼容', 'SAVE_ROLLBACK')",
+    "no-copy-symbol": "('符号不存在或重复', 'memcpy')",
+    "wrong-commit-instruction": "('没有唯一的指令匹配', '校验、发布与返回')",
+    "missing-retire": "('没有唯一的指令匹配', '清回滚标记')",
+    "unknown-copy-loop": "('没有唯一的指令匹配', '逐字节拷贝')",
+    "wrong-call-target": "('没有唯一的指令匹配', '复制入口')"
+  },
+  "build": {
+    "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "unchanged": true,
+  "status": "PASS"
+}

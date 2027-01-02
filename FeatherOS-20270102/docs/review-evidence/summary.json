@@ -1,0 +1,18 @@
+{
+  "hash_equal": true,
+  "groups": 41,
+  "serial_logs": 44,
+  "saves": "2a834341996f5df151fb9badbc6e4eb384bf7fd484fb38def9ed048395f1d8f7",
+  "archives": {
+    "dist/524030910003_王练文_Project.zip": {
+      "feather.gba": "e2a32fdc79a71fa25c326c8e521f1922c2ad5cc4e482644e19e1796ba568be52",
+      "kernel.elf": "f7bef24319939c07f4f4125fad0845e9b59e4e20a6a632d49604b996d3054e04",
+      "numbered": 180
+    },
+    "../../524030910003_王练文_Project.zip": {
+      "feather.gba": "9c74fc32d240cbc2ad216a44ddeba30d98983d40d5d9d9a4d5be9fa46ef27684",
+      "kernel.elf": "5fd60555fb3ef38efa05578392fba1dbf4e915bf2ec438c11cb52a0bfa88f29e"
+    }
+  },
+  "root_manifest": "070719026e427b91d7a0f7289c710ed097b657b16aaa5ccdb5bd67ad3b3d0391"
+}

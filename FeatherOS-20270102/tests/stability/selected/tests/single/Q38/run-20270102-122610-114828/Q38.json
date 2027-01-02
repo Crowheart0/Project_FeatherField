@@ -1,0 +1,37 @@
+{
+  "id": "Q38",
+  "purpose": "对 39 个名称、学名、笔记，12 位向导、全部礼物、最大分数、空相册和短时闪动提示检查布局",
+  "expected": "不裁字、不叠字，灰度或静音条件仍能判断状态，键位提示对应当前页",
+  "command": "python3 scripts/test.py --case Q38",
+  "stamp": {
+    "build": {
+      "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+      "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "scripts/build_stamp.py": "2664e8cf729e670bae546a222db365e98a123a473b550b7b62d6efb9e5c8e9f6",
+      "scripts/qa/catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "scripts/qa/layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402",
+      "scripts/qa/layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+      "scripts/qa/runner.py": "e9ab853bd919767d2827b2c70e1a1938236ea136dae5e019a998a9706541837e"
+    },
+    "base": "bf671f96adc893a321925f77ef9fd5d7ce564214889080b915e324e28b23bd44"
+  },
+  "environment": "Linux / layout",
+  "status": "PASS",
+  "actual": {
+    "summary": "扫描 833 页，布局与灰度检查异常 0 处，2047 大字正确显示 13/13，图册与返回提示 114/148，静音徽章提示 36 次",
+    "errors": [],
+    "checks": [
+      1,
+      1,
+      1,
+      114,
+      148,
+      36
+    ]
+  },
+  "seconds": 4.52
+}

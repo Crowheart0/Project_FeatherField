@@ -1,0 +1,299 @@
+{
+  "full-old": {
+    "status": "FAIL",
+    "passed": 11,
+    "total": 13,
+    "boots": 18,
+    "mixed": {
+      "T05-backup-mid-f5-f9": {
+        "status": "FAIL",
+        "boots": 2,
+        "abort": [
+          [
+            "0x2",
+            "0x1c0016d0"
+          ]
+        ],
+        "replies": [],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      },
+      "T05-backup-mid-f9-f5": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED",
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "T05-primary-mid-f5-f9": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      },
+      "T05-primary-mid-f9-f5": {
+        "status": "FAIL",
+        "boots": 2,
+        "abort": [
+          [
+            "0x2",
+            "0xd4006d80"
+          ]
+        ],
+        "replies": [],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "BOOT FeatherOS ARM926 versatilepb"
+        ]
+      }
+    },
+    "second_boot": 2,
+    "failed": [
+      "T05-backup-mid-f5-f9",
+      "T05-primary-mid-f9-f5"
+    ]
+  },
+  "full-fixed": {
+    "status": "PASS",
+    "passed": 13,
+    "total": 13,
+    "boots": 18,
+    "mixed": {
+      "T05-backup-mid-f5-f9": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [
+          "T05thread:01;watch:13c0000;"
+        ],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      },
+      "T05-backup-mid-f9-f5": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [
+          "T05thread:01;watch:13c0000;"
+        ],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED",
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "T05-primary-mid-f5-f9": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [
+          "T05thread:01;watch:11c0000;"
+        ],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      },
+      "T05-primary-mid-f9-f5": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [
+          "T05thread:01;watch:11c0000;"
+        ],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED",
+          "EVENT SNAPSHOT SAVED"
+        ]
+      }
+    },
+    "second_boot": 0,
+    "failed": []
+  },
+  "T05-backup-mid-f5-f9-old": {
+    "status": "FAIL",
+    "passed": 0,
+    "total": 1,
+    "boots": 2,
+    "mixed": {
+      "T05-backup-mid-f5-f9": {
+        "status": "FAIL",
+        "boots": 2,
+        "abort": [
+          [
+            "0x2",
+            "0x240016d0"
+          ]
+        ],
+        "replies": [],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      }
+    },
+    "second_boot": 1,
+    "failed": [
+      "T05-backup-mid-f5-f9"
+    ]
+  },
+  "T05-backup-mid-f5-f9-fixed": {
+    "status": "PASS",
+    "passed": 1,
+    "total": 1,
+    "boots": 2,
+    "mixed": {
+      "T05-backup-mid-f5-f9": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [
+          "T05thread:01;watch:13c0000;"
+        ],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      }
+    },
+    "second_boot": 0,
+    "failed": []
+  },
+  "T05-primary-mid-f9-f5-old": {
+    "status": "FAIL",
+    "passed": 0,
+    "total": 1,
+    "boots": 2,
+    "mixed": {
+      "T05-primary-mid-f9-f5": {
+        "status": "FAIL",
+        "boots": 2,
+        "abort": [
+          [
+            "0x2",
+            "0x20"
+          ]
+        ],
+        "replies": [],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "BOOT FeatherOS ARM926 versatilepb"
+        ]
+      }
+    },
+    "second_boot": 1,
+    "failed": [
+      "T05-primary-mid-f9-f5"
+    ]
+  },
+  "T05-primary-mid-f9-f5-fixed": {
+    "status": "PASS",
+    "passed": 1,
+    "total": 1,
+    "boots": 2,
+    "mixed": {
+      "T05-primary-mid-f9-f5": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [
+          "T05thread:01;watch:11c0000;"
+        ],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED",
+          "EVENT SNAPSHOT SAVED"
+        ]
+      }
+    },
+    "second_boot": 0,
+    "failed": []
+  },
+  "T05-primary-mid-f5-f9-old": {
+    "status": "FAIL",
+    "passed": 0,
+    "total": 1,
+    "boots": 2,
+    "mixed": {
+      "T05-primary-mid-f5-f9": {
+        "status": "FAIL",
+        "boots": 2,
+        "abort": [
+          [
+            "0x2",
+            "0x20"
+          ]
+        ],
+        "replies": [],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      }
+    },
+    "second_boot": 1,
+    "failed": [
+      "T05-primary-mid-f5-f9"
+    ]
+  },
+  "T05-primary-mid-f5-f9-fixed": {
+    "status": "PASS",
+    "passed": 1,
+    "total": 1,
+    "boots": 2,
+    "mixed": {
+      "T05-primary-mid-f5-f9": {
+        "status": "PASS",
+        "boots": 1,
+        "abort": [],
+        "replies": [
+          "T05thread:01;watch:11c0000;"
+        ],
+        "serial": [
+          "BOOT FeatherOS ARM926 versatilepb",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT SAVED",
+          "EVENT SNAPSHOT RESTORED"
+        ]
+      }
+    },
+    "second_boot": 0,
+    "failed": []
+  }
+}

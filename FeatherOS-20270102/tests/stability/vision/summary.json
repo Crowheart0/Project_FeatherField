@@ -1,0 +1,820 @@
+{
+  "errors": [],
+  "fonts": [
+    "0683778760b0d0cf1a45a328074988e71066058b7941435ff1e819dab7d44058"
+  ],
+  "used": {
+    "T": 28376,
+    "A": 31118,
+    "B": 12265,
+    "L": 14873,
+    "P": 7536,
+    "H": 11408,
+    "O": 20331,
+    "U": 11146,
+    "M": 4198,
+    "1": 3362,
+    "/": 3703,
+    "5": 567,
+    "E": 35633,
+    "R": 19979,
+    "N": 18728,
+    "I": 18597,
+    "C": 10820,
+    "S": 18626,
+    "V": 2592,
+    "K": 6839,
+    "Y": 5531,
+    "X": 1480,
+    "F": 4872,
+    "D": 11938,
+    "0": 1827,
+    "4": 319,
+    "G": 7201,
+    "W": 7258,
+    "-": 1128,
+    "↑": 637,
+    "↓": 637,
+    "→": 1073,
+    "←": 881,
+    "2": 2458,
+    "3": 555,
+    "Z": 609,
+    "J": 1703,
+    "9": 574,
+    "6": 441,
+    ".": 1988,
+    ",": 46,
+    "'": 147,
+    "7": 304,
+    "?": 116,
+    "8": 295,
+    "Q": 521,
+    ":": 19,
+    ">": 13,
+    "!": 72,
+    "+": 379,
+    "<": 11,
+    "@": 2
+  },
+  "unique": 1228,
+  "right": [
+    238,
+    "STORY-04/112 (221,4) /12"
+  ],
+  "longest": {
+    "text": "↑↓ PAGE  →← BIRD  ENTER VIEW  B ATLAS",
+    "where": "Q38/1 (9,151) ↑↓ PAGE  →← BIRD  ENTER VIEW  B ATLAS",
+    "right": 230
+  },
+  "overwritten": {
+    "partial": 18
+  },
+  "changed": [
+    "Q38/785 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/787 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/789 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/791 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/793 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/795 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/797 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/799 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/801 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/803 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/805 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/807 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/809 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/811 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/813 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/815 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/817 (7,100) ROBIN - SPECIAL GUEST",
+    "Q38/819 (7,100) ROBIN - SPECIAL GUEST"
+  ],
+  "tone": {
+    "dark": 21117,
+    "light": 22216
+  },
+  "below3": {},
+  "below45": {},
+  "checks": {
+    "box": {
+      "normal": 118,
+      "gray": 118,
+      "protan": 118,
+      "deutan": 118,
+      "tritan": 118
+    },
+    "tick": {
+      "normal": 118,
+      "gray": 118,
+      "protan": 118,
+      "deutan": 118,
+      "tritan": 118
+    },
+    "dash": {
+      "normal": 216,
+      "gray": 216,
+      "protan": 216,
+      "deutan": 216,
+      "tritan": 216
+    },
+    "badge": {
+      "text": 18
+    },
+    "restore": {
+      "text": 18
+    },
+    "heart-empty": {
+      "normal": 288,
+      "gray": 288,
+      "protan": 288,
+      "deutan": 288,
+      "tritan": 288
+    },
+    "no-line": {
+      "normal": 288,
+      "gray": 288,
+      "protan": 288,
+      "deutan": 288,
+      "tritan": 288
+    },
+    "selected": {
+      "normal": 192,
+      "gray": 192,
+      "protan": 192,
+      "deutan": 192,
+      "tritan": 192
+    },
+    "unselected": {
+      "normal": 192,
+      "gray": 192,
+      "protan": 192,
+      "deutan": 192,
+      "tritan": 192
+    },
+    "heart-full": {
+      "normal": 288,
+      "gray": 288,
+      "protan": 288,
+      "deutan": 288,
+      "tritan": 288
+    },
+    "underline": {
+      "normal": 288,
+      "gray": 288,
+      "protan": 288,
+      "deutan": 288,
+      "tritan": 288
+    },
+    "mail": {
+      "text": 48
+    },
+    "hide": {
+      "text": 48
+    },
+    "deck": {
+      "text": 36
+    },
+    "stamp": {
+      "text": 24
+    },
+    "last": {
+      "text": 1
+    },
+    "detail": {
+      "text": 4
+    },
+    "height": {
+      "text": 4
+    },
+    "caption-gap": {
+      "pixel": 128
+    },
+    "notch": {
+      "normal": 64,
+      "gray": 64,
+      "protan": 64,
+      "deutan": 64,
+      "tritan": 64
+    },
+    "no-notch": {
+      "normal": 64,
+      "gray": 64,
+      "protan": 64,
+      "deutan": 64,
+      "tritan": 64
+    }
+  },
+  "pages": {
+    "Q38": 833,
+    "STORY-04": 1710,
+    "extra": 254
+  },
+  "samples": {
+    "behavior": "Q38/18",
+    "max-12": "Q38/833",
+    "title": "STORY-04/1",
+    "locked": "STORY-04/7",
+    "choice-0": "STORY-04/8",
+    "choice-1": "STORY-04/13",
+    "heart": "STORY-04/62",
+    "field": "STORY-04/126",
+    "about-1": "extra/2",
+    "tutorial-4": "extra/7",
+    "gates-0": "extra/9",
+    "gates-3": "extra/12",
+    "crew-0": "extra/13",
+    "crew-1": "extra/14",
+    "crew-2": "extra/15",
+    "stamped": "extra/16",
+    "complete": "extra/17",
+    "latest": "extra/117",
+    "detailhint-3": "extra/121",
+    "height-0": "extra/122",
+    "height-1": "extra/123",
+    "gold": "extra/127",
+    "nogold": "extra/191"
+  },
+  "pl110": {
+    "pl110-01": {
+      "input": "overworld.png",
+      "sha256": "ec8c72ae024ace9ac95a8c0027110b981bd3f5ce9f8eedd05f61db1535e99f12",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 97,
+      "hud_errors": 0
+    },
+    "pl110-02": {
+      "input": "birder.png",
+      "sha256": "a1fdf527d929a3e3787a616dcb2a430ebdfd04251cbd9b87d50393e26f7cd1d6",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 69,
+      "hud_errors": 0
+    },
+    "pl110-03": {
+      "input": "page0.png",
+      "sha256": "05f9358fc31bf78d14064f308919bb56ec8ce5cc14727b9fee9d7bf45d6923af",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 52,
+      "hud_errors": 0
+    },
+    "pl110-04": {
+      "input": "page2.png",
+      "sha256": "0b83eec7688a905a28371cf9953b318c89c84a1aa97a7f0c94cae81b2f3f462f",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 16,
+      "hud_errors": 0
+    },
+    "pl110-05": {
+      "input": "page4.png",
+      "sha256": "ddd7b24a20ee9669ad872decc68fa05ea2824045433a7816a2e5c4f70d4ad9f6",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 8,
+      "hud_errors": 0
+    },
+    "pl110-06": {
+      "input": "page1.png",
+      "sha256": "f172b4a7e9bf030bcc4e84cd577afaa5db9157f482ead483ac1cdfcf4f837cd6",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 6,
+      "hud_errors": 0,
+      "reference_pixel_errors": 0
+    },
+    "pl110-07": {
+      "input": "page3.png",
+      "sha256": "53ff7e63fe9b7e257cb950feb044d56535a747e1ef271877e1ec74b620308e3c",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 6,
+      "hud_errors": 0,
+      "reference_pixel_errors": 0
+    },
+    "pl110-08": {
+      "input": "03-locked.png",
+      "sha256": "1498d2d9df18e6071ff2ae663a12ee582900f6a2ec26a1a7bbf13ba94f51ec4d",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 30,
+      "hud_errors": 0
+    },
+    "pl110-09": {
+      "input": "08-story.png",
+      "sha256": "34de8fb4e8dfe932e181460bb9f1fa6b1f727e8d1b62ba36b591067c484ae9ec",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 33,
+      "hud_errors": 0
+    },
+    "pl110-10": {
+      "input": "09-choice.png",
+      "sha256": "65bdece819c939a2d4657998b964d7264a88e44120b0bb1257a84352ec2561bf",
+      "changed": 0,
+      "non_rgb555": 0,
+      "colors": 35,
+      "hud_errors": 0
+    }
+  },
+  "story": {
+    "03-locked": {
+      "state_sha256": "c4cdcc5d4079e32614576da6a2671cd5c30b20edac04435b2b478005242c2355",
+      "checks": [
+        [
+          "heart-empty",
+          "normal",
+          true,
+          6.49223552929306
+        ],
+        [
+          "heart-empty",
+          "gray",
+          true,
+          6.443923146463634
+        ],
+        [
+          "heart-empty",
+          "protan",
+          true,
+          6.127848880997168
+        ],
+        [
+          "heart-empty",
+          "deutan",
+          true,
+          6.7498102391845745
+        ],
+        [
+          "heart-empty",
+          "tritan",
+          true,
+          6.409997868231755
+        ],
+        [
+          "no-line",
+          "normal",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "gray",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "protan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "deutan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "tritan",
+          true,
+          null
+        ],
+        [
+          "heart-empty",
+          "normal",
+          true,
+          6.49223552929306
+        ],
+        [
+          "heart-empty",
+          "gray",
+          true,
+          6.443923146463634
+        ],
+        [
+          "heart-empty",
+          "protan",
+          true,
+          6.127848880997168
+        ],
+        [
+          "heart-empty",
+          "deutan",
+          true,
+          6.7498102391845745
+        ],
+        [
+          "heart-empty",
+          "tritan",
+          true,
+          6.409997868231755
+        ],
+        [
+          "no-line",
+          "normal",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "gray",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "protan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "deutan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "tritan",
+          true,
+          null
+        ],
+        [
+          "heart-empty",
+          "normal",
+          true,
+          6.49223552929306
+        ],
+        [
+          "heart-empty",
+          "gray",
+          true,
+          6.443923146463634
+        ],
+        [
+          "heart-empty",
+          "protan",
+          true,
+          6.127848880997168
+        ],
+        [
+          "heart-empty",
+          "deutan",
+          true,
+          6.7498102391845745
+        ],
+        [
+          "heart-empty",
+          "tritan",
+          true,
+          6.409997868231755
+        ],
+        [
+          "no-line",
+          "normal",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "gray",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "protan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "deutan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "tritan",
+          true,
+          null
+        ]
+      ]
+    },
+    "08-story": {
+      "state_sha256": "dcf049568df520bf56fc7fc5552e52f8ab19ba3fe802eb679d871e5e4fb58993",
+      "checks": [
+        [
+          "heart-full",
+          "normal",
+          true,
+          2.4465262549746014
+        ],
+        [
+          "heart-full",
+          "gray",
+          true,
+          2.426749204533862
+        ],
+        [
+          "heart-full",
+          "protan",
+          true,
+          3.1240334026580294
+        ],
+        [
+          "heart-full",
+          "deutan",
+          true,
+          2.1576271160744094
+        ],
+        [
+          "heart-full",
+          "tritan",
+          true,
+          2.579071629785552
+        ],
+        [
+          "underline",
+          "normal",
+          true,
+          6.0107757833004225
+        ],
+        [
+          "underline",
+          "gray",
+          true,
+          5.956261599632369
+        ],
+        [
+          "underline",
+          "protan",
+          true,
+          5.49186925995705
+        ],
+        [
+          "underline",
+          "deutan",
+          true,
+          6.333888459315421
+        ],
+        [
+          "underline",
+          "tritan",
+          true,
+          5.859421287120773
+        ],
+        [
+          "heart-empty",
+          "normal",
+          true,
+          6.49223552929306
+        ],
+        [
+          "heart-empty",
+          "gray",
+          true,
+          6.443923146463634
+        ],
+        [
+          "heart-empty",
+          "protan",
+          true,
+          6.127848880997168
+        ],
+        [
+          "heart-empty",
+          "deutan",
+          true,
+          6.7498102391845745
+        ],
+        [
+          "heart-empty",
+          "tritan",
+          true,
+          6.409997868231755
+        ],
+        [
+          "no-line",
+          "normal",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "gray",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "protan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "deutan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "tritan",
+          true,
+          null
+        ],
+        [
+          "heart-empty",
+          "normal",
+          true,
+          6.49223552929306
+        ],
+        [
+          "heart-empty",
+          "gray",
+          true,
+          6.443923146463634
+        ],
+        [
+          "heart-empty",
+          "protan",
+          true,
+          6.127848880997168
+        ],
+        [
+          "heart-empty",
+          "deutan",
+          true,
+          6.7498102391845745
+        ],
+        [
+          "heart-empty",
+          "tritan",
+          true,
+          6.409997868231755
+        ],
+        [
+          "no-line",
+          "normal",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "gray",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "protan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "deutan",
+          true,
+          null
+        ],
+        [
+          "no-line",
+          "tritan",
+          true,
+          null
+        ]
+      ]
+    },
+    "09-choice": {
+      "state_sha256": "d43b19351b2b2054729b51091125257ac6c2dc4551716a6afd93c07366b4ccbc",
+      "checks": [
+        [
+          "unselected",
+          "normal",
+          true,
+          null
+        ],
+        [
+          "unselected",
+          "gray",
+          true,
+          null
+        ],
+        [
+          "unselected",
+          "protan",
+          true,
+          null
+        ],
+        [
+          "unselected",
+          "deutan",
+          true,
+          null
+        ],
+        [
+          "unselected",
+          "tritan",
+          true,
+          null
+        ],
+        [
+          "selected",
+          "normal",
+          true,
+          6.113858042875174
+        ],
+        [
+          "selected",
+          "gray",
+          true,
+          6.069895560786457
+        ],
+        [
+          "selected",
+          "protan",
+          true,
+          5.479572474296962
+        ],
+        [
+          "selected",
+          "deutan",
+          true,
+          6.505728810613899
+        ],
+        [
+          "selected",
+          "tritan",
+          true,
+          5.802257238678956
+        ]
+      ]
+    }
+  },
+  "calls": {
+    "Q38": 12316,
+    "STORY-04": 28494,
+    "extra": 2523
+  },
+  "hashes": {
+    "src/kernel/main.c": "d7c46a8b4187d4a68935416f6bbb81310cc90dbd3421b4fb875754d6f435ed51",
+    "src/kernel/drivers.c": "c608c59e4b90ff1e000c31318e938bce60ba036bc8046b24522c6797ed24c2b6",
+    "build/kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "build/feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "build/font.h": "d542733abcd743f0939621cc0f5bbe52e454ba8f8b1191986267f468de87aa3f",
+    "build/game_assets/backgrounds.h": "d9bc1d789d5cf2bf7453da2d392ae4a5cd555fa828932db0fc6c3b46d804d96f",
+    "scripts/qa/layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402",
+    "scripts/qa/layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+    "scripts/qa/story_layout.py": "dee4f05a5bcb5924ae638e72ca84d2c7b06a1acc8fa4f2444b83f88dc398fafb",
+    "src/game/bird_art.h": "6b01ccf185c03195857f3ea9010a1ad7b3b3ffb6751979e41db3cc49fa39ccc7",
+    "src/game/bond_art.h": "d5b852fd2b50dabffc691af0382bd8600aec4b62b64982a74bd39190dc9262de",
+    "src/game/bond_data.h": "d6a678eb300604969c5503f838baf59f35fdd62823aacf7ef629a6b825d63270",
+    "src/game/bond_rules.h": "b16b8922db1c7b3bc05d38f68b1971996b6aa2d386c63c9fdbabed75926b4ad5",
+    "src/game/campaign.h": "5f009e14f1412e59410c5be74ade60dce58522c753857000bcb6e3a39905adb7",
+    "src/game/campaign_rules_data.h": "c575d287acfc3f6b306c7d5e30a2ba1519f860fc33ef6c221a4b05189fbbf62d",
+    "src/game/expedition.h": "586cdde684b8ae9a1d38aa01d59536cb65ad8cc8b144027c9173d2ffd27fd8d4",
+    "src/game/expedition_art.h": "f7eebeaf0197b0f995b77dc327dbf78c1116f3cebf577149841821ea5f081630",
+    "src/game/field_activity.h": "2ef9110b2bb62152f56918be94d03fa02ac1cc221a349f16ee14c799d654c0bf",
+    "src/game/field_sound.h": "717a8f2668af3f5f9328392b6f2a5e045bd237f2d9b87e4d177f6f890d659bf8",
+    "src/game/finale_art.h": "4d39ea897f36c1b28c28a3528a602ebe21981a5e14da200dbd35c31b3bcd67c3",
+    "src/game/flight_art.h": "004ca344088307ca7a6bd6aed214f71e737cb5dcb964ed4c32fcf2a76d45b585",
+    "src/game/focus_art.h": "a2234ed30f6e48f6381c809500001f31ccbcdbb493407deb1fabd11dca53ec90",
+    "src/game/font.h": "c431fab6f675affe50ec61f226f1071e105cc3a93e8b4b4fb63c9491d4323362",
+    "src/game/game.c": "8a89ef17aba0f1bdafdb3ace467ce0fe0cf796c0a8261e8cb0ba032e0f041181",
+    "src/game/gift_art.h": "81fe820c44617ffa62a0d3245e2d3f65fccc9d5dcde333611d563b258918ade4",
+    "src/game/guide_art.h": "5b8b645fadda265980e11d525d661c95ee560179f3b9e631822c60b06c7eeeab",
+    "src/game/guide_rules.h": "01c5255bcb6e1cbbf6aee73e0bbaad98185f14d627eda7e6aa921113ba0548e9",
+    "src/game/hide_art.h": "6998d94e7ff6c371b4ed39d79a80f1d24df8c466dd375ecfbb6df143055900ef",
+    "src/game/hide_data.h": "47331e0247898e46413b1b945ccc709df180aa8878968255588a6bbc3078cd2d",
+    "src/game/lens_art.h": "d296c339ac971cb6097077fd61bae4aea459323da63a3c447488125c76eefb0b",
+    "src/game/overworld_art.h": "60450c2c3ca9ff9b706eda2b652b015e5c524408d222482dd6db37fb2534d869",
+    "src/game/photography.h": "1a8f33215979dd48a120bd0159c5aac22dc35605fc1a771ad6b682bd5a23c2e9",
+    "src/game/preview.c": "fb678bb852bcbfa6b38079f0a4e6f12915593028d8cbcd1f7e78d13a214d547c",
+    "src/game/print_art.h": "89478a8ce996b21a0c1f871c1d871e53f22ca0766133b9e527a8bcdd44ae9cfa",
+    "src/game/province_landscapes.h": "7874e2dec5570a241c75920efb93e9250fe0333fc6f0c1f5dbb48dd79532c21a",
+    "src/game/reward.h": "ecad20049c3e0e7941a6880c7b2ec7259646d279e24b756e60d5a28f3023e65d",
+    "src/game/rules.c": "66783240c635b72a67b791210bfef6e4660dc5a519d17badd83fc0740cc1ad63",
+    "src/game/rules.h": "d12f8327654a419469f0747dc57fe34b401ae794c309c72b6b2d2e33e77b2d6d",
+    "src/game/sea_geometry.h": "80aed8e12689380ec637223480cbd01bcf6760f1480479b9799e364c1240bb33",
+    "src/game/seawatch_art.h": "36a1344b5ccd3d4b9acf4cb94c92481ae544bde9bcf7b04ff784d04494c516f1",
+    "src/game/species_data.h": "6912309dd719caa6b37de10ce311d1f6d168a355de87cf663c511f54b932ebc1",
+    "src/game/watch_art.h": "e72d0b02e4aaaa24dbb050ed2c99369af0bcaf8a5d09fadc6f1c38f3fed8f915",
+    "src/game/world_life.h": "1fda82cc7f81b82ab3a4232f8212f72a0d63de22d52771ae172d1deb6ad00451",
+    "scripts/qa/vision.py": "f2777cdb8c4381ce31d1a4aa57f8204a581049e39fe6f458ae776f5d3f58cd74",
+    "scripts/qa/vision_probe.h": "beb0d790c967180ec1b594d8f9e704409f02b43315485d36e04f7de9a6401403",
+    "scripts/qa/nanhui_book.c": "a94f678cc95b61eae8aa8582ad6bf88953be19b54e5026bc70e63371159b4ab4"
+  },
+  "missing": [],
+  "candidate_below3": {},
+  "automated": "PASS",
+  "human_readability": "REVIEW",
+  "total_pages": 2797,
+  "total_calls": 43333,
+  "glyph_kinds": 52,
+  "glyph_occurrences": 335732
+}

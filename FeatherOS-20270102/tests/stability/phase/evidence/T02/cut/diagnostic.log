@@ -1,0 +1,9 @@
+gdbstub_io_command Received: Z2,11c0000,1
+gdbstub_io_reply Sent: OK
+gdbstub_io_got_ack Got ACK
+gdbstub_io_command Received: c
+gdbstub_op_continue Continuing all CPUs
+gdbstub_hit_watchpoint Watchpoint hit, type="" cpu=1, vaddr=0x11c0000
+gdbstub_io_reply Sent: T05thread:01;watch:11c0000;
+gdbstub_io_got_ack Got ACK
+gdbstub_op_exiting notifying exit with code=0x00

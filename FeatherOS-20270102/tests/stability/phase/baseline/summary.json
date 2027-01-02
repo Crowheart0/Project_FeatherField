@@ -1,0 +1,3054 @@
+{
+  "script": "4da3983b22619f9826319bf626d1bc609ea938923eda156905f98947d62e9af3",
+  "helper": "55e6d7edc89e73e5ae0441596e32df3e0022e3a8fc9179d53b01b51c2249c132",
+  "layout": "2b8693657dc6295a04a7affeb89e00722e380b389f1b4b0fc0ddaf249cee9ce6",
+  "build": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "qemu": "QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3)",
+  "rounds": 3,
+  "stages": [
+    "primary-mid",
+    "backup-mid"
+  ],
+  "orders": [
+    "f5-f9",
+    "f9-f5"
+  ],
+  "modes": [
+    "legacy",
+    "repaired"
+  ],
+  "pcs": {
+    "start": "0x14610 e16f3f11",
+    "copy-start": "0x14740 ebfff844",
+    "backup-end": "0x14744 e59f3094",
+    "invalidate": "0x13810 e7803985",
+    "primary-copy": "0x13880 ebfffbf4",
+    "copy-end": "0x13884 e59f10c4",
+    "precommit": "0x138c8 e7843985",
+    "published": "0x138cc e8bd81f0",
+    "retire": "0x14698 e5883000",
+    "retired": "0x1469c e8bd87f0",
+    "copy-byte": "0x12870 e5e3c001",
+    "copy-next": "0x12874 1afffffb"
+  },
+  "seed": {
+    "slots": [
+      2153840641,
+      2153840641,
+      2153840641,
+      2153840641
+    ],
+    "banks": {
+      "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+      "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+      "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+      "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+      "slot4": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+      "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+      "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo4": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541"
+    }
+  },
+  "cases": {
+    "01-primary-mid-f5-f9-legacy": {
+      "protocol": "legacy",
+      "round": 1,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "8871d893b6701697633f61e7f8707eeb492b4ddd1fde689ad6c7a8cf3cd399bb",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "e528dee05c617791e502d9014279fd84995cce0bc6cb8c99e3290f2a39930416",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "de97414104258117469b814c65767ff6f86bf45861fe15c98ac003e16f027fe5",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "de97414104258117469b814c65767ff6f86bf45861fe15c98ac003e16f027fe5",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "e9c93901e3fdbb826f43a4b6492fc48571e9b59eb8a7c8568ca4a2301c107772"
+    },
+    "01-primary-mid-f5-f9-repaired": {
+      "protocol": "repaired",
+      "round": 1,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": "T05thread:01;watch:11c0000;",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "a802b87f641969d2d0680a2c32891d582e98a6e02a2a7de955236eb9f2602440",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "4ecb4efe6014101bae42bc7112376f81771e4725c33e44a05832fff832313b43",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "6a6989433a2959170b439c0230b1d22cda0d8f2472e9b12eb19f03eef5cafa86",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "6a6989433a2959170b439c0230b1d22cda0d8f2472e9b12eb19f03eef5cafa86",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "50be533f4d2e0b5e1fdae2abadc681a67df610901fc34056faa24ee4e7d62141"
+    },
+    "01-primary-mid-f9-f5-legacy": {
+      "protocol": "legacy",
+      "round": 1,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "23eb6e81691619193370867b5857636d1149e5f14b3a1805fee1efc6bd9fb49f",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "dbcdd5ccba7027a261de3dd00013915a0956ffb0f880b6a6faae3c96f443c868",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "30cf5aa5dc427d4fab5c2f2529c83baedd6fb16de96fdade247f56fb2f3b0695",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "30cf5aa5dc427d4fab5c2f2529c83baedd6fb16de96fdade247f56fb2f3b0695",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "e9c93901e3fdbb826f43a4b6492fc48571e9b59eb8a7c8568ca4a2301c107772"
+    },
+    "01-primary-mid-f9-f5-repaired": {
+      "protocol": "repaired",
+      "round": 1,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": "T05thread:01;watch:11c0000;",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "d04da7323a1a40a69f367b10ea58cb3c59350b56fdce2aeacb736f8dc70a882f",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "8d54d822f77b29bef2381441d46ef0896a53d31c05aed48bb86f1d32bba8fa32",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "eb2768ea7d09b003c88ba44c0e6bacbe9143410f2517988c0b99520a4a6b5d02",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "eb2768ea7d09b003c88ba44c0e6bacbe9143410f2517988c0b99520a4a6b5d02",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "50be533f4d2e0b5e1fdae2abadc681a67df610901fc34056faa24ee4e7d62141"
+    },
+    "01-backup-mid-f5-f9-legacy": {
+      "protocol": "legacy",
+      "round": 1,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "103549dbae86e23d8db9c52147b068d02824c88d22e6f34f7debdb2b74b76834",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "103549dbae86e23d8db9c52147b068d02824c88d22e6f34f7debdb2b74b76834",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "7ad6b97aa3abb1de6469076b2d8b1cdb98972f956539df46a5ba60fe7cb4046f"
+    },
+    "01-backup-mid-f5-f9-repaired": {
+      "protocol": "repaired",
+      "round": 1,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": "T05thread:01;watch:13c0000;",
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "43e9eda6b1c333f51d3219a75f62e85a72caa42e9ce50c163f13f4fd8feeb4d2",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "43e9eda6b1c333f51d3219a75f62e85a72caa42e9ce50c163f13f4fd8feeb4d2",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "b0f5e2bcd14f07fbd3be2fdf267970ae80865d325a94d4b064e2da0325568997"
+    },
+    "01-backup-mid-f9-f5-legacy": {
+      "protocol": "legacy",
+      "round": 1,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "7285864a6d458dc7516359bfc1fd58cf5c1193c6f0b9ce881755ecf848ecc487",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "7285864a6d458dc7516359bfc1fd58cf5c1193c6f0b9ce881755ecf848ecc487",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "7ad6b97aa3abb1de6469076b2d8b1cdb98972f956539df46a5ba60fe7cb4046f"
+    },
+    "01-backup-mid-f9-f5-repaired": {
+      "protocol": "repaired",
+      "round": 1,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": "T05thread:01;watch:13c0000;",
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "852a2d676f406a08f1b113002eba99618b309127344b46f7b4c8ee1fedc05caf",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "852a2d676f406a08f1b113002eba99618b309127344b46f7b4c8ee1fedc05caf",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "b0f5e2bcd14f07fbd3be2fdf267970ae80865d325a94d4b064e2da0325568997"
+    },
+    "02-primary-mid-f5-f9-repaired": {
+      "protocol": "repaired",
+      "round": 2,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": "T05thread:01;watch:11c0000;",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "d08b8ceae0523912df915db766864b566d81d846c7740a42a54820563721799b",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "aebac6f3dabdcb46e910337ca98d3b6dedcdd02ff43e49e9271012fbc0a0adc2",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "c77616c7327866c72b597119ea2156b53c4c03f9537d46c29c4a796b19195ab1",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "c77616c7327866c72b597119ea2156b53c4c03f9537d46c29c4a796b19195ab1",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "50be533f4d2e0b5e1fdae2abadc681a67df610901fc34056faa24ee4e7d62141"
+    },
+    "02-primary-mid-f5-f9-legacy": {
+      "protocol": "legacy",
+      "round": 2,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "2a123f4630f7cf7d4f476bc656f2962ffbe695ab0ec8ca99166fd34315224867",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "762b3b27efd72db822b289dd96fd187f246ed2b233ae38bc06d3eb8f358d8c30",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "7f8b87510874e47ebc18ad99b88a536b54cd977aa648a3be317201df892e0b5d",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "7f8b87510874e47ebc18ad99b88a536b54cd977aa648a3be317201df892e0b5d",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "e9c93901e3fdbb826f43a4b6492fc48571e9b59eb8a7c8568ca4a2301c107772"
+    },
+    "02-primary-mid-f9-f5-repaired": {
+      "protocol": "repaired",
+      "round": 2,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": "T05thread:01;watch:11c0000;",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "109f94dd3759312243634665360edc94ed56382e3e05eb1c0bc9eb701ee9c590",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "e99fab93cae587a8ad23acda98025ea65206bd3feebe62a124a0da71da36033c",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "ea89a8484937551147b48db86853c37472b216c722a266836690a800b35d0328",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "ea89a8484937551147b48db86853c37472b216c722a266836690a800b35d0328",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "50be533f4d2e0b5e1fdae2abadc681a67df610901fc34056faa24ee4e7d62141"
+    },
+    "02-primary-mid-f9-f5-legacy": {
+      "protocol": "legacy",
+      "round": 2,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "ebfbf84570a4f983ab8e8f5305371c62a4be73a802aa1b3914632134a5b81979",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "6658066d2057c959874247dfe222e9afeab5950be5c30094efc4cf1927e6eae0",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "4c87c3a9966c570afd11fba268c69cc16503a8bcd1a359dfa87add7b2d5b3e0f",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "4c87c3a9966c570afd11fba268c69cc16503a8bcd1a359dfa87add7b2d5b3e0f",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "e9c93901e3fdbb826f43a4b6492fc48571e9b59eb8a7c8568ca4a2301c107772"
+    },
+    "02-backup-mid-f5-f9-repaired": {
+      "protocol": "repaired",
+      "round": 2,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": "T05thread:01;watch:13c0000;",
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "2af2ad47cd725e6b26cb8276043b97d3ebc8fea900ad6a1f26d7429c8cf71a6a",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "2af2ad47cd725e6b26cb8276043b97d3ebc8fea900ad6a1f26d7429c8cf71a6a",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "b0f5e2bcd14f07fbd3be2fdf267970ae80865d325a94d4b064e2da0325568997"
+    },
+    "02-backup-mid-f5-f9-legacy": {
+      "protocol": "legacy",
+      "round": 2,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "384362ed76b59040a7758ab5684f89173f1d6aee70530608fbb77d4e0a3b6fb9",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "384362ed76b59040a7758ab5684f89173f1d6aee70530608fbb77d4e0a3b6fb9",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "7ad6b97aa3abb1de6469076b2d8b1cdb98972f956539df46a5ba60fe7cb4046f"
+    },
+    "02-backup-mid-f9-f5-repaired": {
+      "protocol": "repaired",
+      "round": 2,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": "T05thread:01;watch:13c0000;",
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "de60bcf1ce09863959af21b2d73e5de7a81b1ec3e7081c95c6e3167183b0b5fe",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "de60bcf1ce09863959af21b2d73e5de7a81b1ec3e7081c95c6e3167183b0b5fe",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "b0f5e2bcd14f07fbd3be2fdf267970ae80865d325a94d4b064e2da0325568997"
+    },
+    "02-backup-mid-f9-f5-legacy": {
+      "protocol": "legacy",
+      "round": 2,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "5c942ac4eb7e2ab154c70b8b5d680ac6111678dfb959108026bad406042449dc",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "5c942ac4eb7e2ab154c70b8b5d680ac6111678dfb959108026bad406042449dc",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "7ad6b97aa3abb1de6469076b2d8b1cdb98972f956539df46a5ba60fe7cb4046f"
+    },
+    "03-primary-mid-f5-f9-legacy": {
+      "protocol": "legacy",
+      "round": 3,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "095617b271ce0f1dd4c3a67440a3218df6d43af22876c03170e0f04f325ef6bf",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "36e65f0ef975f5d528ee5f93e4c9ace3ce1062e113c64c7c236894ecac51788d",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "7f48776d9ab633f29044189415429d6ee77906048326cabafee63719083fe1a7",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "7f48776d9ab633f29044189415429d6ee77906048326cabafee63719083fe1a7",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "e9c93901e3fdbb826f43a4b6492fc48571e9b59eb8a7c8568ca4a2301c107772"
+    },
+    "03-primary-mid-f5-f9-repaired": {
+      "protocol": "repaired",
+      "round": 3,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": "T05thread:01;watch:11c0000;",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "6562c42aef0fded0ae827da39d26dd6da461bfabff6112f30b8384f6fad4f50e",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "7e997a8c027973231e8ea1a1adaec6c5a664573e415f881a0daed7a89e0b0c7a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "8c96f91ca2eb650181b841cf996c82ac6da8bfd1492d7b1bb87c9d9d1e1bee44",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "8c96f91ca2eb650181b841cf996c82ac6da8bfd1492d7b1bb87c9d9d1e1bee44",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "50be533f4d2e0b5e1fdae2abadc681a67df610901fc34056faa24ee4e7d62141"
+    },
+    "03-primary-mid-f9-f5-legacy": {
+      "protocol": "legacy",
+      "round": 3,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "f980211b0a157a7b8bf2223eecd0a666abe9e22805846ed54ed2782c3f623a82",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "aef50f3da65a3cb00469dc968077c0caa667c0845739116afae647b19b9c7172",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "4c35d016984455f541bd73e331457f22436fb4a6c794321045e34ad951382b50",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "4c35d016984455f541bd73e331457f22436fb4a6c794321045e34ad951382b50",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "e9c93901e3fdbb826f43a4b6492fc48571e9b59eb8a7c8568ca4a2301c107772"
+    },
+    "03-primary-mid-f9-f5-repaired": {
+      "protocol": "repaired",
+      "round": 3,
+      "stage": "primary-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-mid",
+        "pc": "0x12870",
+        "watch": "0x11c0000",
+        "stop_reply": "T05thread:01;watch:11c0000;",
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "a44a6faee25a9b3e45741fd00651a948e2e2e205757c4fc0db52389cc871a0e5",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "precommit",
+        "pc": "0x138c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "f194fdec93e676453e9d721e9b330fdf8c0bed3222e4ffd346f2d03b7ffaa1a0",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "9b84deda80c976dcb3a47ed7f0bc8d4b938fb683151706ebc901373f6afbe6b4",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "9b84deda80c976dcb3a47ed7f0bc8d4b938fb683151706ebc901373f6afbe6b4",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "50be533f4d2e0b5e1fdae2abadc681a67df610901fc34056faa24ee4e7d62141"
+    },
+    "03-backup-mid-f5-f9-legacy": {
+      "protocol": "legacy",
+      "round": 3,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "c569ec8db5edaca2c1b450b6ed75a5eca91c642c6b9dccfc973f23ec5dbf28ec",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "c569ec8db5edaca2c1b450b6ed75a5eca91c642c6b9dccfc973f23ec5dbf28ec",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "7ad6b97aa3abb1de6469076b2d8b1cdb98972f956539df46a5ba60fe7cb4046f"
+    },
+    "03-backup-mid-f5-f9-repaired": {
+      "protocol": "repaired",
+      "round": 3,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": "T05thread:01;watch:13c0000;",
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "17a4286e017d8fd290adfbf0941c8eb4c9d6eacc6ab9247347775dd0fb34bb98",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "17a4286e017d8fd290adfbf0941c8eb4c9d6eacc6ab9247347775dd0fb34bb98",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "trace_sha256": "b0f5e2bcd14f07fbd3be2fdf267970ae80865d325a94d4b064e2da0325568997"
+    },
+    "03-backup-mid-f9-f5-legacy": {
+      "protocol": "legacy",
+      "round": 3,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "6917a35935834b4829ac95fb9bff0321ab2d450ed0bb19d22e69f6351593528f",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "6917a35935834b4829ac95fb9bff0321ab2d450ed0bb19d22e69f6351593528f",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": false,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "7ad6b97aa3abb1de6469076b2d8b1cdb98972f956539df46a5ba60fe7cb4046f"
+    },
+    "03-backup-mid-f9-f5-repaired": {
+      "protocol": "repaired",
+      "round": 3,
+      "stage": "backup-mid",
+      "status": "PASS",
+      "keys": [
+        "f9",
+        "f5"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "backup-mid",
+        "pc": "0x12870",
+        "watch": "0x13c0000",
+        "stop_reply": "T05thread:01;watch:13c0000;",
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "e44f227a5b26e6a66cc9e65d0826c158f16dd4a9a2db26d21e58dfd5a75d65df",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "invalidate",
+        "pc": "0x13810",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x554e4431",
+        "changed": [
+          "undo4"
+        ],
+        "slot_sha256": "00d748799d27e8b37e96f49849237ce281f38b6775c9b0dc9025374cd9bdc89a",
+        "undo_sha256": "48ef9316d07871828af27cc37fbac32561de6b2d68e3a4d6563b68af513bd54a",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        1,
+        3
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x1469c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "ca21bd5466fc1b16b9fc76d659e8ce8063b1d4ceb16a104e10db91381ebd7eef",
+        "undo_sha256": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        1,
+        3
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "d2c04903077ff4f8862fa8a336558b1de9a8d012f1f576a704756ef5388ee785",
+        "slot2": "ef48b23fb9c9dff8ac92d6196adc9a84e72bd68330e677047a2e76d2508af325",
+        "slot3": "f6b2dd4a842483b949957ed283540e842417edc9c4b1ae6140af24fa3c2204c9",
+        "slot4": "ca21bd5466fc1b16b9fc76d659e8ce8063b1d4ceb16a104e10db91381ebd7eef",
+        "undo1": "2814e4801de8fded8f6c687847026c74b83bd36dfe942bf6daed2c86f4c3c502",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "fe15acb870acbb76d3969e3776ca6295a537dc7d4d796c331e139c35ea172c48"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "ps2_final": [
+        1,
+        3,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 3,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ],
+      "reported_watch": true,
+      "boot_count": 1,
+      "selftests": 1,
+      "abort": [],
+      "serial_events": [
+        "BOOT FeatherOS ARM926 versatilepb",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED",
+        "EVENT SNAPSHOT SAVED"
+      ],
+      "trace_sha256": "b0f5e2bcd14f07fbd3be2fdf267970ae80865d325a94d4b064e2da0325568997"
+    }
+  },
+  "counts": {
+    "legacy": {
+      "runs": 12,
+      "passed": 12,
+      "reported": 0,
+      "repeated_boot": 0,
+      "arm_abort": 0
+    },
+    "repaired": {
+      "runs": 12,
+      "passed": 12,
+      "reported": 12,
+      "repeated_boot": 0,
+      "arm_abort": 0
+    }
+  },
+  "unchanged": true,
+  "status": "PASS"
+}

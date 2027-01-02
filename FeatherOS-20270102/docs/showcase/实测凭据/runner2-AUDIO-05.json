@@ -1,0 +1,12 @@
+[
+  {
+    "id": "AUDIO-05",
+    "purpose": "P 静音 1.2 s 后恢复，各录 1.2 s",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case AUDIO-05",
+    "expected": "静音窗口录音 RMS<5；恢复后 RMS>200，playing 回到 1",
+    "actual": "rms muted=0.0 loud=2294.8; playing back at 1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20270102-045516-890244/audio_edges/"
+  }
+]

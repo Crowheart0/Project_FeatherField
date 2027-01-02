@@ -1,0 +1,2690 @@
+{
+  "inputs": {
+    "src/kernel/drivers.c": "c608c59e4b90ff1e000c31318e938bce60ba036bc8046b24522c6797ed24c2b6",
+    "build/game_assets/backgrounds.h": "d9bc1d789d5cf2bf7453da2d392ae4a5cd555fa828932db0fc6c3b46d804d96f",
+    "build/feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "build/kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "src/game/bird_art.h": "6b01ccf185c03195857f3ea9010a1ad7b3b3ffb6751979e41db3cc49fa39ccc7",
+    "src/game/bond_art.h": "2e28ec9a3f347be97b7566b8068bbefb7ee95a10653cacf849a74da10cb3ccaa",
+    "src/game/bond_data.h": "d6a678eb300604969c5503f838baf59f35fdd62823aacf7ef629a6b825d63270",
+    "src/game/bond_rules.h": "b16b8922db1c7b3bc05d38f68b1971996b6aa2d386c63c9fdbabed75926b4ad5",
+    "src/game/campaign.h": "5f009e14f1412e59410c5be74ade60dce58522c753857000bcb6e3a39905adb7",
+    "src/game/campaign_rules_data.h": "c575d287acfc3f6b306c7d5e30a2ba1519f860fc33ef6c221a4b05189fbbf62d",
+    "src/game/expedition.h": "586cdde684b8ae9a1d38aa01d59536cb65ad8cc8b144027c9173d2ffd27fd8d4",
+    "src/game/expedition_art.h": "2e5548dbaa3b9926b8a740a937fce8d984fe75c29a83e2b53fe522abb3e8de78",
+    "src/game/field_activity.h": "2ef9110b2bb62152f56918be94d03fa02ac1cc221a349f16ee14c799d654c0bf",
+    "src/game/field_sound.h": "717a8f2668af3f5f9328392b6f2a5e045bd237f2d9b87e4d177f6f890d659bf8",
+    "src/game/finale_art.h": "dc9470174dd0cdf60eaa22027c91c3afc01190aadc6771a25e645e67103f25f3",
+    "src/game/flight_art.h": "004ca344088307ca7a6bd6aed214f71e737cb5dcb964ed4c32fcf2a76d45b585",
+    "src/game/focus_art.h": "a2234ed30f6e48f6381c809500001f31ccbcdbb493407deb1fabd11dca53ec90",
+    "src/game/font.h": "c431fab6f675affe50ec61f226f1071e105cc3a93e8b4b4fb63c9491d4323362",
+    "src/game/game.c": "d2e4524bc4c257d4868c7565ed0a3a6ed40bd957995a469648735055522e1f04",
+    "src/game/gift_art.h": "c82c37a8ecf0061c9aa327cb290b41c94d356835653ade086316f0453f4f44db",
+    "src/game/guide_art.h": "8fd865c715a3937a9ee5278c46628bc8309ffdb7b7da97907056f28fea948385",
+    "src/game/guide_rules.h": "01c5255bcb6e1cbbf6aee73e0bbaad98185f14d627eda7e6aa921113ba0548e9",
+    "src/game/hide_art.h": "981f76c07d339d7df728f4f9db17542184d04c20f848be63d52071bc0ef61861",
+    "src/game/hide_data.h": "47331e0247898e46413b1b945ccc709df180aa8878968255588a6bbc3078cd2d",
+    "src/game/lens_art.h": "d296c339ac971cb6097077fd61bae4aea459323da63a3c447488125c76eefb0b",
+    "src/game/overworld_art.h": "708aeaa0e3e7f9fa25158451e2aed1deead635510afe93d68e75be5c5450c3cc",
+    "src/game/photography.h": "1a8f33215979dd48a120bd0159c5aac22dc35605fc1a771ad6b682bd5a23c2e9",
+    "src/game/preview.c": "fb678bb852bcbfa6b38079f0a4e6f12915593028d8cbcd1f7e78d13a214d547c",
+    "src/game/print_art.h": "5e33f54e7b9739ce8a06ef663757622767ef4449f32393125028cdc6e259ea5a",
+    "src/game/province_landscapes.h": "7874e2dec5570a241c75920efb93e9250fe0333fc6f0c1f5dbb48dd79532c21a",
+    "src/game/reward.h": "ecad20049c3e0e7941a6880c7b2ec7259646d279e24b756e60d5a28f3023e65d",
+    "src/game/rules.c": "66783240c635b72a67b791210bfef6e4660dc5a519d17badd83fc0740cc1ad63",
+    "src/game/rules.h": "d12f8327654a419469f0747dc57fe34b401ae794c309c72b6b2d2e33e77b2d6d",
+    "src/game/sea_geometry.h": "80aed8e12689380ec637223480cbd01bcf6760f1480479b9799e364c1240bb33",
+    "src/game/seawatch_art.h": "e8cb8070ed815ac33dfe3b15afc43f6f85651caebd432e00914bec53c741d191",
+    "src/game/species_data.h": "6912309dd719caa6b37de10ce311d1f6d168a355de87cf663c511f54b932ebc1",
+    "src/game/watch_art.h": "e72d0b02e4aaaa24dbb050ed2c99369af0bcaf8a5d09fadc6f1c38f3fed8f915",
+    "src/game/world_life.h": "1fda82cc7f81b82ab3a4232f8212f72a0d63de22d52771ae172d1deb6ad00451",
+    "scripts/qa/layout.c": "a6868df82aab1c9f08a5bd38328a65d2e788e43a73b26bfdd395fd7e2ff22402",
+    "scripts/qa/layout.py": "38297aa2fdea272b69d87fa0d9fccbebe2801e518cee8e1d5d8f396aefe8dd95",
+    "scripts/qa/story_layout.py": "dee4f05a5bcb5924ae638e72ca84d2c7b06a1acc8fa4f2444b83f88dc398fafb",
+    "scripts/qa/vision.py": "42f66abe9c702426a0aa7fda18478d67e4262f098def417608b1ce1a5eea5906",
+    "scripts/qa/vision_probe.h": "beb0d790c967180ec1b594d8f9e704409f02b43315485d36e04f7de9a6401403",
+    "probe/pixels.h": "a9ef4fcb896fe7015e725e391f837534297278345e9b4123faccac32c3ad02f5",
+    "probe/compare.py": "6ee1c33dbd96bbfcdade30b737833332eaff8ebb06b875b19e7b3ca6b55f8b47",
+    "probe/more.c": "fcce4d720f8806b46138b66e46435503f5a05244118140646bb8c034260d146b"
+  },
+  "suite_pages": {
+    "Q38": 833,
+    "STORY-04": 1710,
+    "extra": 254,
+    "more": 464
+  },
+  "stats": {
+    "original": {
+      "calls": 43333,
+      "visible": 43279,
+      "covered": 54,
+      "pixels": 5621285,
+      "edge_samples": 12369628,
+      "mixed": 0,
+      "edge_other": 1,
+      "any_lt3": 2869,
+      "any_lt45": 11346,
+      "edge_any_lt3": 2870,
+      "edge_any_lt45": 11347,
+      "min": 2.027992099316052,
+      "edge_min": 1.641579730517598,
+      "lt3": {
+        "normal": 2858,
+        "gray": 2858,
+        "protan": 2869,
+        "deutan": 2246,
+        "tritan": 2858
+      },
+      "lt45": {
+        "normal": 8562,
+        "gray": 8562,
+        "protan": 11346,
+        "deutan": 7979,
+        "tritan": 8562
+      },
+      "lowest": {
+        "normal": 2.1782807545485903,
+        "gray": 2.1652901002425735,
+        "protan": 2.027992099316052,
+        "deutan": 2.163250025227019,
+        "tritan": 2.175582470349771
+      }
+    },
+    "additional": {
+      "calls": 8646,
+      "visible": 8646,
+      "covered": 0,
+      "pixels": 1014959,
+      "edge_samples": 2375900,
+      "mixed": 3,
+      "edge_other": 24,
+      "any_lt3": 960,
+      "any_lt45": 3304,
+      "edge_any_lt3": 978,
+      "edge_any_lt45": 3315,
+      "min": 1.0393938433592034,
+      "edge_min": 1.0,
+      "lt3": {
+        "normal": 935,
+        "gray": 935,
+        "protan": 936,
+        "deutan": 832,
+        "tritan": 935
+      },
+      "lt45": {
+        "normal": 3141,
+        "gray": 3141,
+        "protan": 3142,
+        "deutan": 3147,
+        "tritan": 3141
+      },
+      "lowest": {
+        "normal": 1.0658223716205022,
+        "gray": 1.0627027613438467,
+        "protan": 1.0393938433592034,
+        "deutan": 1.0493510307592275,
+        "tritan": 1.0633454817582624
+      }
+    },
+    "total": {
+      "calls": 51979,
+      "visible": 51925,
+      "covered": 54,
+      "pixels": 6636244,
+      "edge_samples": 14745528,
+      "mixed": 3,
+      "edge_other": 25,
+      "any_lt3": 3829,
+      "any_lt45": 14650,
+      "edge_any_lt3": 3848,
+      "edge_any_lt45": 14662,
+      "min": 1.0393938433592034,
+      "edge_min": 1.0,
+      "lt3": {
+        "normal": 3793,
+        "gray": 3793,
+        "protan": 3805,
+        "deutan": 3078,
+        "tritan": 3793
+      },
+      "lt45": {
+        "normal": 11703,
+        "gray": 11703,
+        "protan": 14488,
+        "deutan": 11126,
+        "tritan": 11703
+      },
+      "lowest": {
+        "normal": 1.0658223716205022,
+        "gray": 1.0627027613438467,
+        "protan": 1.0393938433592034,
+        "deutan": 1.0493510307592275,
+        "tritan": 1.0633454817582624
+      }
+    }
+  },
+  "checks": {
+    "reference_lt3": 2858,
+    "reference_lt3_confirmed": 2858,
+    "original_lt3": 0,
+    "original_lt3_fixed_all_modes": 0,
+    "new_below45": 0,
+    "reference_calls": 43333,
+    "visible_matching_bg": 43279,
+    "visible_matching_all_pixels": 43279
+  },
+  "groups": {
+    "blank": {
+      "calls": 21,
+      "visible": 21,
+      "covered": 0,
+      "pixels": 3016,
+      "edge_samples": 7026,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.64084823003408,
+      "edge_min": 4.64084823003408,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.362243475089561,
+        "gray": 5.402580307433253,
+        "protan": 4.64084823003408,
+        "deutan": 5.890667662623624,
+        "tritan": 5.278701286820871
+      }
+    },
+    "empty": {
+      "calls": 819,
+      "visible": 819,
+      "covered": 0,
+      "pixels": 117612,
+      "edge_samples": 274358,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 82,
+      "any_lt45": 82,
+      "edge_any_lt3": 82,
+      "edge_any_lt45": 82,
+      "min": 2.5470307439079107,
+      "edge_min": 2.5470307439079107,
+      "lt3": {
+        "normal": 82,
+        "gray": 82,
+        "protan": 82,
+        "deutan": 82,
+        "tritan": 82
+      },
+      "lt45": {
+        "normal": 82,
+        "gray": 82,
+        "protan": 82,
+        "deutan": 82,
+        "tritan": 82
+      },
+      "lowest": {
+        "normal": 2.666761693085284,
+        "gray": 2.670087193116873,
+        "protan": 2.5470307439079107,
+        "deutan": 2.755152862531607,
+        "tritan": 2.6756525930507484
+      }
+    },
+    "missing": {
+      "calls": 557,
+      "visible": 557,
+      "covered": 0,
+      "pixels": 84718,
+      "edge_samples": 197800,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 74,
+      "any_lt45": 74,
+      "edge_any_lt3": 74,
+      "edge_any_lt45": 74,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 74,
+        "gray": 74,
+        "protan": 74,
+        "deutan": 74,
+        "tritan": 74
+      },
+      "lt45": {
+        "normal": 74,
+        "gray": 74,
+        "protan": 74,
+        "deutan": 74,
+        "tritan": 74
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "detail": {
+      "calls": 1545,
+      "visible": 1545,
+      "covered": 0,
+      "pixels": 132531,
+      "edge_samples": 315320,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.64084823003408,
+      "edge_min": 4.64084823003408,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.362243475089561,
+        "gray": 5.402580307433253,
+        "protan": 4.64084823003408,
+        "deutan": 5.890667662623624,
+        "tritan": 5.278701286820871
+      }
+    },
+    "album": {
+      "calls": 1924,
+      "visible": 1924,
+      "covered": 0,
+      "pixels": 216136,
+      "edge_samples": 501294,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 247,
+      "any_lt45": 365,
+      "edge_any_lt3": 247,
+      "edge_any_lt45": 365,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 247,
+        "gray": 247,
+        "protan": 247,
+        "deutan": 247,
+        "tritan": 247
+      },
+      "lt45": {
+        "normal": 247,
+        "gray": 247,
+        "protan": 365,
+        "deutan": 247,
+        "tritan": 247
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "stamps": {
+      "calls": 17,
+      "visible": 17,
+      "covered": 0,
+      "pixels": 1814,
+      "edge_samples": 4244,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 5,
+      "any_lt45": 5,
+      "edge_any_lt3": 5,
+      "edge_any_lt45": 5,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 5,
+        "gray": 5,
+        "protan": 5,
+        "deutan": 5,
+        "tritan": 5
+      },
+      "lt45": {
+        "normal": 5,
+        "gray": 5,
+        "protan": 5,
+        "deutan": 5,
+        "tritan": 5
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "both": {
+      "calls": 17,
+      "visible": 17,
+      "covered": 0,
+      "pixels": 1873,
+      "edge_samples": 4372,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 5,
+      "any_lt45": 5,
+      "edge_any_lt3": 5,
+      "edge_any_lt45": 5,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 5,
+        "gray": 5,
+        "protan": 5,
+        "deutan": 5,
+        "tritan": 5
+      },
+      "lt45": {
+        "normal": 5,
+        "gray": 5,
+        "protan": 5,
+        "deutan": 5,
+        "tritan": 5
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "liaoning": {
+      "calls": 7,
+      "visible": 7,
+      "covered": 0,
+      "pixels": 1285,
+      "edge_samples": 2976,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 1,
+      "any_lt45": 1,
+      "edge_any_lt3": 1,
+      "edge_any_lt45": 1,
+      "min": 2.8604529318804364,
+      "edge_min": 2.8604529318804364,
+      "lt3": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 1,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lt45": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 1,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lowest": {
+        "normal": 2.9029721230223537,
+        "gray": 2.9148970185709047,
+        "protan": 2.8604529318804364,
+        "deutan": 2.9488928430296353,
+        "tritan": 2.8687457784563577
+      }
+    },
+    "all": {
+      "calls": 7,
+      "visible": 7,
+      "covered": 0,
+      "pixels": 1297,
+      "edge_samples": 2984,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 1,
+      "any_lt45": 1,
+      "edge_any_lt3": 1,
+      "edge_any_lt45": 1,
+      "min": 2.8604529318804364,
+      "edge_min": 2.8604529318804364,
+      "lt3": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 1,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lt45": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 1,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lowest": {
+        "normal": 2.9029721230223537,
+        "gray": 2.9148970185709047,
+        "protan": 2.8604529318804364,
+        "deutan": 2.9488928430296353,
+        "tritan": 2.8687457784563577
+      }
+    },
+    "npc": {
+      "calls": 6592,
+      "visible": 6592,
+      "covered": 0,
+      "pixels": 839614,
+      "edge_samples": 1985036,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 1464,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 1464,
+      "min": 3.4399992014731877,
+      "edge_min": 3.4399992014731877,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 552,
+        "gray": 552,
+        "protan": 1464,
+        "deutan": 378,
+        "tritan": 552
+      },
+      "lowest": {
+        "normal": 3.7887394380012447,
+        "gray": 3.7706128449533347,
+        "protan": 3.4399992014731877,
+        "deutan": 4.044606749931473,
+        "tritan": 3.723936189943051
+      }
+    },
+    "gift": {
+      "calls": 156,
+      "visible": 156,
+      "covered": 0,
+      "pixels": 21463,
+      "edge_samples": 50654,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 14,
+      "any_lt45": 26,
+      "edge_any_lt3": 14,
+      "edge_any_lt45": 26,
+      "min": 2.7520393728930816,
+      "edge_min": 2.7520393728930816,
+      "lt3": {
+        "normal": 14,
+        "gray": 14,
+        "protan": 14,
+        "deutan": 14,
+        "tritan": 14
+      },
+      "lt45": {
+        "normal": 26,
+        "gray": 26,
+        "protan": 26,
+        "deutan": 23,
+        "tritan": 26
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "alert": {
+      "calls": 396,
+      "visible": 342,
+      "covered": 54,
+      "pixels": 25767,
+      "edge_samples": 60022,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.6263584182516455,
+      "edge_min": 4.6263584182516455,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.035585943170119,
+        "gray": 5.017799252647425,
+        "protan": 4.6263584182516455,
+        "deutan": 5.261657540914411,
+        "tritan": 4.91488769597348
+      }
+    },
+    "clear": {
+      "calls": 18,
+      "visible": 18,
+      "covered": 0,
+      "pixels": 4734,
+      "edge_samples": 11160,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.64084823003408,
+      "edge_min": 4.64084823003408,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.362243475089561,
+        "gray": 5.402580307433253,
+        "protan": 4.64084823003408,
+        "deutan": 5.890667662623624,
+        "tritan": 5.278701286820871
+      }
+    },
+    "max": {
+      "calls": 240,
+      "visible": 240,
+      "covered": 0,
+      "pixels": 31327,
+      "edge_samples": 59700,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 25,
+      "any_lt45": 25,
+      "edge_any_lt3": 25,
+      "edge_any_lt45": 25,
+      "min": 2.8604529318804364,
+      "edge_min": 2.8604529318804364,
+      "lt3": {
+        "normal": 25,
+        "gray": 25,
+        "protan": 25,
+        "deutan": 25,
+        "tritan": 25
+      },
+      "lt45": {
+        "normal": 25,
+        "gray": 25,
+        "protan": 25,
+        "deutan": 25,
+        "tritan": 25
+      },
+      "lowest": {
+        "normal": 2.9029721230223537,
+        "gray": 2.9148970185709047,
+        "protan": 2.8604529318804364,
+        "deutan": 2.9488928430296353,
+        "tritan": 2.8687457784563577
+      }
+    },
+    "title": {
+      "calls": 32,
+      "visible": 32,
+      "covered": 0,
+      "pixels": 6100,
+      "edge_samples": 10552,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 4,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 4,
+      "min": 3.378976037642059,
+      "edge_min": 3.378976037642059,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 4,
+        "gray": 4,
+        "protan": 4,
+        "deutan": 4,
+        "tritan": 4
+      },
+      "lowest": {
+        "normal": 3.9087565636607455,
+        "gray": 3.9152155144695424,
+        "protan": 3.378976037642059,
+        "deutan": 4.262079966118808,
+        "tritan": 3.6884199744534363
+      }
+    },
+    "map": {
+      "calls": 208,
+      "visible": 208,
+      "covered": 0,
+      "pixels": 15542,
+      "edge_samples": 37408,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 12,
+      "any_lt45": 111,
+      "edge_any_lt3": 12,
+      "edge_any_lt45": 111,
+      "min": 2.311276516475917,
+      "edge_min": 2.311276516475917,
+      "lt3": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 12,
+        "deutan": 12,
+        "tritan": 12
+      },
+      "lt45": {
+        "normal": 96,
+        "gray": 96,
+        "protan": 111,
+        "deutan": 93,
+        "tritan": 96
+      },
+      "lowest": {
+        "normal": 2.71064751860816,
+        "gray": 2.7280177763390316,
+        "protan": 2.311276516475917,
+        "deutan": 2.9799187288012905,
+        "tritan": 2.669223271723335
+      }
+    },
+    "guide": {
+      "calls": 1296,
+      "visible": 1296,
+      "covered": 0,
+      "pixels": 168192,
+      "edge_samples": 398048,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 240,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 240,
+      "min": 3.4399992014731877,
+      "edge_min": 3.4399992014731877,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 96,
+        "gray": 96,
+        "protan": 240,
+        "deutan": 72,
+        "tritan": 96
+      },
+      "lowest": {
+        "normal": 3.7887394380012447,
+        "gray": 3.7706128449533347,
+        "protan": 3.4399992014731877,
+        "deutan": 4.044606749931473,
+        "tritan": 3.723936189943051
+      }
+    },
+    "locked": {
+      "calls": 336,
+      "visible": 336,
+      "covered": 0,
+      "pixels": 63218,
+      "edge_samples": 127148,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 78,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 78,
+      "min": 4.297019901831195,
+      "edge_min": 4.297019901831195,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 78,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 4.52291995092033,
+        "gray": 4.50822346399157,
+        "protan": 4.297019901831195,
+        "deutan": 4.6533817629701595,
+        "tritan": 4.531828722948308
+      }
+    },
+    "choice": {
+      "calls": 4224,
+      "visible": 4224,
+      "covered": 0,
+      "pixels": 508592,
+      "edge_samples": 1044640,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 672,
+      "any_lt45": 2208,
+      "edge_any_lt3": 672,
+      "edge_any_lt45": 2208,
+      "min": 2.027992099316052,
+      "edge_min": 2.027992099316052,
+      "lt3": {
+        "normal": 672,
+        "gray": 672,
+        "protan": 672,
+        "deutan": 384,
+        "tritan": 672
+      },
+      "lt45": {
+        "normal": 2112,
+        "gray": 2112,
+        "protan": 2208,
+        "deutan": 2112,
+        "tritan": 2112
+      },
+      "lowest": {
+        "normal": 2.430320858527737,
+        "gray": 2.4234733893213174,
+        "protan": 2.027992099316052,
+        "deutan": 2.7168277390223388,
+        "tritan": 2.371198773353249
+      }
+    },
+    "task": {
+      "calls": 3072,
+      "visible": 3072,
+      "covered": 0,
+      "pixels": 473520,
+      "edge_samples": 974032,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 480,
+      "any_lt45": 1056,
+      "edge_any_lt3": 480,
+      "edge_any_lt45": 1056,
+      "min": 2.027992099316052,
+      "edge_min": 2.027992099316052,
+      "lt3": {
+        "normal": 480,
+        "gray": 480,
+        "protan": 480,
+        "deutan": 288,
+        "tritan": 480
+      },
+      "lt45": {
+        "normal": 960,
+        "gray": 960,
+        "protan": 1056,
+        "deutan": 912,
+        "tritan": 960
+      },
+      "lowest": {
+        "normal": 2.430320858527737,
+        "gray": 2.4234733893213174,
+        "protan": 2.027992099316052,
+        "deutan": 2.7168277390223388,
+        "tritan": 2.371198773353249
+      }
+    },
+    "reply": {
+      "calls": 2656,
+      "visible": 2656,
+      "covered": 0,
+      "pixels": 508656,
+      "edge_samples": 1026528,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 96,
+      "any_lt45": 288,
+      "edge_any_lt3": 96,
+      "edge_any_lt45": 288,
+      "min": 2.50394460331477,
+      "edge_min": 2.50394460331477,
+      "lt3": {
+        "normal": 96,
+        "gray": 96,
+        "protan": 96,
+        "deutan": 48,
+        "tritan": 96
+      },
+      "lt45": {
+        "normal": 192,
+        "gray": 192,
+        "protan": 288,
+        "deutan": 192,
+        "tritan": 192
+      },
+      "lowest": {
+        "normal": 2.8424697291982994,
+        "gray": 2.8427168614750564,
+        "protan": 2.50394460331477,
+        "deutan": 2.9302682082552223,
+        "tritan": 2.787727073006427
+      }
+    },
+    "letter": {
+      "calls": 2496,
+      "visible": 2496,
+      "covered": 0,
+      "pixels": 508458,
+      "edge_samples": 1028032,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 528,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 528,
+      "min": 3.4399992014731877,
+      "edge_min": 3.4399992014731877,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 192,
+        "gray": 192,
+        "protan": 528,
+        "deutan": 144,
+        "tritan": 192
+      },
+      "lowest": {
+        "normal": 3.7887394380012447,
+        "gray": 3.7706128449533347,
+        "protan": 3.4399992014731877,
+        "deutan": 4.044606749931473,
+        "tritan": 3.723936189943051
+      }
+    },
+    "story": {
+      "calls": 2352,
+      "visible": 2352,
+      "covered": 0,
+      "pixels": 441868,
+      "edge_samples": 888244,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 258,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 258,
+      "min": 4.297019901831195,
+      "edge_min": 4.297019901831195,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 258,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 4.52291995092033,
+        "gray": 4.50822346399157,
+        "protan": 4.297019901831195,
+        "deutan": 4.6533817629701595,
+        "tritan": 4.531828722948308
+      }
+    },
+    "turnin": {
+      "calls": 208,
+      "visible": 208,
+      "covered": 0,
+      "pixels": 15986,
+      "edge_samples": 38200,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 12,
+      "any_lt45": 111,
+      "edge_any_lt3": 12,
+      "edge_any_lt45": 111,
+      "min": 2.311276516475917,
+      "edge_min": 2.311276516475917,
+      "lt3": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 12,
+        "deutan": 12,
+        "tritan": 12
+      },
+      "lt45": {
+        "normal": 96,
+        "gray": 96,
+        "protan": 111,
+        "deutan": 93,
+        "tritan": 96
+      },
+      "lowest": {
+        "normal": 2.71064751860816,
+        "gray": 2.7280177763390316,
+        "protan": 2.311276516475917,
+        "deutan": 2.9799187288012905,
+        "tritan": 2.669223271723335
+      }
+    },
+    "point": {
+      "calls": 156,
+      "visible": 156,
+      "covered": 0,
+      "pixels": 16008,
+      "edge_samples": 37720,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 63,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 63,
+      "min": 3.4399992014731877,
+      "edge_min": 3.4399992014731877,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 48,
+        "gray": 48,
+        "protan": 63,
+        "deutan": 45,
+        "tritan": 48
+      },
+      "lowest": {
+        "normal": 3.7887394380012447,
+        "gray": 3.7706128449533347,
+        "protan": 3.4399992014731877,
+        "deutan": 4.044606749931473,
+        "tritan": 3.723936189943051
+      }
+    },
+    "trail": {
+      "calls": 3774,
+      "visible": 3774,
+      "covered": 0,
+      "pixels": 295535,
+      "edge_samples": 705646,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 215,
+      "any_lt45": 2003,
+      "edge_any_lt3": 215,
+      "edge_any_lt45": 2003,
+      "min": 2.311276516475917,
+      "edge_min": 2.311276516475917,
+      "lt3": {
+        "normal": 215,
+        "gray": 215,
+        "protan": 215,
+        "deutan": 215,
+        "tritan": 215
+      },
+      "lt45": {
+        "normal": 1732,
+        "gray": 1732,
+        "protan": 2003,
+        "deutan": 1680,
+        "tritan": 1732
+      },
+      "lowest": {
+        "normal": 2.71064751860816,
+        "gray": 2.7280177763390316,
+        "protan": 2.311276516475917,
+        "deutan": 2.9799187288012905,
+        "tritan": 2.669223271723335
+      }
+    },
+    "clue": {
+      "calls": 144,
+      "visible": 144,
+      "covered": 0,
+      "pixels": 16497,
+      "edge_samples": 38732,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 63,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 63,
+      "min": 3.4399992014731877,
+      "edge_min": 3.4399992014731877,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 48,
+        "gray": 48,
+        "protan": 63,
+        "deutan": 45,
+        "tritan": 48
+      },
+      "lowest": {
+        "normal": 3.7887394380012447,
+        "gray": 3.7706128449533347,
+        "protan": 3.4399992014731877,
+        "deutan": 4.044606749931473,
+        "tritan": 3.723936189943051
+      }
+    },
+    "stamp": {
+      "calls": 144,
+      "visible": 144,
+      "covered": 0,
+      "pixels": 27841,
+      "edge_samples": 57008,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 3,
+      "any_lt45": 12,
+      "edge_any_lt3": 3,
+      "edge_any_lt45": 12,
+      "min": 2.8463028307801683,
+      "edge_min": 2.8463028307801683,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 3,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 12,
+        "deutan": 9,
+        "tritan": 12
+      },
+      "lowest": {
+        "normal": 3.4110403954955886,
+        "gray": 3.4312631332389034,
+        "protan": 2.8463028307801683,
+        "deutan": 3.805761884866695,
+        "tritan": 3.2357027682237622
+      }
+    },
+    "notes": {
+      "calls": 144,
+      "visible": 144,
+      "covered": 0,
+      "pixels": 27913,
+      "edge_samples": 57584,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 3,
+      "any_lt45": 12,
+      "edge_any_lt3": 3,
+      "edge_any_lt45": 12,
+      "min": 2.8463028307801683,
+      "edge_min": 2.8463028307801683,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 3,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 12,
+        "deutan": 9,
+        "tritan": 12
+      },
+      "lowest": {
+        "normal": 3.4110403954955886,
+        "gray": 3.4312631332389034,
+        "protan": 2.8463028307801683,
+        "deutan": 3.805761884866695,
+        "tritan": 3.2357027682237622
+      }
+    },
+    "collection": {
+      "calls": 264,
+      "visible": 264,
+      "covered": 0,
+      "pixels": 32823,
+      "edge_samples": 76270,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 24,
+      "any_lt45": 99,
+      "edge_any_lt3": 24,
+      "edge_any_lt45": 99,
+      "min": 2.027992099316052,
+      "edge_min": 2.027992099316052,
+      "lt3": {
+        "normal": 24,
+        "gray": 24,
+        "protan": 24,
+        "deutan": 18,
+        "tritan": 24
+      },
+      "lt45": {
+        "normal": 84,
+        "gray": 84,
+        "protan": 99,
+        "deutan": 69,
+        "tritan": 84
+      },
+      "lowest": {
+        "normal": 2.430320858527737,
+        "gray": 2.4234733893213174,
+        "protan": 2.027992099316052,
+        "deutan": 2.7168277390223388,
+        "tritan": 2.371198773353249
+      }
+    },
+    "mail": {
+      "calls": 156,
+      "visible": 156,
+      "covered": 0,
+      "pixels": 33333,
+      "edge_samples": 67884,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 15,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 15,
+      "min": 3.4399992014731877,
+      "edge_min": 3.4399992014731877,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 15,
+        "deutan": 9,
+        "tritan": 12
+      },
+      "lowest": {
+        "normal": 3.7887394380012447,
+        "gray": 3.7706128449533347,
+        "protan": 3.4399992014731877,
+        "deutan": 4.044606749931473,
+        "tritan": 3.723936189943051
+      }
+    },
+    "stored": {
+      "calls": 144,
+      "visible": 144,
+      "covered": 0,
+      "pixels": 27913,
+      "edge_samples": 57584,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 3,
+      "any_lt45": 12,
+      "edge_any_lt3": 3,
+      "edge_any_lt45": 12,
+      "min": 2.8463028307801683,
+      "edge_min": 2.8463028307801683,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 3,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 12,
+        "deutan": 9,
+        "tritan": 12
+      },
+      "lowest": {
+        "normal": 3.4110403954955886,
+        "gray": 3.4312631332389034,
+        "protan": 2.8463028307801683,
+        "deutan": 3.805761884866695,
+        "tritan": 3.2357027682237622
+      }
+    },
+    "booking": {
+      "calls": 2484,
+      "visible": 2484,
+      "covered": 0,
+      "pixels": 301087,
+      "edge_samples": 705584,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 216,
+      "any_lt45": 972,
+      "edge_any_lt3": 216,
+      "edge_any_lt45": 972,
+      "min": 2.027992099316052,
+      "edge_min": 2.027992099316052,
+      "lt3": {
+        "normal": 216,
+        "gray": 216,
+        "protan": 216,
+        "deutan": 162,
+        "tritan": 216
+      },
+      "lt45": {
+        "normal": 864,
+        "gray": 864,
+        "protan": 972,
+        "deutan": 729,
+        "tritan": 864
+      },
+      "lowest": {
+        "normal": 2.430320858527737,
+        "gray": 2.4234733893213174,
+        "protan": 2.027992099316052,
+        "deutan": 2.7168277390223388,
+        "tritan": 2.371198773353249
+      }
+    },
+    "field": {
+      "calls": 2102,
+      "visible": 2102,
+      "covered": 0,
+      "pixels": 171981,
+      "edge_samples": 403460,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.6263584182516455,
+      "edge_min": 4.6263584182516455,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.035585943170119,
+        "gray": 5.017799252647425,
+        "protan": 4.6263584182516455,
+        "deutan": 5.2146434921320735,
+        "tritan": 4.91488769597348
+      }
+    },
+    "sent": {
+      "calls": 2102,
+      "visible": 2102,
+      "covered": 0,
+      "pixels": 175305,
+      "edge_samples": 410132,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.6263584182516455,
+      "edge_min": 4.6263584182516455,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.035585943170119,
+        "gray": 5.017799252647425,
+        "protan": 4.6263584182516455,
+        "deutan": 5.2146434921320735,
+        "tritan": 4.91488769597348
+      }
+    },
+    "about": {
+      "calls": 20,
+      "visible": 20,
+      "covered": 0,
+      "pixels": 6611,
+      "edge_samples": 13690,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 5,
+      "any_lt45": 10,
+      "edge_any_lt3": 5,
+      "edge_any_lt45": 10,
+      "min": 2.163250025227019,
+      "edge_min": 2.163250025227019,
+      "lt3": {
+        "normal": 5,
+        "gray": 5,
+        "protan": 5,
+        "deutan": 5,
+        "tritan": 5
+      },
+      "lt45": {
+        "normal": 10,
+        "gray": 10,
+        "protan": 10,
+        "deutan": 10,
+        "tritan": 10
+      },
+      "lowest": {
+        "normal": 2.1782807545485903,
+        "gray": 2.1652901002425735,
+        "protan": 2.223766885179667,
+        "deutan": 2.163250025227019,
+        "tritan": 2.175582470349771
+      }
+    },
+    "tutorial": {
+      "calls": 76,
+      "visible": 76,
+      "covered": 0,
+      "pixels": 14814,
+      "edge_samples": 34806,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 8,
+      "any_lt45": 8,
+      "edge_any_lt3": 8,
+      "edge_any_lt45": 8,
+      "min": 2.7520393728930816,
+      "edge_min": 2.7520393728930816,
+      "lt3": {
+        "normal": 6,
+        "gray": 6,
+        "protan": 8,
+        "deutan": 6,
+        "tritan": 6
+      },
+      "lt45": {
+        "normal": 8,
+        "gray": 8,
+        "protan": 8,
+        "deutan": 8,
+        "tritan": 8
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "gates": {
+      "calls": 1056,
+      "visible": 1056,
+      "covered": 0,
+      "pixels": 131138,
+      "edge_samples": 302988,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 96,
+      "any_lt45": 576,
+      "edge_any_lt3": 96,
+      "edge_any_lt45": 576,
+      "min": 2.027992099316052,
+      "edge_min": 2.027992099316052,
+      "lt3": {
+        "normal": 96,
+        "gray": 96,
+        "protan": 96,
+        "deutan": 72,
+        "tritan": 96
+      },
+      "lt45": {
+        "normal": 384,
+        "gray": 384,
+        "protan": 576,
+        "deutan": 324,
+        "tritan": 384
+      },
+      "lowest": {
+        "normal": 2.430320858527737,
+        "gray": 2.4234733893213174,
+        "protan": 2.027992099316052,
+        "deutan": 2.7168277390223388,
+        "tritan": 2.371198773353249
+      }
+    },
+    "crew": {
+      "calls": 720,
+      "visible": 720,
+      "covered": 0,
+      "pixels": 60099,
+      "edge_samples": 140946,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 468,
+      "any_lt45": 468,
+      "edge_any_lt3": 468,
+      "edge_any_lt45": 468,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 468,
+        "gray": 468,
+        "protan": 468,
+        "deutan": 468,
+        "tritan": 468
+      },
+      "lt45": {
+        "normal": 468,
+        "gray": 468,
+        "protan": 468,
+        "deutan": 468,
+        "tritan": 468
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "stamped": {
+      "calls": 180,
+      "visible": 180,
+      "covered": 0,
+      "pixels": 35122,
+      "edge_samples": 81958,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 36,
+      "any_lt45": 36,
+      "edge_any_lt3": 36,
+      "edge_any_lt45": 36,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 36,
+        "gray": 36,
+        "protan": 36,
+        "deutan": 36,
+        "tritan": 36
+      },
+      "lt45": {
+        "normal": 36,
+        "gray": 36,
+        "protan": 36,
+        "deutan": 36,
+        "tritan": 36
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "complete": {
+      "calls": 132,
+      "visible": 132,
+      "covered": 0,
+      "pixels": 31125,
+      "edge_samples": 72652,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 36,
+      "any_lt45": 36,
+      "edge_any_lt3": 36,
+      "edge_any_lt45": 36,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 36,
+        "gray": 36,
+        "protan": 36,
+        "deutan": 36,
+        "tritan": 36
+      },
+      "lt45": {
+        "normal": 36,
+        "gray": 36,
+        "protan": 36,
+        "deutan": 36,
+        "tritan": 36
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "latest": {
+      "calls": 25,
+      "visible": 25,
+      "covered": 0,
+      "pixels": 2817,
+      "edge_samples": 6534,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 1,
+      "any_lt45": 2,
+      "edge_any_lt3": 1,
+      "edge_any_lt45": 2,
+      "min": 2.7520393728930816,
+      "edge_min": 2.7520393728930816,
+      "lt3": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 1,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lt45": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 2,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "detailhint": {
+      "calls": 84,
+      "visible": 84,
+      "covered": 0,
+      "pixels": 7444,
+      "edge_samples": 17608,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.64084823003408,
+      "edge_min": 4.64084823003408,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.362243475089561,
+        "gray": 5.402580307433253,
+        "protan": 4.64084823003408,
+        "deutan": 5.890667662623624,
+        "tritan": 5.278701286820871
+      }
+    },
+    "height": {
+      "calls": 80,
+      "visible": 80,
+      "covered": 0,
+      "pixels": 4914,
+      "edge_samples": 11700,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 24,
+      "any_lt45": 24,
+      "edge_any_lt3": 24,
+      "edge_any_lt45": 24,
+      "min": 2.8604529318804364,
+      "edge_min": 2.8604529318804364,
+      "lt3": {
+        "normal": 24,
+        "gray": 24,
+        "protan": 24,
+        "deutan": 24,
+        "tritan": 24
+      },
+      "lt45": {
+        "normal": 24,
+        "gray": 24,
+        "protan": 24,
+        "deutan": 24,
+        "tritan": 24
+      },
+      "lowest": {
+        "normal": 2.9029721230223537,
+        "gray": 2.9148970185709047,
+        "protan": 2.8604529318804364,
+        "deutan": 2.9488928430296353,
+        "tritan": 2.8687457784563577
+      }
+    },
+    "framing": {
+      "calls": 6,
+      "visible": 6,
+      "covered": 0,
+      "pixels": 1134,
+      "edge_samples": 2610,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 1,
+      "any_lt45": 1,
+      "edge_any_lt3": 1,
+      "edge_any_lt45": 1,
+      "min": 2.7520393728930816,
+      "edge_min": 2.7520393728930816,
+      "lt3": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 1,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lt45": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 1,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "gold": {
+      "calls": 9,
+      "visible": 9,
+      "covered": 0,
+      "pixels": 1168,
+      "edge_samples": 2810,
+      "mixed": 0,
+      "edge_other": 1,
+      "any_lt3": 2,
+      "any_lt45": 2,
+      "edge_any_lt3": 3,
+      "edge_any_lt45": 3,
+      "min": 2.7520393728930816,
+      "edge_min": 1.641579730517598,
+      "lt3": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lt45": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "goldmove": {
+      "calls": 63,
+      "visible": 63,
+      "covered": 0,
+      "pixels": 2079,
+      "edge_samples": 5544,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 7.872079092842413,
+      "edge_min": 7.872079092842413,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 8.359449024580226,
+        "gray": 8.405719985563602,
+        "protan": 7.872079092842413,
+        "deutan": 8.769578522642824,
+        "tritan": 8.290130282959081
+      }
+    },
+    "nogold": {
+      "calls": 9,
+      "visible": 9,
+      "covered": 0,
+      "pixels": 1186,
+      "edge_samples": 2856,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 2,
+      "any_lt45": 2,
+      "edge_any_lt3": 2,
+      "edge_any_lt45": 2,
+      "min": 2.7520393728930816,
+      "edge_min": 2.7520393728930816,
+      "lt3": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lt45": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "plainmove": {
+      "calls": 63,
+      "visible": 63,
+      "covered": 0,
+      "pixels": 2079,
+      "edge_samples": 5544,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 7.872079092842413,
+      "edge_min": 7.872079092842413,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 8.359449024580226,
+        "gray": 8.405719985563602,
+        "protan": 7.872079092842413,
+        "deutan": 8.769578522642824,
+        "tritan": 8.290130282959081
+      }
+    },
+    "atlas": {
+      "calls": 381,
+      "visible": 381,
+      "covered": 0,
+      "pixels": 27318,
+      "edge_samples": 65372,
+      "mixed": 3,
+      "edge_other": 4,
+      "any_lt3": 2,
+      "any_lt45": 123,
+      "edge_any_lt3": 6,
+      "edge_any_lt45": 127,
+      "min": 1.0493510307592275,
+      "edge_min": 1.035438304563074,
+      "lt3": {
+        "normal": 1,
+        "gray": 1,
+        "protan": 2,
+        "deutan": 1,
+        "tritan": 1
+      },
+      "lt45": {
+        "normal": 123,
+        "gray": 123,
+        "protan": 123,
+        "deutan": 123,
+        "tritan": 123
+      },
+      "lowest": {
+        "normal": 1.0658223716205022,
+        "gray": 1.0627027613438467,
+        "protan": 1.0753994547036454,
+        "deutan": 1.0493510307592275,
+        "tritan": 1.0633454817582624
+      }
+    },
+    "badge": {
+      "calls": 142,
+      "visible": 142,
+      "covered": 0,
+      "pixels": 22887,
+      "edge_samples": 53954,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 54,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 54,
+      "min": 3.4387961741624,
+      "edge_min": 3.4387961741624,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 54,
+        "gray": 54,
+        "protan": 54,
+        "deutan": 54,
+        "tritan": 54
+      },
+      "lowest": {
+        "normal": 3.6008501369997803,
+        "gray": 3.6098070003765246,
+        "protan": 3.4387961741624,
+        "deutan": 3.7141861153876716,
+        "tritan": 3.615101533411151
+      }
+    },
+    "wardrobe": {
+      "calls": 220,
+      "visible": 220,
+      "covered": 0,
+      "pixels": 20448,
+      "edge_samples": 46386,
+      "mixed": 0,
+      "edge_other": 19,
+      "any_lt3": 24,
+      "any_lt45": 98,
+      "edge_any_lt3": 37,
+      "edge_any_lt45": 104,
+      "min": 2.027992099316052,
+      "edge_min": 1.1352665887362632,
+      "lt3": {
+        "normal": 24,
+        "gray": 24,
+        "protan": 24,
+        "deutan": 24,
+        "tritan": 24
+      },
+      "lt45": {
+        "normal": 86,
+        "gray": 86,
+        "protan": 98,
+        "deutan": 86,
+        "tritan": 86
+      },
+      "lowest": {
+        "normal": 2.430320858527737,
+        "gray": 2.4234733893213174,
+        "protan": 2.027992099316052,
+        "deutan": 2.7168277390223388,
+        "tritan": 2.371198773353249
+      }
+    },
+    "paused": {
+      "calls": 1024,
+      "visible": 1024,
+      "covered": 0,
+      "pixels": 91232,
+      "edge_samples": 216128,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 184,
+      "any_lt45": 244,
+      "edge_any_lt3": 184,
+      "edge_any_lt45": 244,
+      "min": 1.0393938433592034,
+      "edge_min": 1.0393938433592034,
+      "lt3": {
+        "normal": 184,
+        "gray": 184,
+        "protan": 184,
+        "deutan": 184,
+        "tritan": 184
+      },
+      "lt45": {
+        "normal": 244,
+        "gray": 244,
+        "protan": 244,
+        "deutan": 244,
+        "tritan": 244
+      },
+      "lowest": {
+        "normal": 1.0852169423423494,
+        "gray": 1.0861505257592372,
+        "protan": 1.0393938433592034,
+        "deutan": 1.1159212459940977,
+        "tritan": 1.0729971564773284
+      }
+    },
+    "save": {
+      "calls": 176,
+      "visible": 176,
+      "covered": 0,
+      "pixels": 13460,
+      "edge_samples": 31952,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 5,
+      "any_lt45": 35,
+      "edge_any_lt3": 5,
+      "edge_any_lt45": 35,
+      "min": 1.686330519373672,
+      "edge_min": 1.686330519373672,
+      "lt3": {
+        "normal": 5,
+        "gray": 5,
+        "protan": 5,
+        "deutan": 5,
+        "tritan": 5
+      },
+      "lt45": {
+        "normal": 35,
+        "gray": 35,
+        "protan": 35,
+        "deutan": 35,
+        "tritan": 35
+      },
+      "lowest": {
+        "normal": 2.004565397642676,
+        "gray": 2.013112437245573,
+        "protan": 1.686330519373672,
+        "deutan": 2.229148886623695,
+        "tritan": 1.9743929605710007
+      }
+    },
+    "load": {
+      "calls": 180,
+      "visible": 180,
+      "covered": 0,
+      "pixels": 14356,
+      "edge_samples": 33944,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 5,
+      "any_lt45": 35,
+      "edge_any_lt3": 5,
+      "edge_any_lt45": 35,
+      "min": 1.686330519373672,
+      "edge_min": 1.686330519373672,
+      "lt3": {
+        "normal": 5,
+        "gray": 5,
+        "protan": 5,
+        "deutan": 5,
+        "tritan": 5
+      },
+      "lt45": {
+        "normal": 35,
+        "gray": 35,
+        "protan": 35,
+        "deutan": 35,
+        "tritan": 35
+      },
+      "lowest": {
+        "normal": 2.004565397642676,
+        "gray": 2.013112437245573,
+        "protan": 1.686330519373672,
+        "deutan": 2.229148886623695,
+        "tritan": 1.9743929605710007
+      }
+    },
+    "replace": {
+      "calls": 93,
+      "visible": 93,
+      "covered": 0,
+      "pixels": 17611,
+      "edge_samples": 41370,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 24,
+      "any_lt45": 29,
+      "edge_any_lt3": 24,
+      "edge_any_lt45": 29,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 24,
+        "gray": 24,
+        "protan": 24,
+        "deutan": 24,
+        "tritan": 24
+      },
+      "lt45": {
+        "normal": 24,
+        "gray": 24,
+        "protan": 24,
+        "deutan": 29,
+        "tritan": 24
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "importquit": {
+      "calls": 14,
+      "visible": 14,
+      "covered": 0,
+      "pixels": 3869,
+      "edge_samples": 9088,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 2,
+      "any_lt45": 3,
+      "edge_any_lt3": 2,
+      "edge_any_lt45": 3,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lt45": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 3,
+        "tritan": 2
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "fail": {
+      "calls": 16,
+      "visible": 16,
+      "covered": 0,
+      "pixels": 1620,
+      "edge_samples": 3828,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 2,
+      "any_lt45": 3,
+      "edge_any_lt3": 2,
+      "edge_any_lt45": 3,
+      "min": 1.8741372334493749,
+      "edge_min": 1.8741372334493749,
+      "lt3": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lt45": {
+        "normal": 3,
+        "gray": 3,
+        "protan": 3,
+        "deutan": 3,
+        "tritan": 3
+      },
+      "lowest": {
+        "normal": 2.019961848762128,
+        "gray": 2.0082307420799235,
+        "protan": 1.8741372334493749,
+        "deutan": 2.1144227595259943,
+        "tritan": 2.026625791082297
+      }
+    },
+    "restart": {
+      "calls": 10,
+      "visible": 10,
+      "covered": 0,
+      "pixels": 2230,
+      "edge_samples": 4438,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 2,
+      "any_lt45": 2,
+      "edge_any_lt3": 2,
+      "edge_any_lt45": 2,
+      "min": 2.7520393728930816,
+      "edge_min": 2.7520393728930816,
+      "lt3": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lt45": {
+        "normal": 2,
+        "gray": 2,
+        "protan": 2,
+        "deutan": 2,
+        "tritan": 2
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "routes": {
+      "calls": 4548,
+      "visible": 4548,
+      "covered": 0,
+      "pixels": 543486,
+      "edge_samples": 1280678,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 402,
+      "any_lt45": 2316,
+      "edge_any_lt3": 402,
+      "edge_any_lt45": 2316,
+      "min": 2.0247084895575274,
+      "edge_min": 2.0247084895575274,
+      "lt3": {
+        "normal": 378,
+        "gray": 378,
+        "protan": 378,
+        "deutan": 285,
+        "tritan": 378
+      },
+      "lt45": {
+        "normal": 2172,
+        "gray": 2172,
+        "protan": 2160,
+        "deutan": 2172,
+        "tritan": 2172
+      },
+      "lowest": {
+        "normal": 2.3554394364676594,
+        "gray": 2.35395276078253,
+        "protan": 2.0247084895575274,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.3350108874445956
+      }
+    },
+    "wharf": {
+      "calls": 21,
+      "visible": 21,
+      "covered": 0,
+      "pixels": 2252,
+      "edge_samples": 5392,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 3,
+      "any_lt45": 11,
+      "edge_any_lt3": 3,
+      "edge_any_lt45": 11,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 3,
+        "gray": 3,
+        "protan": 3,
+        "deutan": 3,
+        "tritan": 3
+      },
+      "lt45": {
+        "normal": 10,
+        "gray": 10,
+        "protan": 11,
+        "deutan": 10,
+        "tritan": 10
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "port": {
+      "calls": 612,
+      "visible": 612,
+      "covered": 0,
+      "pixels": 60891,
+      "edge_samples": 142944,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 104,
+      "any_lt45": 150,
+      "edge_any_lt3": 104,
+      "edge_any_lt45": 150,
+      "min": 1.1418416237061366,
+      "edge_min": 1.1418416237061366,
+      "lt3": {
+        "normal": 104,
+        "gray": 104,
+        "protan": 104,
+        "deutan": 94,
+        "tritan": 104
+      },
+      "lt45": {
+        "normal": 150,
+        "gray": 150,
+        "protan": 150,
+        "deutan": 150,
+        "tritan": 150
+      },
+      "lowest": {
+        "normal": 1.2073325797598848,
+        "gray": 1.2012779378571146,
+        "protan": 1.322245394483029,
+        "deutan": 1.1418416237061366,
+        "tritan": 1.2173316957366844
+      }
+    },
+    "reward": {
+      "calls": 70,
+      "visible": 70,
+      "covered": 0,
+      "pixels": 22708,
+      "edge_samples": 42052,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.64084823003408,
+      "edge_min": 4.64084823003408,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.362243475089561,
+        "gray": 5.402580307433253,
+        "protan": 4.64084823003408,
+        "deutan": 5.890667662623624,
+        "tritan": 5.278701286820871
+      }
+    },
+    "visited": {
+      "calls": 96,
+      "visible": 96,
+      "covered": 0,
+      "pixels": 14158,
+      "edge_samples": 33192,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 12,
+      "any_lt45": 12,
+      "edge_any_lt3": 12,
+      "edge_any_lt45": 12,
+      "min": 2.8604529318804364,
+      "edge_min": 2.8604529318804364,
+      "lt3": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 12,
+        "deutan": 12,
+        "tritan": 12
+      },
+      "lt45": {
+        "normal": 12,
+        "gray": 12,
+        "protan": 12,
+        "deutan": 12,
+        "tritan": 12
+      },
+      "lowest": {
+        "normal": 2.9029721230223537,
+        "gray": 2.9148970185709047,
+        "protan": 2.8604529318804364,
+        "deutan": 2.9488928430296353,
+        "tritan": 2.8687457784563577
+      }
+    },
+    "daily": {
+      "calls": 408,
+      "visible": 408,
+      "covered": 0,
+      "pixels": 71192,
+      "edge_samples": 166560,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 72,
+      "any_lt45": 72,
+      "edge_any_lt3": 72,
+      "edge_any_lt45": 72,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 72,
+        "gray": 72,
+        "protan": 72,
+        "deutan": 72,
+        "tritan": 72
+      },
+      "lt45": {
+        "normal": 72,
+        "gray": 72,
+        "protan": 72,
+        "deutan": 72,
+        "tritan": 72
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "search": {
+      "calls": 109,
+      "visible": 109,
+      "covered": 0,
+      "pixels": 25934,
+      "edge_samples": 59058,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 0,
+      "any_lt45": 0,
+      "edge_any_lt3": 0,
+      "edge_any_lt45": 0,
+      "min": 4.6263584182516455,
+      "edge_min": 4.6263584182516455,
+      "lt3": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lt45": {
+        "normal": 0,
+        "gray": 0,
+        "protan": 0,
+        "deutan": 0,
+        "tritan": 0
+      },
+      "lowest": {
+        "normal": 5.035585943170119,
+        "gray": 5.017799252647425,
+        "protan": 4.6263584182516455,
+        "deutan": 5.2146434921320735,
+        "tritan": 4.91488769597348
+      }
+    },
+    "sharp": {
+      "calls": 192,
+      "visible": 192,
+      "covered": 0,
+      "pixels": 21410,
+      "edge_samples": 50866,
+      "mixed": 0,
+      "edge_other": 1,
+      "any_lt3": 36,
+      "any_lt45": 36,
+      "edge_any_lt3": 37,
+      "edge_any_lt45": 37,
+      "min": 2.7520393728930816,
+      "edge_min": 1.0,
+      "lt3": {
+        "normal": 36,
+        "gray": 36,
+        "protan": 36,
+        "deutan": 36,
+        "tritan": 36
+      },
+      "lt45": {
+        "normal": 36,
+        "gray": 36,
+        "protan": 36,
+        "deutan": 36,
+        "tritan": 36
+      },
+      "lowest": {
+        "normal": 2.879617395663105,
+        "gray": 2.8837107904706354,
+        "protan": 2.7520393728930816,
+        "deutan": 2.973854592028217,
+        "tritan": 2.889810015657753
+      }
+    },
+    "happy": {
+      "calls": 212,
+      "visible": 212,
+      "covered": 0,
+      "pixels": 30880,
+      "edge_samples": 72028,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 38,
+      "any_lt45": 38,
+      "edge_any_lt3": 38,
+      "edge_any_lt45": 38,
+      "min": 2.2140802877130117,
+      "edge_min": 2.2140802877130117,
+      "lt3": {
+        "normal": 38,
+        "gray": 38,
+        "protan": 38,
+        "deutan": 38,
+        "tritan": 38
+      },
+      "lt45": {
+        "normal": 38,
+        "gray": 38,
+        "protan": 38,
+        "deutan": 38,
+        "tritan": 38
+      },
+      "lowest": {
+        "normal": 2.4029244769291784,
+        "gray": 2.3956343915627,
+        "protan": 2.2140802877130117,
+        "deutan": 2.5401021079555277,
+        "tritan": 2.4081703889300514
+      }
+    },
+    "sea": {
+      "calls": 122,
+      "visible": 122,
+      "covered": 0,
+      "pixels": 7017,
+      "edge_samples": 16670,
+      "mixed": 0,
+      "edge_other": 0,
+      "any_lt3": 43,
+      "any_lt45": 43,
+      "edge_any_lt3": 43,
+      "edge_any_lt45": 43,
+      "min": 2.8604529318804364,
+      "edge_min": 2.8604529318804364,
+      "lt3": {
+        "normal": 43,
+        "gray": 43,
+        "protan": 43,
+        "deutan": 43,
+        "tritan": 43
+      },
+      "lt45": {
+        "normal": 43,
+        "gray": 43,
+        "protan": 43,
+        "deutan": 43,
+        "tritan": 43
+      },
+      "lowest": {
+        "normal": 2.9029721230223537,
+        "gray": 2.9148970185709047,
+        "protan": 2.8604529318804364,
+        "deutan": 2.9488928430296353,
+        "tritan": 2.8687457784563577
+      }
+    }
+  },
+  "matching_frames": 2797,
+  "arrows": 192,
+  "min_arrow": 2.027992099316052,
+  "pl110": {
+    "sha256": "f3f4bb7f25e97d86e15ededf06072cbb811f1e720eac2bb899e14d30979f8c67",
+    "state_sha256": "d43b19351b2b2054729b51091125257ac6c2dc4551716a6afd93c07366b4ccbc",
+    "pixels": 56240,
+    "errors": 0,
+    "region": [
+      8,
+      76,
+      156,
+      137
+    ],
+    "host": [
+      "STORY-04",
+      24,
+      "choice-0"
+    ]
+  },
+  "reference": {
+    "pages.csv": "1014789ca5dc3aeb77f3072a7128c76afdae8a83f70ab399b8ff7f4e34fc44e2",
+    "strings.csv.gz": "02157cfa461c6f7d8874d6cd908cca96ee3960d641ba8e770dd1594601831c65"
+  },
+  "status": "PASS",
+  "under_ink": "REVIEW",
+  "contrast": "REVIEW",
+  "human_readability": "REVIEW"
+}

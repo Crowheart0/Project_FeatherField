@@ -1,0 +1,10 @@
+t79:308 m=0 variant=0 exhibition_caption(&g,"NEW SURVEY / NEXT SEASON")
+t79:314 m=0 variant=0 exhibition_caption(&g,stamp?"ALL LOCAL STAMPS":"FOUR SEASONS COMPLETE")
+t79:316 m=0 variant=0 exhibition_caption(&g,"EXHIBITION COMPLETE")
+t79:319 m=0 variant=0 exhibition_caption(&g,"EXHIBITION COMPLETE")
+t79:308 m=0 variant=1 exhibition_caption(&g,"NEW SURVEY / NEXT SEASON")
+t79:314 m=0 variant=1 exhibition_caption(&g,stamp?"ALL LOCAL STAMPS":"FOUR SEASONS COMPLETE")
+t79:316 m=0 variant=1 exhibition_caption(&g,"EXHIBITION COMPLETE")
+t79:319 m=0 variant=1 exhibition_caption(&g,"EXHIBITION COMPLETE")
+T79 FAIL cases=218 assertions=773 errors=8
+Host checks failed: T79

@@ -1,0 +1,96 @@
+{
+  "title": {
+    "phase": 0,
+    "track": 0,
+    "switches": 0,
+    "playing": 1,
+    "fault": 0,
+    "audio": 45033
+  },
+  "load": {
+    "phase": 13,
+    "track": 1,
+    "switches": 1,
+    "playing": 1,
+    "fault": 0,
+    "audio": 67153
+  },
+  "cancel": {
+    "phase": 0,
+    "track": 0,
+    "switches": 2,
+    "playing": 1,
+    "fault": 0,
+    "audio": 89060
+  },
+  "map": {
+    "phase": 7,
+    "track": 1,
+    "switches": 3,
+    "playing": 1,
+    "fault": 0,
+    "audio": 133292
+  },
+  "port": {
+    "phase": 14,
+    "track": 5,
+    "switches": 4,
+    "playing": 1,
+    "fault": 0,
+    "audio": 199486
+  },
+  "team": {
+    "phase": 24,
+    "track": 1,
+    "switches": 5,
+    "playing": 1,
+    "fault": 0,
+    "audio": 221430
+  },
+  "back": {
+    "phase": 14,
+    "track": 5,
+    "switches": 6,
+    "playing": 1,
+    "fault": 0,
+    "audio": 243558
+  },
+  "p": [
+    1,
+    2,
+    3,
+    3
+  ],
+  "m": [
+    1,
+    2,
+    3,
+    3
+  ],
+  "f5": [
+    1,
+    2,
+    3,
+    3
+  ],
+  "f9": [
+    1,
+    2,
+    3,
+    3
+  ],
+  "f10": [
+    1,
+    2,
+    3,
+    3
+  ],
+  "end": {
+    "phase": 14,
+    "track": 5,
+    "switches": 6,
+    "playing": 0,
+    "fault": 0,
+    "audio": 331648
+  }
+}

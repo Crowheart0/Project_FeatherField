@@ -1,0 +1,13 @@
+01-primary-mid-f5-f9-repaired PASS BOOT 1 watch True abort []
+01-primary-mid-f9-f5-repaired PASS BOOT 1 watch True abort []
+01-backup-mid-f5-f9-repaired PASS BOOT 1 watch True abort []
+01-backup-mid-f9-f5-repaired PASS BOOT 1 watch True abort []
+02-primary-mid-f5-f9-repaired PASS BOOT 1 watch True abort []
+02-primary-mid-f9-f5-repaired PASS BOOT 1 watch True abort []
+02-backup-mid-f5-f9-repaired PASS BOOT 1 watch True abort []
+02-backup-mid-f9-f5-repaired PASS BOOT 1 watch True abort []
+03-primary-mid-f5-f9-repaired PASS BOOT 1 watch True abort []
+03-primary-mid-f9-f5-repaired PASS BOOT 1 watch True abort []
+03-backup-mid-f5-f9-repaired PASS BOOT 1 watch True abort []
+03-backup-mid-f9-f5-repaired PASS BOOT 1 watch True abort []
+{'repaired': {'runs': 12, 'passed': 12, 'reported': 12, 'repeated_boot': 0, 'arm_abort': 0}}

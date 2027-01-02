@@ -1,0 +1,87 @@
+{
+  "id": "Q37",
+  "purpose": "连续采集路线切换、对话、成就、海平移、手记翻页与展览的已提交帧，再在实际 GTK 窗口复核",
+  "expected": "不黑屏、不撕裂、不复用上一个对象，文字与图层不互相覆盖",
+  "command": "python3 scripts/test.py --case Q37",
+  "stamp": {
+    "build": {
+      "kernel.elf": "1d7bf8de02f9651fe9c6b98c2dbca6b8bb992a7ecdf7144a7783d62b9e141dbd",
+      "feather.gba": "b32dfbc6fda7782463853b744caa2088df1b01f5ef15f8799cfc4402dd2ec5f3",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+      "window.py": "5b9d0c4ed7b4db0d82bc22cd6d06fb50118a9cb1ac7cc363f87c25f82ceeeff6"
+    },
+    "base": "25a7d3e6e578aefea1f1d974e32df63d4ef3cfe2a85140f3384fdcd11556ffc1"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "六场景逐帧核对 PL110 提交前的 600×400 像素与 GBA 快照，另取 GTK 客户区实图。范围限于虚拟显示设备。",
+    "samples": {
+      "route": {
+        "distinct": 2,
+        "before": 23,
+        "after": 27,
+        "gtk_colours": 20,
+        "publications": 27,
+        "transitions": [
+          [
+            0,
+            1,
+            25,
+            26
+          ],
+          [
+            1,
+            0,
+            26,
+            27
+          ]
+        ]
+      },
+      "badges": {
+        "distinct": 2,
+        "before": 27,
+        "after": 32,
+        "gtk_colours": 8,
+        "publications": 33
+      },
+      "guide": {
+        "distinct": 4,
+        "before": 32,
+        "after": 41,
+        "gtk_colours": 70,
+        "publications": 41
+      },
+      "book": {
+        "distinct": 5,
+        "before": 97,
+        "after": 105,
+        "gtk_colours": 50,
+        "publications": 105
+      },
+      "sea": {
+        "distinct": 7,
+        "before": 50,
+        "after": 59,
+        "gtk_colours": 21,
+        "publications": 61
+      },
+      "exhibit": {
+        "distinct": 16,
+        "before": 55,
+        "after": 66,
+        "gtk_colours": 9,
+        "publications": 78
+      }
+    },
+    "total": 354
+  },
+  "seconds": 45.42
+}

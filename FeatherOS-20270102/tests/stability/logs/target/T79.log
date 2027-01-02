@@ -1,0 +1,2 @@
+T79 PASS cases=218 assertions=773 errors=0
+Only T67 runs in the diagnostic kernel. All other groups are native C fixtures.

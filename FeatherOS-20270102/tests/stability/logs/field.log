@@ -1,0 +1,30 @@
+In file included from scripts/qa/field_matrix.c:9:
+src/game/game.c:549:13: warning: ‘title_frame’ defined but not used [-Wunused-function]
+  549 | static void title_frame(void) {
+      |             ^~~~~~~~~~~
+src/game/game.c:388:13: warning: ‘focus_cursor’ defined but not used [-Wunused-function]
+  388 | static void focus_cursor(unsigned previous_pos) {
+      |             ^~~~~~~~~~~~
+src/game/game.c:249:13: warning: ‘badge_banner_step’ defined but not used [-Wunused-function]
+  249 | static void badge_banner_step(void) { caption_top();badge_banner(); }
+      |             ^~~~~~~~~~~~~~~~~
+In file included from src/game/game.c:127:
+src/game/seawatch_art.h:329:13: warning: ‘seawatch_frame’ defined but not used [-Wunused-function]
+  329 | static void seawatch_frame(void) {
+      |             ^~~~~~~~~~~~~~
+T08 PASS cases=24 assertions=229 errors=0
+T09 PASS cases=44 assertions=925 errors=0
+T10 PASS cases=84 assertions=673 errors=0
+T12 PASS cases=108 assertions=469 errors=0
+booking on=15 early=5 cancelled=15
+T13 PASS cases=35 assertions=322 errors=0
+two_stage_slots=72 same_width_pairs=64
+T28 PASS cases=144 assertions=1010 errors=0
+T29 PASS cases=432 assertions=1410 errors=0
+T58 PASS cases=24 assertions=529 errors=0
+T59 PASS cases=12 assertions=283 errors=0
+affordable=12771 gold_only=1503
+T65 PASS cases=51840 assertions=270789 errors=0
+T71 PASS cases=324 assertions=1405 errors=0
+T100 PASS cases=264 assertions=1585 errors=0
+Host only: constructed inputs. Storage, live controls and display require separate QEMU tests.

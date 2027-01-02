@@ -1,0 +1,36 @@
+{
+  "build": {
+    "kernel.elf": "e09e03707fa5af4ae3179d28f46d24bcab80f28e58dba071510d6348c7d7b70c",
+    "feather.gba": "db4570b8bf589cf9702086cbbb731566bd80c8cb7e63dc5c76a9e00b9f7989a9",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "sha256": "5c50ebdc7626a4995cbb2aec708e1ff1a09da389a23e1f8501bf628478586521",
+  "continuous_seconds": [
+    18,
+    132.5
+  ],
+  "review": {
+    "original_audio": false,
+    "continuous_play": false,
+    "extensions": false,
+    "test_commands": false,
+    "author": false
+  },
+  "review_status": "待作者看成片并确认。false 表示尚未签认。自动比对和 Agent 抽帧结果另列。",
+  "technical_checks": {
+    "author_card": "王练文 524030910003",
+    "kernel_start_s": 18,
+    "recording": "PL110 QMP screendump + QEMU PL041 WAV, 30 fps, original speed, no voiceover",
+    "pre_aac": "all game slices PCM equal",
+    "aac_windows": 114,
+    "comparison_frames": 30,
+    "qmp_events": 263,
+    "power_recovery_stills": [
+      284,
+      292
+    ],
+    "terminal_cases": 10,
+    "details": "docs/course-evidence/音画核对.json"
+  }
+}

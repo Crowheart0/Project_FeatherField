@@ -1,0 +1,12 @@
+[
+  {
+    "id": "TRACK-01",
+    "purpose": "第一天锁定白鹭，F5 保存，等待超时，再用 F9 恢复并拍成",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case TRACK-01",
+    "expected": "锁定免费，超时扣 1，恢复原追焦进度后按正常费用拍成",
+    "actual": "track_left=83, escaped_energy=8, restored_left=82, success_energy=6",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20270102-045524-668513/field_assignment/"
+  }
+]

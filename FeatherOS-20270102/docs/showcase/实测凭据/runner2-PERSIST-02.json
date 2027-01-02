@@ -1,0 +1,12 @@
+[
+  {
+    "id": "PERSIST-02",
+    "purpose": "用游戏菜单存满四槽，在覆盖确认前、写入中点及提交后分别关闭并重启 QEMU",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case PERSIST-02",
+    "expected": "确认前四槽不变，半写槽被拒绝，其余三槽逐字节不变，修复后重启可恢复新生境",
+    "actual": "watchpoint=0x10c0000, stop=debug, interrupted=[2147549184, 3, 2147549184, 2147549184], unaffected=3/3, reloaded habitat=1",
+    "environment": "QEMU ARM926 / PL050 + QMP",
+    "evidence": "run-20270102-045551-291850/interrupted_save/"
+  }
+]

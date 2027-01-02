@@ -1,0 +1,3 @@
+Single-case output: tests/single/Q13/run-20270102-122541-629888
+qemu-system-arm: terminating on signal 15 from pid 8270 (/usr/bin/python3)
+Q13 PASS {'summary': 'EXTRA Q13 PASS checks=544 observed=74 failed_line=0 / UI PASS', 'source': 'scripts/qa/guest.c', 'log': 'tests/single/Q13/run-20270102-122541-629888/evidence/serial.log'}

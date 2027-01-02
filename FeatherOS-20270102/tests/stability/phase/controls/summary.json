@@ -1,0 +1,531 @@
+{
+  "script": "7cd5f06ee587d37131eec31ba2a5cb29714cc040b91dfc6fd31908a2e6c9e26e",
+  "helper": "55e6d7edc89e73e5ae0441596e32df3e0022e3a8fc9179d53b01b51c2249c132",
+  "layout": "2b8693657dc6295a04a7affeb89e00722e380b389f1b4b0fc0ddaf249cee9ce6",
+  "build": {
+    "kernel.elf": "aa81c4128c31f27261b96f825e3d2343a44b139b412a1bc20243c1c3666ca5f7",
+    "feather.gba": "c229610090c15431686a9af6342140ba63cbaf9b5e53109e338c58059773405a",
+    "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+    "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+  },
+  "pcs": {
+    "start": "0x1463c e16f3f11",
+    "copy-start": "0x1476c ebfff839",
+    "backup-end": "0x14770 e59f3094",
+    "invalidate": "0x13828 e7803985",
+    "primary-copy": "0x13898 ebfffbee",
+    "copy-end": "0x1389c e59f10c4",
+    "precommit": "0x138e0 e7843985",
+    "published": "0x138e4 e8bd81f0",
+    "retire": "0x146c4 e5883000",
+    "retired": "0x146c8 e8bd87f0",
+    "copy-byte": "0x12870 e5e3c001",
+    "copy-next": "0x12874 1afffffb"
+  },
+  "seed": {
+    "slots": [
+      2153840641,
+      2153840641,
+      2153840641,
+      2153840641
+    ],
+    "banks": {
+      "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+      "slot1": "3ec39d4dfb530ac106d46dc3aa1c8f6ffb17531ba0f04bed83eb8164ea283807",
+      "slot2": "53c0e12b212cab67cf3c23abd00c9cf1280d24a82e6e71298e583a8781db24ce",
+      "slot3": "0702d54856d321433a6b4f46e0aaabd9e3610fbb2d5fcb50b2ec16072c402e6a",
+      "slot4": "fd5bb84b1714bf607ff7b567b3254f9ab9bc27e4df71f17bcc336ca834a13727",
+      "undo1": "7f9b24de269c5da4258879e839a117f991790625510efc99e69aa1f344bd19d3",
+      "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+      "undo4": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541"
+    }
+  },
+  "cases": {
+    "running-1": {
+      "status": "PASS",
+      "before_keys": 0,
+      "after_keys": 0,
+      "codes": [
+        90,
+        3,
+        1
+      ],
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "at_uart": {
+        "phase": 13,
+        "menu_screen": 6,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "3ec39d4dfb530ac106d46dc3aa1c8f6ffb17531ba0f04bed83eb8164ea283807",
+        "slot2": "53c0e12b212cab67cf3c23abd00c9cf1280d24a82e6e71298e583a8781db24ce",
+        "slot3": "0702d54856d321433a6b4f46e0aaabd9e3610fbb2d5fcb50b2ec16072c402e6a",
+        "slot4": "8241da52307fb85b975c142dcdd3de71f5019ecb77a9c1ffd6a9d392e0ea4db0",
+        "undo1": "7f9b24de269c5da4258879e839a117f991790625510efc99e69aa1f344bd19d3",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6"
+      }
+    },
+    "watched-1": {
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-copy",
+        "pc": "0x13898",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "b8dc0a2fd506b3882564677ca6dcb65433f6ba30443a4411cc3cbf3cc8118cbe",
+        "undo_sha256": "9e04d602dc8c7d44bc2cf652a539be16fd6d175e1247a418752ef067433d1610",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "copy-end",
+        "pc": "0x1389c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "aec13fee1d9156bbfd09efbc360d0dfacead4b86cf0006ed034b9946c941090c",
+        "undo_sha256": "9e04d602dc8c7d44bc2cf652a539be16fd6d175e1247a418752ef067433d1610",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x146c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "c35814666e657f34d05ce047d57552a5d1efde1130dd6a1323698893ca2e6357",
+        "undo_sha256": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "3ec39d4dfb530ac106d46dc3aa1c8f6ffb17531ba0f04bed83eb8164ea283807",
+        "slot2": "53c0e12b212cab67cf3c23abd00c9cf1280d24a82e6e71298e583a8781db24ce",
+        "slot3": "0702d54856d321433a6b4f46e0aaabd9e3610fbb2d5fcb50b2ec16072c402e6a",
+        "slot4": "c35814666e657f34d05ce047d57552a5d1efde1130dd6a1323698893ca2e6357",
+        "undo1": "7f9b24de269c5da4258879e839a117f991790625510efc99e69aa1f344bd19d3",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ]
+    },
+    "running-2": {
+      "status": "PASS",
+      "before_keys": 0,
+      "after_keys": 0,
+      "codes": [
+        90,
+        3,
+        1
+      ],
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "at_uart": {
+        "phase": 13,
+        "menu_screen": 6,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "3ec39d4dfb530ac106d46dc3aa1c8f6ffb17531ba0f04bed83eb8164ea283807",
+        "slot2": "53c0e12b212cab67cf3c23abd00c9cf1280d24a82e6e71298e583a8781db24ce",
+        "slot3": "0702d54856d321433a6b4f46e0aaabd9e3610fbb2d5fcb50b2ec16072c402e6a",
+        "slot4": "7e5cc6c5988b63a463774bef59233c381d52d498aee6564cbdbd8ec1ae12913c",
+        "undo1": "7f9b24de269c5da4258879e839a117f991790625510efc99e69aa1f344bd19d3",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6"
+      }
+    },
+    "watched-2": {
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-copy",
+        "pc": "0x13898",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "b8dc0a2fd506b3882564677ca6dcb65433f6ba30443a4411cc3cbf3cc8118cbe",
+        "undo_sha256": "9e04d602dc8c7d44bc2cf652a539be16fd6d175e1247a418752ef067433d1610",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "copy-end",
+        "pc": "0x1389c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "39682d9ffbc919ffa33e2778b6eda489932a70a510ae42134d063f08b4e4a2cc",
+        "undo_sha256": "9e04d602dc8c7d44bc2cf652a539be16fd6d175e1247a418752ef067433d1610",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x146c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "741a9f866314fbc535ff66e6c0d7abdde76e98c71997d5526b3869210fce1a31",
+        "undo_sha256": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "3ec39d4dfb530ac106d46dc3aa1c8f6ffb17531ba0f04bed83eb8164ea283807",
+        "slot2": "53c0e12b212cab67cf3c23abd00c9cf1280d24a82e6e71298e583a8781db24ce",
+        "slot3": "0702d54856d321433a6b4f46e0aaabd9e3610fbb2d5fcb50b2ec16072c402e6a",
+        "slot4": "741a9f866314fbc535ff66e6c0d7abdde76e98c71997d5526b3869210fce1a31",
+        "undo1": "7f9b24de269c5da4258879e839a117f991790625510efc99e69aa1f344bd19d3",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ]
+    },
+    "running-3": {
+      "status": "PASS",
+      "before_keys": 0,
+      "after_keys": 0,
+      "codes": [
+        90,
+        3,
+        1
+      ],
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "at_uart": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "3ec39d4dfb530ac106d46dc3aa1c8f6ffb17531ba0f04bed83eb8164ea283807",
+        "slot2": "53c0e12b212cab67cf3c23abd00c9cf1280d24a82e6e71298e583a8781db24ce",
+        "slot3": "0702d54856d321433a6b4f46e0aaabd9e3610fbb2d5fcb50b2ec16072c402e6a",
+        "slot4": "3e9d61fcc82c4a780079fad1eab38d15500f574f2dfcecee6a050c008135bb39",
+        "undo1": "7f9b24de269c5da4258879e839a117f991790625510efc99e69aa1f344bd19d3",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6"
+      }
+    },
+    "watched-3": {
+      "status": "PASS",
+      "keys": [
+        "f5",
+        "f9"
+      ],
+      "mode": "live",
+      "entry": {
+        "phase": "primary-copy",
+        "pc": "0x13898",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "b8dc0a2fd506b3882564677ca6dcb65433f6ba30443a4411cc3cbf3cc8118cbe",
+        "undo_sha256": "9e04d602dc8c7d44bc2cf652a539be16fd6d175e1247a418752ef067433d1610",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "guard": {
+        "phase": "copy-end",
+        "pc": "0x1389c",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x0",
+        "undo": "0x554e4431",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "3b527f88a0ec9755db361144fa62a3d60ced7cb46b89aa47482dca6476388f9f",
+        "undo_sha256": "9e04d602dc8c7d44bc2cf652a539be16fd6d175e1247a418752ef067433d1610",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_guard": [
+        3,
+        1
+      ],
+      "clean": {
+        "phase": "retired",
+        "pc": "0x146c8",
+        "watch": null,
+        "stop_reply": null,
+        "magic": "0x53415645",
+        "undo": "0x0",
+        "changed": [
+          "slot4",
+          "undo4"
+        ],
+        "slot_sha256": "d2cd63da4f3eb2ce7431c6f9ce3e28c88e66077be085fd66170b1a1a3b0c4d71",
+        "undo_sha256": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6",
+        "events": [
+          "EVENT SNAPSHOT SAVED"
+        ]
+      },
+      "ps2_retired": [
+        3,
+        1
+      ],
+      "final": {
+        "v2": "defe86c5f691d259a83b7ea3ea05aa3edf530171c64373a84b1e969cbbea22a8",
+        "slot1": "3ec39d4dfb530ac106d46dc3aa1c8f6ffb17531ba0f04bed83eb8164ea283807",
+        "slot2": "53c0e12b212cab67cf3c23abd00c9cf1280d24a82e6e71298e583a8781db24ce",
+        "slot3": "0702d54856d321433a6b4f46e0aaabd9e3610fbb2d5fcb50b2ec16072c402e6a",
+        "slot4": "d2cd63da4f3eb2ce7431c6f9ce3e28c88e66077be085fd66170b1a1a3b0c4d71",
+        "undo1": "7f9b24de269c5da4258879e839a117f991790625510efc99e69aa1f344bd19d3",
+        "undo2": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo3": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541",
+        "undo4": "4e42d5ac677d624ea7ff3730b07e21443329c2e2e7f0c1409145e6e17f53bac6"
+      },
+      "events": [
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT SAVED",
+        "EVENT SNAPSHOT RESTORED"
+      ],
+      "ps2_final": [
+        3,
+        1,
+        240,
+        3,
+        240,
+        1,
+        240,
+        90
+      ],
+      "settled": {
+        "phase": 13,
+        "menu_screen": 1,
+        "menu_row": 0,
+        "save_request": 0,
+        "save_result": 0,
+        "quit_after_save": 0,
+        "record_count": 0,
+        "habitat": 1,
+        "score": 0,
+        "seen": 0
+      },
+      "list": [
+        2153840641,
+        2153840641,
+        2153840641,
+        2147549184
+      ]
+    }
+  },
+  "unchanged": true,
+  "status": "PASS"
+}

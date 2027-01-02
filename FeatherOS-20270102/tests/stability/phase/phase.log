@@ -1,0 +1,17 @@
+T02 PASS
+T05-cut-precommit PASS
+T05-cut-published PASS
+T05-start-f5-f9 PASS
+T05-start-f9-f5 PASS
+T05-copy-start-f5-f9 PASS
+T05-copy-start-f9-f5 PASS
+T05-primary-copy-f5-f9 PASS
+T05-primary-copy-f9-f5 PASS
+T05-precommit-f5-f9 PASS
+T05-precommit-f9-f5 PASS
+T05-published-f5-f9 PASS
+T05-published-f9-f5 PASS
+T05-primary-mid-f5-f9 PASS
+T05-primary-mid-f9-f5 PASS
+T05-backup-mid-f5-f9 PASS
+T05-backup-mid-f9-f5 PASS

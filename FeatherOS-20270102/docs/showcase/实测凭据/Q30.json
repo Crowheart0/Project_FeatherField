@@ -1,0 +1,41 @@
+{
+  "id": "Q30",
+  "purpose": "A/Z/空格及 B/X 交叠按松，窗口失焦、重新获焦、暂停和 F9 时松键，试相反方向同时按",
+  "expected": "不吞关键释放，按键掩码回零，一次快门不重复结算",
+  "command": "python3 scripts/test.py --case Q30",
+  "stamp": {
+    "build": {
+      "kernel.elf": "1d7bf8de02f9651fe9c6b98c2dbca6b8bb992a7ecdf7144a7783d62b9e141dbd",
+      "feather.gba": "b32dfbc6fda7782463853b744caa2088df1b01f5ef15f8799cfc4402dd2ec5f3",
+      "music.pcm": "75f411fd7333d86e83e7818a02c8a9f1aef2999eb6b6e9059c5fa6495cba544a",
+      "effects.pcm": "c33ee19fdbb0387b932aa664e487587e68a1ae690e3d27cf3d3ff52f4ec8a869"
+    },
+    "code": {
+      "runner.py": "430fb454d1fb355f981fc168dca7dfb926d1a76d6181f2c3822b40aa7466632d",
+      "device.py": "64f22508b7750c1721f0ed47ed1f620beaac3190371c99949f3b17157ed9f0ad",
+      "catalog.json": "055f2cdddd5ba85065172c8a71de35248342fcf3be46e8aa7feaae7656496574",
+      "disk.py": "7334809dfc95e64e202b74856f53c104ca3beca4419b20610ffc5c04236dfb4b",
+      "window.py": "5b9d0c4ed7b4db0d82bc22cd6d06fb50118a9cb1ac7cc363f87c25f82ceeeff6"
+    },
+    "base": "25a7d3e6e578aefea1f1d974e32df63d4ef3cfe2a85140f3384fdcd11556ffc1"
+  },
+  "environment": "QEMU ARM / FeatherOS",
+  "status": "PASS",
+  "actual": {
+    "summary": "GTK 焦点移出、移入，别名交叉、相反方向、暂停及快照释放均归零",
+    "masks": [
+      1,
+      1,
+      0,
+      2,
+      0,
+      16,
+      0
+    ],
+    "focus": [
+      32,
+      0
+    ]
+  },
+  "seconds": 17.06
+}

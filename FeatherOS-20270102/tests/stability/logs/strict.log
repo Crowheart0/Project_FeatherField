@@ -1,0 +1,15 @@
+Q38 完成 833 状态
+STORY-04 完成 1710 状态
+Traceback (most recent call last):
+  File "/srv/FeatherField/field-stories/contrast-debug/final/tests/stability/contrast/compare.py", line 466, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/srv/FeatherField/field-stories/contrast-debug/final/tests/stability/contrast/compare.py", line 428, in main
+    build(root,tmp,suite,log)
+  File "/srv/FeatherField/field-stories/contrast-debug/final/tests/stability/contrast/compare.py", line 51, in build
+    main=literal(qa/path,"int main(void)")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/FeatherField/field-stories/contrast-debug/final/tests/stability/contrast/compare.py", line 41, in literal
+    value,=values
+    ^^^^^^
+ValueError: too many values to unpack (expected 1)

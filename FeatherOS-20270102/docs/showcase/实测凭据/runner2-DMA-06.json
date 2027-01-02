@@ -1,0 +1,12 @@
+[
+  {
+    "id": "DMA-06",
+    "purpose": "传输长度填 0",
+    "status": "PASS",
+    "command": "python3 scripts/test.py --case DMA-06",
+    "expected": "按 65536 解释，步进 2048 后 remaining=63488",
+    "actual": "TEST DMA-06 PASS",
+    "environment": "QEMU ARM926 / kernel self-test",
+    "evidence": "run-20270102-045509-239826/boot/"
+  }
+]

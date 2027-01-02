@@ -1,0 +1,31 @@
+{
+  "stop": "debug",
+  "offset": "0x10c0000",
+  "summaries": [
+    2147549184,
+    3,
+    2147549184,
+    2147549184
+  ],
+  "habitat": 1,
+  "hashes": [
+    [
+      "22887e4c9904e53d259cfa6010e7f58c20cd067bcdda6132f8d3a46f25bcf420",
+      "e3d0527d5e03ac4b007e9b4d6d668009d8ef026a19bcd5bde2ae28223928d329",
+      "c0f2acc6b95705da20b4124db7fd6f6e13bf81b2caaf00037fb9cba9becf2f3b",
+      "2cbc2bce4a0615f8efd238b1e1d2ec3625586802ec616e43aad9cf66f83d0c0e"
+    ],
+    [
+      "22887e4c9904e53d259cfa6010e7f58c20cd067bcdda6132f8d3a46f25bcf420",
+      "09c1293cb816eeadc63d7b24b032d635e3dd666ea5c2beac4f6d55680cb6e645",
+      "c0f2acc6b95705da20b4124db7fd6f6e13bf81b2caaf00037fb9cba9becf2f3b",
+      "2cbc2bce4a0615f8efd238b1e1d2ec3625586802ec616e43aad9cf66f83d0c0e"
+    ],
+    [
+      "22887e4c9904e53d259cfa6010e7f58c20cd067bcdda6132f8d3a46f25bcf420",
+      "c07a1115457294a59ed3859ca16fe548f22ca22378bce182c1fb362779132ec0",
+      "c0f2acc6b95705da20b4124db7fd6f6e13bf81b2caaf00037fb9cba9becf2f3b",
+      "2cbc2bce4a0615f8efd238b1e1d2ec3625586802ec616e43aad9cf66f83d0c0e"
+    ]
+  ]
+}

@@ -1,0 +1,5 @@
+Taking exception 4 [Data Abort] on CPU 0
+...from EL1 to EL1
+...with ESR 0x35/0xd6000022
+...with DFSR 0x2 DFAR 0x20
+AArch32 mode switch from abt to svc PC 0x10000

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>羽野手记 · 下一站拍什么</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2e4;color:#1b3e39;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main,header>div{max-width:960px;margin:auto;padding:24px}
+header{background:#193c37;color:#fff9e8}header>div{padding-top:32px;padding-bottom:28px}
+small{font:700 13px/1.6 monospace;letter-spacing:.12em;color:#f4be6a}
+h1{margin:.1em 0;font:700 clamp(28px,5vw,46px)/1.45 "Songti SC",SimSun,serif}
+p{margin:6px 0 10px}button,label{font:inherit;color:inherit;cursor:pointer}button{border:1px solid #9ea99a;padding:7px 12px;background:transparent;border-radius:5px}
+button[aria-pressed=true]{color:#fff8df;background:#20564c;border-color:#20564c;font-weight:700}
+button:focus-visible,label:focus-within{outline:3px solid #cb7111;outline-offset:2px}
+input{max-width:100%;margin:.2em 0;font:inherit}input::file-selector-button{padding:9px 14px;font:inherit;border:0;background:#f4be6a;color:#193c37;font-weight:bold;cursor:pointer}
+#slots,#regions{display:grid;gap:7px}#regions{grid-template-columns:repeat(6,1fr);margin-top:12px}
+#slots{grid-template-columns:repeat(4,1fr)}button:disabled{color:#728077;border-style:dashed;cursor:default}
+h2{font-size:24px;line-height:1.5;margin:0}h3{font-size:15px;margin:0;color:#895013;letter-spacing:1px}
+#card{margin-top:20px;border-top:4px solid #1c5046;background:#fffdf6;padding:22px 26px}
+#card p{max-width:42em}article{border-top:1px solid #dfdfce;padding:13px 0 5px;margin-top:12px}
+#state{font-weight:700;white-space:pre-line}.mini{color:#52685c;font-size:14px}footer{margin-top:15px}
+@media(max-width:600px){main,header>div{padding:16px}#regions{grid-template-columns:repeat(3,1fr)}#slots{grid-template-columns:1fr 1fr}#card{padding:18px}button{padding:7px 5px}h2{font-size:20px}}
+</style>
+<header><div><small>FEATHER FIELD &nbsp; / &nbsp; 随行手记</small><h1>下一站拍什么？</h1>
+<p>先看各地拍摄线索。想按进度查漏，退出游戏后选择 128 MiB 试玩盘的副本，再选存档槽。</p>
+<input type="file" id="file" aria-label="选择本地存档副本" accept=".ram,.bin"><button id="forget">清除本页记录</button>
+</div></header>
+<main>
+<div id="state" role="status">路线预览 · 未读取存档</div>
+<p class="mini">只在本页读取四个槽，不联网、不写盘、不保存进度。支持本版和上一版「同行与秘境」。这是游戏外的可选工具。</p>
+<div id="slots"></div><nav id="regions" aria-label="选择站点"></nav>
+<section id="card" aria-live="polite"></section>
+<footer class="mini">地方章需要先在手记开启循声，按线索找到目标再拍成。金区要求全程零失误。行为推荐只说明当地存在机会，不保证当前体力与行程还能完成。出海拍摄时，高低位置偏远的目标可以留作普通记录，想提高追踪分可等下一只靠近镜心高度的鸟。</footer>
+</main>
+<script>
+"use strict";
+const catalog={"word":{"magic":0,"unlocked":32,"region_seen":38,"behavior":208,"seasonal":349,"trail_marks":193,"request_on":887,"request_alt":888,"request_ready":889,"request_done":890,"hide_found":891,"friends":325,"assist":60,"season":189,"region":31,"words":896},"maps":[{"targets":[4,3],"rows":[[0,"EUROPEAN ROBIN",1,0,10,12,9],[1,"LIGHT-VENTED BULBUL",2,1,8,10,8],[2,"SPOTTED DOVE",3,2,0,0,12],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[4,"LITTLE EGRET",2,0,9,9,9],[5,"NIGHT HERON",3,2,0,0,9],[6,"BLACK KITE",1,1,9,9,9],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[8,"PEREGRINE FALCON",3,0,8,0,0]]},{"targets":[0,6],"rows":[[9,"BLACK-THROATED TIT",1,0,8,12,8],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[11,"RED-BILLED BLUE MAGPIE",3,0,8,0,0],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[10,"MANDARIN DUCK",2,0,9,9,9],[5,"NIGHT HERON",3,2,0,0,9],[12,"AZURE-WINGED MAGPIE",1,0,8,12,9],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[2,"SPOTTED DOVE",3,2,0,0,12]]},{"targets":[4,0],"rows":[[12,"AZURE-WINGED MAGPIE",1,0,8,12,9],[1,"LIGHT-VENTED BULBUL",2,1,8,10,8],[2,"SPOTTED DOVE",3,2,0,0,12],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[13,"EURASIAN SPOONBILL",2,0,9,9,9],[14,"REED PARROTBILL",3,2,0,0,10],[6,"BLACK KITE",1,1,9,9,9],[4,"LITTLE EGRET",2,0,9,8,9],[27,"RED-CROWNED CRANE",3,2,0,0,12]]},{"targets":[4,0],"rows":[[15,"RED-WHISKERED BULBUL",1,0,10,12,8],[1,"LIGHT-VENTED BULBUL",2,1,8,10,8],[23,"SILVER PHEASANT",3,2,0,0,9],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[16,"WHITE-THROATED KINGFISHER",2,0,12,12,9],[5,"NIGHT HERON",3,2,0,0,9],[18,"CRESTED MYNA",1,1,9,10,9],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[17,"FORK-TAILED SUNBIRD",3,0,8,0,0]]},{"targets":[4,3],"rows":[[21,"RED-BILLED LEIOTHRIX",1,0,10,12,8],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[11,"RED-BILLED BLUE MAGPIE",3,0,8,0,0],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[19,"PHEASANT-TAILED JACANA",2,0,9,9,9],[20,"SIBERIAN CRANE",3,2,0,0,12],[18,"CRESTED MYNA",1,1,9,10,9],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[23,"SILVER PHEASANT",3,2,0,0,9]]},{"targets":[0,6],"rows":[[21,"RED-BILLED LEIOTHRIX",1,0,10,12,8],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[23,"SILVER PHEASANT",3,2,0,0,9],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[10,"MANDARIN DUCK",2,0,9,9,9],[5,"NIGHT HERON",3,2,0,0,9],[6,"BLACK KITE",1,1,9,9,9],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[26,"REEVES PHEASANT",3,0,9,0,0]]},{"targets":[2,0],"rows":[[9,"BLACK-THROATED TIT",1,0,8,12,8],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[24,"GOLDEN PHEASANT",3,2,0,0,9],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[10,"MANDARIN DUCK",2,0,9,9,9],[5,"NIGHT HERON",3,2,0,0,9],[21,"RED-BILLED LEIOTHRIX",1,0,10,12,8],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[11,"RED-BILLED BLUE MAGPIE",3,0,8,0,0]]},{"targets":[2,0],"rows":[[21,"RED-BILLED LEIOTHRIX",1,0,10,12,8],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[23,"SILVER PHEASANT",3,2,0,0,9],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[16,"WHITE-THROATED KINGFISHER",2,0,12,12,9],[5,"NIGHT HERON",3,2,0,0,9],[9,"BLACK-THROATED TIT",1,0,8,12,8],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[11,"RED-BILLED BLUE MAGPIE",3,0,8,0,0]]},{"targets":[4,6],"rows":[[9,"BLACK-THROATED TIT",1,0,8,12,8],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[24,"GOLDEN PHEASANT",3,2,0,0,9],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[4,"LITTLE EGRET",2,0,9,9,9],[5,"NIGHT HERON",3,2,0,0,9],[21,"RED-BILLED LEIOTHRIX",1,0,10,12,8],[7,"CHINESE BLACKBIRD",2,2,8,12,10],[26,"REEVES PHEASANT",3,0,9,0,0]]},{"targets":[5,0],"rows":[[12,"AZURE-WINGED MAGPIE",1,0,8,12,9],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[28,"HAZEL GROUSE",3,2,0,0,9],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[10,"MANDARIN DUCK",2,0,9,9,9],[27,"RED-CROWNED CRANE",3,2,0,0,12],[6,"BLACK KITE",1,1,9,9,9],[13,"EURASIAN SPOONBILL",2,0,9,9,8],[25,"WHITE-TAILED EAGLE",3,2,0,0,9]]},{"targets":[2,3],"rows":[[12,"AZURE-WINGED MAGPIE",1,0,8,12,9],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[28,"HAZEL GROUSE",3,2,0,0,9],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[10,"MANDARIN DUCK",2,0,9,9,9],[27,"RED-CROWNED CRANE",3,2,0,0,12],[6,"BLACK KITE",1,1,9,9,9],[13,"EURASIAN SPOONBILL",2,0,9,9,8],[25,"WHITE-TAILED EAGLE",3,2,0,0,9]]},{"targets":[5,6],"rows":[[12,"AZURE-WINGED MAGPIE",1,0,8,12,9],[22,"EURASIAN SPARROWHAWK",2,1,9,8,9],[2,"SPOTTED DOVE",3,2,0,0,12],[3,"SPOT-BILLED DUCK",1,1,9,9,9],[13,"EURASIAN SPOONBILL",2,0,9,9,9],[29,"BLACK-FACED SPOONBILL",3,2,0,0,9],[6,"BLACK KITE",1,1,9,9,9],[4,"LITTLE EGRET",2,0,9,8,9],[25,"WHITE-TAILED EAGLE",3,2,0,0,9]]}],"rom":128096428}; // data
+const provinces="上海 浙江 江苏 福建 江西 湖南 四川 云南 贵州 黑龙江 吉林 辽宁".split(" ");
+const guides="JIU QIU BO LAN YU NAN HE SU JIN AN WEN LAI".split(" ");
+const scenes=["午间潮汐 · 正午去湿地。","茶林净影 · 不限时段，在林地一次对焦成功，全程零失误。","等芦苇动 · 等满 48 步后拍进金区。","晨光水岸 · 黎明去湿地。","水边双影 · 在同一趟调查中，已拍一只湿地鸟后再拍另一只。","山间掠影 · 拍飞行中的鸟，全程零失误。","林下等候 · 实际位置留在林地，原地等待至少 48 步再拍。","换岸展翼 · 换到另一生境，在展翼时拍下。","雾里晨金 · 黎明按进金区。","雪林静候 · 在林地选没有起飞的目标。","镜湖倒影 · 去湿地，把快门压在中央金区。同样的鸟，在这里换个拍法。","候鸟起飞 · 等满 48 步，锁住飞鸟，再按进金区。"];
+const times=["黎明","正午","黄昏"], poses=["觅食","鸣唱","静栖","展翼"], habitats=["林地","湿地","草地"];
+function inspect(buf){
+ if(buf.byteLength!==0x80000)throw Error("槽位截断");
+ const b=new DataView(buf),u=n=>b.getUint32(n,true);
+ if(u(0)===0)throw Error("无有效记录");
+ if(u(0)!==0x53415645||u(4)!==3||u(8)!==0x78470)throw Error("格式不符");
+ if(![catalog.rom,0x03e46b40,0xf3e3fcac,0x135fe0e8].includes(u(12)))throw Error("其他卡带");
+ let check=2166136261;
+ for(let v of new Uint8Array(buf,20,u(8)))check=Math.imul(check^v,16777619)>>>0;
+ if(check!==u(16))throw Error("校验失败");
+ if(u(104)!==0||u(108)!==0x80000)throw Error("镜像不符");
+ const field=(key,n=0)=>u(132+(catalog.word[key]+n)*4);
+ if(field("magic")!==0x46454154||field("region")>12||field("unlocked")>11||field("season")>3)throw Error("状态无效");
+ const on=field('request_on'),ready=field('request_ready'),done=field('request_done'),alt=field('request_alt');
+ if(((on|ready|done|alt|field('hide_found'))&~4095)||(ready&~on)||(on&done)||(alt&~(on|done)))throw Error("委托数据无效");
+ return {field,old:u(12)!==catalog.rom};
+}
+function tips(record,m){
+ const f=record?.field,bit=1<<m,station=catalog.maps[m],cards=[];
+ if(!f)return [["地方章线索",scenes[m]],["旅途提醒","找 "+guides[m]+" 交谈。先在本地选定存档，就能按该槽的记录筛选未收行为、委托和四季飞行。"]];
+ if(m>f("unlocked")&&!f("assist"))return [["尚未解锁","按顺序完成前一站，再回到这里查看。"]];
+ function target(j){const r=station.rows[j];return r[1]+" · "+habitats[Math.floor(j/3)]+" · "+times[r[3]];}
+ if(f("request_ready")&bit)cards.push(["照片已备好","回地图找 "+guides[m]+"，在对话中按 Tab 交付，不必重拍。"]);
+ else if(f("request_on")&bit)cards.push(["个人委托",target(station.targets[+(!!(f("request_alt")&bit))])+"。拍成后回去交付。"]);
+ else if(!(f("request_done")&bit))cards.push(["同行来信",f("friends",m)&7?"向导已有好感，在对话里按 Tab 看故事。":"先听完向导的介绍，再回访。"]);
+ if(!(f("trail_marks")&bit))cards.push(["本站地方章",scenes[m]]);
+ const gaps=[];
+ station.rows.forEach((r,j)=>{
+   for(let p=0;p<4;p++){
+     if(f("behavior",r[0])&(1<<p))continue;
+     const when=[r[3],0,1,2].find(t=>r[4+t]&(1<<p));
+     if(when!==undefined)gaps.push(r[1]+" · "+poses[p]+" · "+habitats[Math.floor(j/3)]+" · "+times[when]+(r[0]===0?"（南汇特别来客）":""));
+   }
+ });
+ if(gaps.length)cards.push(["当地可补的行为 · "+gaps.length+" 格",gaps.slice(0,3).join("\n")+(gaps.length>3?"\n先试这三格，再按新存档刷新。":"")]);
+ const seasons=["春","夏","秋","冬"].filter((s,i)=>!(f("seasonal",i)&bit));
+ if(seasons.length)cards.push(["本站的四季展翼",seasons.join("、")+" 还缺记录。拍到展翼时，核对手记的季节格。"]);
+ if(!(f("hide_found")&bit))cards.push(["步道探索","还有一处未盖章的观察点。沿步道慢走，留意互动提示。"]);
+ if(f("request_done")&bit)cards.push(["回信","这份委托已交付。手记 → LOCAL GUIDES → Enter，左右重读当时的选择。"]);
+ return cards.length?cards:[["本页所查目标均已完成","试着刷新自己的摄影最佳分。"]];
+}
+// ui
+const $=id=>document.getElementById(id);
+let record=null, selected=0,epoch=0;
+function node(tag,txt,parent){const e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
+function draw(){
+ const place=$("card");place.replaceChildren();
+ node("h2",String(selected+1).padStart(2,"0")+"　"+provinces[selected]+"　/　"+guides[selected],place);
+ [...$("regions").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===selected)));
+ for(const [title,txt] of tips(record,selected)){
+  let a=node("article","",place);node("h3",title,a);node("p",txt,a).style.whiteSpace="pre-line";
+ }
+}
+provinces.forEach((p,i)=>node("button",p,$("regions")).onclick=()=>{selected=i;draw()});
+function reset(){epoch++;record=null;selected=0;$("slots").replaceChildren();$("state").textContent="路线预览 · 未读取存档";draw()}
+$("forget").onclick=()=>{$("file").value="";reset()};
+$("file").onchange=async()=>{
+ const file=$("file").files[0];reset();const run=epoch;
+ if(!file)return;
+ if(file.size!==134217728){$("state").textContent="文件大小不符。请选择整份 128 MiB 试玩盘副本。";return}
+ $("state").textContent="读取中…";
+ const rows=[];
+ for(let i=0;i<4;i++){
+  const k=0x1000000+0x80000*i;
+  try{rows.push(inspect(await file.slice(k,k+0x80000).arrayBuffer()))}catch(e){rows.push({error:e.message})}
+  if(run!==epoch)return;
+ }
+ $("state").textContent=rows.some(x=>!x.error)?"请选择要查看的槽位":"没有可读取的同版本记录，仍可浏览路线。";
+ rows.forEach((r,i)=>{
+  const b=node("button","槽 "+(i+1)+" · "+(r.error||(r.old?"上一版":"本版")),$("slots"));b.disabled=!!r.error;
+  b.onclick=()=>{record=r;selected=r.field("region")%12;$("state").textContent="按槽 "+(i+1)+" 的进度推荐";[...$("slots").children].forEach(x=>x.setAttribute("aria-pressed",String(x===b)));draw()};
+ });
+};draw();
+</script></html>

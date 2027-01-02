@@ -1,0 +1,2 @@
+Single-case output: tests/single/Q37/run-20270102-122632-151005
+Q37 PASS {'summary': '六场景逐帧核对 PL110 提交前的 600×400 像素与 GBA 快照，另取 GTK 客户区实图。范围限于虚拟显示设备。', 'samples': {'route': {'distinct': 2, 'before': 20, 'after': 24, 'gtk_colours': 17, 'publications': 24, 'transiti
